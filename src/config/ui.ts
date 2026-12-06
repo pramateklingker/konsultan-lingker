@@ -65,6 +65,11 @@ export const ui = {
     articleImage: '/images/og-default.webp',
     socialImageAlt: 'Pratinjau sosial Pramatek',
   },
+  contextualCta: {
+    heading: 'Perlu dukungan untuk {service}?',
+    text: 'Pelajari layanan {service} dan diskusikan kebutuhan lokasi serta sampel Anda bersama tim kami.',
+    button: 'Lihat layanan terkait',
+  },
   article: {
     readMore: 'Baca artikel →',
     relatedHeading: 'Artikel terkait',

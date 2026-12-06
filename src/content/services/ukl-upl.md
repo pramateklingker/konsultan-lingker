@@ -8,7 +8,7 @@ title: "Konsultansi UKL–UPL"
 description: "Penyusunan dokumen atau formulir UKL–UPL untuk kegiatan yang tidak wajib AMDAL, dengan pendampingan proses persetujuan lingkungan di instansi yang berwenang."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:00:00Z
-updatedDate: "2026-12-06T15:06:44Z"
+updatedDate: "2026-12-06T15:41:25Z"
 draft: false
 image: "/images/illustrations/ukl-upl.svg"
 imageAlt: "Dokumen UKL–UPL dengan daftar periksa dampak dan tanda persetujuan"
@@ -112,9 +112,4 @@ blocks:
         answer: "Prosesnya umumnya lebih ringkas daripada AMDAL karena tidak memerlukan kerangka acuan dan kajian lapangan mendalam. Waktu pastinya bergantung pada ketentuan instansi, antrean pemeriksaan, dan kelengkapan data kegiatan Anda."
       - question: "Apakah dokumen UKL–UPL dijamin disetujui?"
         answer: "Tidak. Keputusan persetujuan lingkungan adalah kewenangan instansi. Yang kami kerjakan adalah dokumen yang lengkap dan sesuai format, berkas yang tertib, serta penanganan tanggapan yang cepat."
-  - component: cta
-    id: cta-layanan
-    heading: "Perlu UKL–UPL untuk kegiatan Anda?"
-    message: "Kirim ringkasan jenis kegiatan, lokasi, dan skala usaha Anda, kami bantu menilai jenis dokumen lingkungan yang sesuai dan data yang perlu disiapkan."
-    button: "Hubungi kami"
 ---

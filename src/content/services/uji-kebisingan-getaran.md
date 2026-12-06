@@ -8,7 +8,7 @@ title: "Pengujian Kebisingan dan Getaran"
 description: "Pengukuran kebisingan dan getaran di lingkungan sekitar kegiatan untuk data kondisi awal kajian lingkungan dan pemantauan berkala."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T21:00:00Z
-updatedDate: "2026-12-06T15:06:41Z"
+updatedDate: "2026-12-06T15:41:22Z"
 draft: false
 image: "/images/illustrations/uji-kebisingan-getaran.svg"
 imageAlt: "Alat pengukur kebisingan dengan gelombang suara dan laporan hasil pengukuran"
@@ -112,9 +112,4 @@ blocks:
         answer: "Pengukuran kebisingan dan getaran memerlukan durasi tertentu agar hasilnya mewakili kondisi lingkungan, dan durasinya berbeda untuk setiap kebutuhan pengukuran. Durasi dan jadwal dikonfirmasi saat konsultasi sebelum pelaksanaan."
       - question: "Apakah hasil pengukuran bisa dibandingkan antar periode?"
         answer: "Bisa, dengan syarat titik, waktu, dan cara pengukuran konsisten antar periode. Karena hasil dipengaruhi aktivitas yang berlangsung saat pengukuran, menjaga kesamaan kondisi pengukuran menjadi hal penting dalam perbandingan antarperiode."
-  - component: cta
-    id: cta-layanan
-    heading: "Perlu pengukuran kebisingan dan getaran?"
-    message: "Kirim informasi lokasi kegiatan, aktivitas operasional, dan tujuan pengukuran Anda, kami bantu menyusun rencana titik dan jadwal pengukurannya."
-    button: "Hubungi kami"
 ---

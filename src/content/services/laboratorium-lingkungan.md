@@ -7,7 +7,7 @@ title: "Laboratorium Lingkungan"
 description: "Pengujian sampel lingkungan melalui mitra laboratorium: air, udara, emisi, kebisingan, getaran, tanah, dan biota dengan laporan terdokumentasi."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:02:00Z
-updatedDate: "2026-12-06T15:06:35Z"
+updatedDate: "2026-12-06T15:41:15Z"
 draft: false
 image: "/images/illustrations/laboratorium-lingkungan.svg"
 imageAlt: "Labu ukur, botol reagen, dan botol sampel untuk pengujian lingkungan"
@@ -128,9 +128,4 @@ blocks:
     variant: listing
     columns: 3
     parent: laboratorium-lingkungan
-  - component: cta
-    id: cta-layanan
-    heading: "Butuh pengujian sampel lingkungan?"
-    message: "Sampaikan jenis sampel, tujuan pengujian, dan lokasi Anda. Kami susun kebutuhan parameter dan jadwal pengambilan sampelnya."
-    button: "Hubungi kami"
 ---

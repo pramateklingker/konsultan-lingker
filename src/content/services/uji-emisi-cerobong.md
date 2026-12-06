@@ -8,7 +8,7 @@ title: "Pengujian Emisi Cerobong"
 description: "Pengujian emisi sumber tidak bergerak pada saluran pembuangan udara seperti cerobong untuk pemenuhan pemantauan berkala dan persyaratan kegiatan Anda."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:48:00Z
-updatedDate: "2026-12-06T15:06:40Z"
+updatedDate: "2026-12-06T15:41:21Z"
 draft: false
 image: "/images/illustrations/uji-emisi-cerobong.svg"
 imageAlt: "Cerobong kegiatan dengan alat pengukur emisi dan laporan hasil pengujian"
@@ -112,9 +112,4 @@ blocks:
         answer: "Ya. Pengujian perlu dilakukan saat kegiatan beroperasi pada kondisi yang mewakili pengoperasian normal. Pengujian pada saat kegiatan tidak beroperasi tidak menggambarkan emisi yang dihasilkan kegiatan."
       - question: "Apakah hasil uji menjamin emisi kegiatan memenuhi persyaratan?"
         answer: "Tidak. Laporan hasil uji merupakan data pengukuran pada saat dan kondisi pengujian dilakukan. Penilaian dan keputusan atas hasil tersebut, termasuk oleh instansi, sepenuhnya di luar kewenangan kami. Data hasil uji dapat menjadi bahan evaluasi kinerja pengendalian emisi kegiatan Anda."
-  - component: cta
-    id: cta-layanan
-    heading: "Perlu pengujian emisi cerobong?"
-    message: "Kirim informasi jenis kegiatan, peralatan penghasil emisi, dan jadwal operasional Anda, kami bantu menyusun rencana pengujian yang sesuai."
-    button: "Hubungi kami"
 ---

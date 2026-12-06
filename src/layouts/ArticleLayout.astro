@@ -6,6 +6,8 @@ import SiteHeader from '../components/shared/SiteHeader.astro';
 import SiteFooter from '../components/shared/SiteFooter.astro';
 import ArticlePreviousArticles from '../components/shared/ArticlePreviousArticles.astro';
 import GuideCta from '../components/shared/GuideCta.astro';
+import ServiceContextualCta from '../components/shared/ServiceContextualCta.astro';
+import ContextualCta from '../components/shared/ContextualCta.astro';
 import { ui } from '../config/ui.ts';
 import { servicePath } from '../utils/services.ts';
 import '../styles/global.css';
@@ -31,30 +33,27 @@ const authorUrl = typeof article.data.author === 'object' ? article.data.author.
 
 let footerServiceTitle: string | undefined;
 let relatedServiceHref = '/layanan/';
-let articleCtaText = ui.article.ctaText;
-let articleCtaButton = ui.article.ctaButton;
 let relatedServiceJsonLd: any = null;
+let relatedService: CollectionEntry<'services'> | undefined;
 
 if (article.data.relatedType === 'service' && article.data.relatedId) {
   const services = await getCollection('services');
-  const related = services.find((s) => s.data.id === article.data.relatedId && !s.data.draft && s.data.status === 'active');
-  if (related) {
-    footerServiceTitle = related.data.title;
-    relatedServiceHref = servicePath(related);
-    articleCtaText = `Pelajari layanan ${related.data.title} dan diskusikan kebutuhan lokasi serta sampel Anda bersama tim kami.`;
-    articleCtaButton = 'Lihat layanan terkait';
+  relatedService = services.find((s) => s.data.id === article.data.relatedId && !s.data.draft && s.data.status === 'active');
+  if (relatedService) {
+    footerServiceTitle = relatedService.data.title;
+    relatedServiceHref = servicePath(relatedService);
 
     // Build related service JSON-LD
     const relServiceUrl = new URL(relatedServiceHref, siteUrl).toString();
-    const relServiceImageSource = related.data.socialImage ?? ui.meta.defaultImage;
+    const relServiceImageSource = relatedService.data.socialImage ?? ui.meta.defaultImage;
     const relIsRasterImage = /\.(png|jpe?g|webp|gif)$/i.test(relServiceImageSource.split(/[?#]/)[0]);
     const relServiceImage = new URL(relIsRasterImage ? relServiceImageSource : ui.meta.defaultImage, siteUrl).toString();
 
     relatedServiceJsonLd = {
       '@type': 'Service',
       '@id': `${relServiceUrl}#service`,
-      name: related.data.title,
-      description: related.data.description,
+      name: relatedService.data.title,
+      description: relatedService.data.description,
       image: [relServiceImage],
       url: relServiceUrl,
       provider: { '@id': `${siteUrl}/#organization` },
@@ -62,6 +61,13 @@ if (article.data.relatedType === 'service' && article.data.relatedId) {
     };
   }
 }
+const inlineCta = relatedService
+  ? {
+    heading: relatedService.data.ctaHeading ?? ui.contextualCta.heading.replace('{service}', relatedService.data.title),
+    text: relatedService.data.ctaText ?? ui.contextualCta.text.replaceAll('{service}', relatedService.data.title),
+    button: relatedService.data.ctaButton ?? ui.contextualCta.button,
+  }
+  : { heading: ui.article.ctaHeading, text: ui.article.ctaText, button: ui.article.ctaButton };
 const categoriesBlock = article.data.blocks.find((block) => block.component === 'card' && block.id === 'kategori-utama');
 const categoriesList = categoriesBlock && 'body' in categoriesBlock ? categoriesBlock.body.find((item): item is Extract<typeof item, { type: 'list' }> => item.type === 'list') : null;
 const categoriesJsonLd = categoriesBlock && 'heading' in categoriesBlock && categoriesList ? {
@@ -188,9 +194,14 @@ const articleJsonLd = JSON.stringify({
         </div>
       </header>
       <div class="prose-content [&>h2]:scroll-mt-28 [&>h3]:scroll-mt-24"><slot /></div>
-      <GuideCta title={pageTitle} relatedServiceHref={relatedServiceHref} guideCtaText={articleCtaText} guideCtaButton={articleCtaButton} />
+      <GuideCta title={pageTitle} relatedServiceHref={relatedServiceHref} heading={inlineCta.heading} guideCtaText={inlineCta.text} guideCtaButton={inlineCta.button} />
       <slot name="related" />
     </article>
   </main>
+  {relatedService ? (
+    <ServiceContextualCta service={relatedService} />
+  ) : (
+    <ContextualCta id="cta-layanan" title={ui.article.ctaHeading} text={ui.article.ctaText} buttonLabel={ui.article.ctaButton} href="/layanan/" />
+  )}
   <SiteFooter serviceTitle={footerServiceTitle} />
 </BaseLayout>

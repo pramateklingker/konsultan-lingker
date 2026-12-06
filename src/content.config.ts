@@ -373,6 +373,9 @@ const services = defineCollection({
     /** Foto utama halaman (hero + Service JSON-LD); image tetap dipakai untuk social image. */
     featuredImage: z.string().min(1).optional(),
     featuredImageAlt: z.string().min(1).optional(),
+    ctaHeading: z.string().trim().min(1).optional(),
+    ctaText: z.string().trim().min(1).optional(),
+    ctaButton: z.string().trim().min(1).optional(),
     blocks: z.array(contentBlocks).default([]),
   }).refine(
     (data) => !data.featuredImage || Boolean(data.featuredImageAlt),

@@ -8,7 +8,7 @@ title: "Pengujian Air Limbah"
 description: "Pengambilan sampel dan pengujian kualitas air limbah di laboratorium lingkungan untuk mendukung pemantauan berkala dan persyaratan pelaporan kegiatan Anda."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:28:00Z
-updatedDate: "2026-12-06T15:06:39Z"
+updatedDate: "2026-12-06T15:41:20Z"
 draft: false
 image: "/images/illustrations/uji-air-limbah.svg"
 imageAlt: "Botol sampel dan laporan hasil pengujian air limbah di laboratorium"
@@ -112,9 +112,4 @@ blocks:
         answer: "Lamanya pengerjaan bergantung pada jenis pengujian yang disepakati karena setiap pengujian memiliki waktu pengerjaan yang berbeda. Estimasi waktu pengerjaan dikonfirmasi saat penjadwalan, sebelum sampel diambil."
       - question: "Hasil uji dapat dipakai untuk apa?"
         answer: "Laporan hasil uji dapat digunakan untuk pemenuhan pemantauan berkala, pelaporan ke instansi, evaluasi kinerja instalasi, dan kebutuhan internal perusahaan. Keputusan atas laporan tersebut, misalnya oleh instansi, sepenuhnya di luar kewenangan kami."
-  - component: cta
-    id: cta-layanan
-    heading: "Perlu pengujian air limbah?"
-    message: "Kirim informasi jenis kegiatan, titik sampel, dan kebutuhan pelaporan Anda, kami bantu menyusun rencana pengujian dan jadwal pengambilan sampelnya."
-    button: "Hubungi kami"
 ---

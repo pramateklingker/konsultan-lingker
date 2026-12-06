@@ -3,29 +3,29 @@ id: 2
 ulid: "01M57FKQVAPQCHYY19B5J2KGP0"
 type: page
 slug: tentang-kami
-title: "Tentang Konsultan Lingker"
-description: "Profil Konsultan Lingker: fokus pada konsultansi lingkungan, laboratorium, dan pengujian lingkungan kerja dengan ruang lingkup yang dijelaskan terbuka."
+title: "Tentang Pramatek"
+description: "Profil Pramatek: fokus pada konsultansi lingkungan, laboratorium, dan pengujian lingkungan kerja dengan ruang lingkup yang dijelaskan terbuka."
 socialImage: "/images/social/tentang-kami.webp"
 keywords:
   - tentang konsultan lingker
   - profil konsultan lingkungan
 pubDate: 2026-10-17T02:02:00Z
-updatedDate: 2026-10-17T02:03:00Z
+updatedDate: "2026-12-06T15:06:32Z"
 draft: false
 blocks:
   - component: page-header
     id: header-tentang
     eyebrow: "Tentang Kami"
     heading: "Berfokus pada kepatuhan lingkungan yang dapat diverifikasi"
-    intro: "Konsultan Lingker membantu industri dan pengelola fasilitas memahami kewajiban lingkungan, menyiapkan pengujian yang tepat, dan melengkapi dokumen perizinan."
-    image: "/images/illustrations/tentang-kami.svg"
-    imageAlt: "Ilustrasi tim konsultan lingkungan berdiskusi"
+    intro: "Pramatek membantu industri dan pengelola fasilitas memahami kewajiban lingkungan, menyiapkan pengujian yang tepat, dan melengkapi dokumen perizinan."
+    image: "/images/services/konsultan-lingkungan-kerja.webp"
+    imageAlt: "PT Pramatek Andal Analitika adalah konsultan penyedia jasa pengujian lingkungan kerja"
   - component: section
     id: arah-kerja
     heading: "Arah kerja kami"
     content:
       - type: "p"
-        text: "Konsultan Lingker berfokus pada tiga hal yang paling sering menjadi kendala pengelola fasilitas: memahami kewajiban lingkungan yang berlaku, menyiapkan pengujian yang tepat parameter, dan menuntaskan dokumen perizinan sesuai kewenangan instansi."
+        text: "Pramatek berfokus pada tiga hal yang paling sering menjadi kendala pengelola fasilitas: memahami kewajiban lingkungan yang berlaku, menyiapkan pengujian yang tepat parameter, dan menuntaskan dokumen perizinan sesuai kewenangan instansi."
       - type: "p"
         text: "Kami memegang prinsip bahwa setiap klaim kemampuan harus sesuai ruang lingkup yang benar-benar tersedia. Informasi di situs ini disusun agar Anda dapat menilai kesesuaian layanan dengan kebutuhan sebelum menghubungi kami."
   - component: card

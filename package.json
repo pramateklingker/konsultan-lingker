@@ -1,12 +1,12 @@
 {
-  "name": "konsultan-lingker",
+  "name": "pramatek-website",
   "type": "module",
   "version": "0.1.0",
   "scripts": {
     "dev": "astro dev",
     "prebuild": "node scripts/generate-social-images.mjs",
     "typecheck": "astro sync && tsc --noEmit",
-    "build": "node scripts/check-frontmatter-integrity.mjs && node scripts/check-content-dates.mjs && npm run typecheck && astro build && node scripts/check-internal-links.mjs && node scripts/check-seo-output.mjs && node scripts/check-image-alt.mjs && node scripts/check-article-content-output.mjs && node scripts/check-published-content.mjs",
+    "build": "node scripts/check-frontmatter-integrity.mjs && node scripts/check-content-dates.mjs && node scripts/check-service-hierarchy.mjs && npm run typecheck && astro build && node scripts/check-internal-links.mjs && node scripts/check-seo-output.mjs && node scripts/check-image-alt.mjs && node scripts/check-article-content-output.mjs && node scripts/check-published-content.mjs",
     "preview": "astro preview",
     "hooks:install": "git config core.hooksPath .githooks",
     "content:dates": "node scripts/update-content-dates.mjs",

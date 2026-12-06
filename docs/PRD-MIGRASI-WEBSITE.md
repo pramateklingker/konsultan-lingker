@@ -1,17 +1,17 @@
-# PRD Migrasi dan Pengembangan Website Konsultan Lingker
+# PRD Migrasi dan Pengembangan Website Pramatek
 
 **Status:** Draft untuk validasi bisnis · **Tanggal:** 18 Oktober 2026  
 **Acuan:** Audit situs referensi jasa konsultansi dan pengujian lingkungan. Identitas dan kontak perusahaan referensi sengaja tidak direproduksi.  
 **Cakupan:** layanan, konten, pengalaman pengguna, kebutuhan bisnis, SEO, dan prioritas. Tidak membahas implementasi Astro.
 
 ## 1. Keputusan identitas
-- **Nama dagang:** Konsultan Lingker.
-- **Nama badan hukum:** [NAMA BADAN USAHA — MENUNGGU KONFIRMASI].
-- **Telepon:** [NOMOR TELEPON — MENUNGGU KONFIRMASI].
-- **WhatsApp:** [NOMOR WHATSAPP — MENUNGGU KONFIRMASI].
-- **Email:** [EMAIL RESMI — MENUNGGU KONFIRMASI].
-- **Alamat:** [ALAMAT KANTOR — MENUNGGU KONFIRMASI].
-- **Domain:** [DOMAIN RESMI — MENUNGGU KONFIRMASI].
+- **Nama dagang:** Pramatek.
+- **Nama badan hukum:** PT Pramatek Andal Analitika.
+- **Telepon:** Tidak digunakan; kontak suara diarahkan ke WhatsApp.
+- **WhatsApp:** +62 822-8657-9168.
+- **Email:** info@pramatek.co.id.
+- **Alamat:** Jl. Dr. Ratna No. 108 A, Jatikramat, Jatiasih, Kota Bekasi 17421, Jawa Barat, Indonesia.
+- **Domain:** [DOMAIN RESMI — MENUNGGU KONFIRMASI]; sementara memakai `https://pramatek.co.id`.
 
 Jangan menyalin logo, identitas, nomor kontak, testimoni, foto, sertifikat, izin, nama klien atau klaim kompetensi entitas referensi. Semua klaim akreditasi, ruang lingkup pengujian, dan izin harus diverifikasi untuk badan usaha yang benar sebelum diterbitkan.
 
@@ -28,7 +28,7 @@ Jangan menyalin logo, identitas, nomor kontak, testimoni, foto, sertifikat, izin
 | Bagian eksisting | Konten yang teridentifikasi | Arah migrasi |
 |---|---|---|
 | Beranda | Profil singkat, kelompok layanan, kontak | Beranda berorientasi kebutuhan pelanggan |
-| Tentang | Profil, visi-misi, nilai | Tulis ulang memakai fakta Konsultan Lingker |
+| Tentang | Profil, visi-misi, nilai | Tulis ulang memakai fakta Pramatek |
 | Kontak | Form, peta, alamat, telepon | Gunakan identitas baru terverifikasi |
 | Konsultasi dan perizinan lingkungan | AMDAL, UKL–UPL, SPPL, DELH/DPLH, ANDALALIN, Pertek, SLO, monitoring | Halaman induk dan sublayanan prioritas |
 | Laboratorium lingkungan | Pengujian air, udara, tanah, lumpur dan biota | Halaman induk dan jenis pengujian spesifik |
@@ -80,26 +80,39 @@ Jangan menyalin logo, identitas, nomor kontak, testimoni, foto, sertifikat, izin
  /legalitas-dan-akreditasi/
  /layanan/
    /layanan/konsultasi-perizinan-lingkungan/
+     /layanan/konsultasi-perizinan-lingkungan/amdal/
+     /layanan/konsultasi-perizinan-lingkungan/ukl-upl/
+     /layanan/konsultasi-perizinan-lingkungan/persetujuan-teknis-air-limbah/
    /layanan/laboratorium-lingkungan/
+     /layanan/laboratorium-lingkungan/uji-air-limbah/
+     /layanan/laboratorium-lingkungan/uji-kualitas-air/
+     /layanan/laboratorium-lingkungan/uji-udara-ambien/
+     /layanan/laboratorium-lingkungan/uji-emisi-cerobong/
+     /layanan/laboratorium-lingkungan/uji-kebisingan-getaran/
    /layanan/pemantauan-kualitas-air-limbah/
    /layanan/riksa-uji-k3-lingkungan-kerja/
    /layanan/biomonitoring/
    /layanan/greenship-building-assessment/
    /layanan/rohs-soc-test/
-   /layanan/amdal/
-   /layanan/ukl-upl/
-   /layanan/persetujuan-teknis-air-limbah/
-   /layanan/uji-air-limbah/
-   /layanan/uji-kualitas-air/
-   /layanan/uji-udara-ambien/
-   /layanan/uji-emisi-cerobong/
-   /layanan/uji-kebisingan-getaran/
  /panduan/
  /artikel/
  /faq/
  /hubungi-kami/
 ```
-Ini merupakan arsitektur informasi dan usulan URL publik, bukan arahan teknis framework. Halaman anak dibuat hanya jika layanan terkonfirmasi dan ada informasi unik yang cukup.
+
+**Aturan hierarki:**
+- **Dua tingkat.** Tujuh layanan utama menjadi halaman pilar di `/layanan/<pilar>/`; jenis pengujian/dokumen di dalamnya menjadi halaman anak di `/layanan/<pilar>/<anak>/`. Tidak ada tingkat ketiga.
+- **Anak selalu di bawah pilar.** Tidak ada halaman anak di akar `/layanan/`. URL mencerminkan hierarki, bukan sebaliknya.
+- **Pilar tetap punya isi.** Halaman pilar wajib memuat ringkasan pilar, cakupan, dan daftar anak — bukan halaman kosong yang hanya menampung tautan.
+- **Anak bersyarat.** Halaman anak hanya dibuat bila layanan terkonfirmasi dan ada informasi unik yang cukup; tanpa induk yang jelas, halaman tidak diterbitkan.
+- **Struktur harus terlihat, bukan hanya di URL.** Sediakan breadcrumb terlihat "Beranda > Layanan > <Pilar> > <Anak>", tautan balik ke pilar di setiap halaman anak, dan daftar anak di halaman pilar.
+- **Konsisten di seluruh keluaran.** Canonical, `BreadcrumbList`, sitemap, dan tautan internal memakai URL bertingkat yang sama.
+- **Pengalihan.** Jika URL flat lama (`/layanan/<anak>/`) pernah terindeks atau dibagikan, sediakan pengalihan 301 ke URL bertingkat.
+- **Slug dipertahankan.** Slug layanan yang sudah ada tidak diubah; yang berubah hanya kedalaman URL, kecuali slug pilar baru yang belum pernah dipakai.
+
+**Catatan pemetaan:** pilar tanpa anak saat ini adalah Pemantauan Kualitas Air Limbah, Riksa Uji K3 Lingkungan Kerja, Biomonitoring, Greenship Building Assessment, dan RoHS & SoC Test. "Pemantauan Kualitas Air Limbah" (pilar mandiri) tetap dipisahkan dari "Pengujian Air Limbah" (anak Laboratorium Lingkungan) sesuai struktur situs referensi.
+
+Ini merupakan arsitektur informasi dan usulan URL publik, bukan arahan teknis framework.
 
 ## 6. Standar konten halaman layanan
 Setiap halaman harus menjawab: (1) kebutuhan yang ditangani, (2) siapa yang memerlukan, (3) ruang lingkup, (4) parameter/dokumen yang relevan, (5) persiapan dan data awal, (6) tahapan kerja, (7) hasil yang diterima, (8) batasan dan bukti kompetensi, (9) FAQ, (10) CTA konsultasi/penawaran dan layanan terkait.
@@ -158,7 +171,7 @@ Inventaris seluruh URL lama, metadata, media, halaman terindeks dan tautan inter
 **Metrik:** kelengkapan layanan; validitas klaim; konversi konsultasi; kualitas leads; keterbacaan konten; cakupan URL dan performa organik setelah peluncuran.
 
 ## 12. Keputusan terbuka
-- Nama PT, domain, kontak dan alamat resmi Konsultan Lingker?
+- Domain resmi final (sementara memakai `https://pramatek.co.id`)?
 - Apakah aset/konten situs referensi boleh digunakan, atau harus ditulis ulang seluruhnya?
 - Layanan dan parameter apa yang benar-benar tersedia?
 - Dokumen legalitas, akreditasi dan masa berlakunya?

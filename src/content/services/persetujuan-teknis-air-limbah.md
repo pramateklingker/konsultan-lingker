@@ -3,11 +3,12 @@ id: 10
 ulid: "01M58AYBKB64Q0ZMW21G79CS9Y"
 type: service
 slug: persetujuan-teknis-air-limbah
+parent: konsultasi-perizinan-lingkungan
 title: "Konsultansi Persetujuan Teknis Air Limbah"
 description: "Pendampingan pengurusan persetujuan teknis instalasi pengelolaan air limbah, mulai dari penelaahan persyaratan teknis hingga pengajuan ke instansi yang berwenang."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:20:00Z
-updatedDate: "2026-10-18T20:26:55Z"
+updatedDate: "2026-12-06T15:06:37Z"
 draft: false
 image: "/images/illustrations/persetujuan-teknis-air-limbah.svg"
 imageAlt: "Dokumen persetujuan teknis dengan diagram instalasi pengelolaan air limbah"

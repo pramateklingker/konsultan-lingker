@@ -1,0 +1,25 @@
+---
+import { ui } from '../../config/ui.ts';
+
+export interface Props {
+  items: { name: string; path: string }[];
+  ariaLabel?: string;
+}
+
+const { items, ariaLabel = ui.nav.breadcrumbAriaLabel } = Astro.props;
+const lastIndex = items.length - 1;
+---
+<nav aria-label={ariaLabel} class="text-sm">
+  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1 text-zinc-500">
+    {items.map((item, index) => (
+      <li class="flex items-center gap-x-2">
+        {index === lastIndex ? (
+          <span aria-current="page" class="font-medium text-zinc-700">{item.name}</span>
+        ) : (
+          <a href={item.path} class="font-medium text-emerald-700 no-underline transition hover:text-emerald-900">{item.name}</a>
+        )}
+        {index !== lastIndex && <span aria-hidden="true" class="text-zinc-400">/</span>}
+      </li>
+    ))}
+  </ol>
+</nav>

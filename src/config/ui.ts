@@ -1,8 +1,8 @@
 export const ui = {
   locale: 'id-ID',
   brand: {
-    name: 'Konsultan Lingker',
-    logoAlt: 'Konsultan Lingker',
+    name: 'Pramatek',
+    logoAlt: 'Pramatek',
   },
   nav: {
     mainAriaLabel: 'Navigasi utama',
@@ -59,11 +59,11 @@ export const ui = {
     aboutHeading: 'Tentang',
   },
   meta: {
-    defaultTitle: 'Konsultan Lingker',
+    defaultTitle: 'Pramatek',
     defaultDescription: 'Konsultansi perizinan lingkungan, pengujian laboratorium lingkungan, dan riksa uji K3 lingkungan kerja.',
     defaultImage: '/images/og-default.webp',
     articleImage: '/images/og-default.webp',
-    socialImageAlt: 'Pratinjau sosial Konsultan Lingker',
+    socialImageAlt: 'Pratinjau sosial Pramatek',
   },
   article: {
     readMore: 'Baca artikel →',
@@ -84,11 +84,11 @@ export const ui = {
     previousHeading: 'Artikel sebelumnya',
     backLink: 'Kembali ke artikel',
     ctaHeading: 'Perlu dukungan pengujian atau konsultansi lingkungan?',
-    ctaText: 'Pelajari layanan Konsultan Lingker dan siapkan data lokasi serta sampel untuk mempercepat penawaran.',
+    ctaText: 'Pelajari layanan Pramatek dan siapkan data lokasi serta sampel untuk mempercepat penawaran.',
     ctaButton: 'Lihat layanan lingkungan',
     heroAltPrefix: 'Ilustrasi artikel: ',
     inlineAltPrefix: 'Ilustrasi: ',
-    socialImageAlt: 'Pratinjau sosial Konsultan Lingker',
+    socialImageAlt: 'Pratinjau sosial Pramatek',
     defaultImage: '/images/illustrations/artikel-panduan.svg',
   },
   guide: {
@@ -110,10 +110,11 @@ export const ui = {
     ctaButton: 'Hubungi kami',
     heroAltPrefix: 'Ilustrasi panduan: ',
     inlineAltPrefix: 'Ilustrasi: ',
-    socialImageAlt: 'Pratinjau sosial Konsultan Lingker',
+    socialImageAlt: 'Pratinjau sosial Pramatek',
     defaultImage: '/images/illustrations/artikel-panduan.svg',
   },
   blocks: {
+    tableScrollLabel: 'Tabel dapat digeser',
     checklistRequiredLabel: 'Prioritas',
     documentMandatoryLabel: 'Perlu disiapkan',
     noteDefaultTitles: {
@@ -134,6 +135,9 @@ export const ui = {
   imagePanel: {
     ariaLabel: 'Ilustrasi layanan',
   },
+  gallery: {
+    ariaLabel: 'Galeri dokumentasi',
+  },
   services: {
     readMore: 'Pelajari layanan →',
     emptyList: 'Halaman layanan akan ditampilkan setelah konten layanan diterbitkan.',
@@ -147,7 +151,6 @@ export const ui = {
     channelsHeading: 'Kanal Kontak',
     addressHeading: 'Alamat Kantor',
     whatsappLabel: 'WhatsApp',
-    phoneLabel: 'Telepon',
     emailLabel: 'Email',
     submitLabel: 'Lanjutkan ke WhatsApp',
     disclaimer: 'Pesan akan disiapkan di WhatsApp; formulir ini tidak mengirim data ke server situs.',

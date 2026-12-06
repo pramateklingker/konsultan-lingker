@@ -44,6 +44,8 @@ async function processContent(dir, collection) {
       const frontmatter = content.match(/^---\s*\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/);
       const blockImage = frontmatter?.[1].match(/^\s+image:\s*"([^"]+\.svg)"\s*$/m);
       imageUrl = blockImage?.[1] ?? null;
+      // Header memakai foto WebP: sumber SVG gambar sosial diturunkan dari nama socialImage.
+      if (!imageUrl && socialImage) imageUrl = `/images/illustrations/${path.basename(socialImage, '.webp')}.svg`;
     }
     if (!imageUrl) {
       if (socialImage) errors.push(`${path.relative(root, fullPath)}: socialImage exists but no SVG image source was found`);

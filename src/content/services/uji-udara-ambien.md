@@ -3,11 +3,12 @@ id: 13
 ulid: "01M58BXN3X1C4HCBFK67M3V26Q"
 type: service
 slug: uji-udara-ambien
+parent: laboratorium-lingkungan
 title: "Pengujian Udara Ambien"
 description: "Pengukuran kualitas udara ambien di lingkungan sekitar lokasi kegiatan untuk data kondisi awal kajian lingkungan dan pemantauan berkala."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:39:00Z
-updatedDate: "2026-10-18T20:46:29Z"
+updatedDate: "2026-12-06T15:06:43Z"
 draft: false
 image: "/images/illustrations/uji-udara-ambien.svg"
 imageAlt: "Alat pemantau udara di lapangan dan laporan hasil pengujian udara ambien"

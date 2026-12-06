@@ -1,6 +1,6 @@
-# konsultan-lingker
+# pramatek-website
 
-Situs statis **Konsultan Lingker** — konsultansi lingkungan, laboratorium, dan pengujian lingkungan kerja. Dibangun dengan Astro 7 + Tailwind v4 menggunakan arsitektur **Frontmatter & Blocks** (data as content).
+Situs statis **Pramatek** — konsultansi lingkungan, laboratorium, dan pengujian lingkungan kerja. Dibangun dengan Astro 7 + Tailwind v4 menggunakan arsitektur **Frontmatter & Blocks** (data as content).
 
 ## Perintah
 
@@ -16,4 +16,4 @@ Situs statis **Konsultan Lingker** — konsultansi lingkungan, laboratorium, dan
 
 ## Catatan identitas
 
-Nama dagang **Konsultan Lingker**. Data badan hukum, kontak, dan domain masih menunggu konfirmasi (lihat PRD Bagian 1 & 12) dan sengaja belum diisi di `src/config/site.ts`.
+Nama dagang **Pramatek**, badan hukum **PT Pramatek Andal Analitika**. Kontak hanya WhatsApp `+62 822-8657-9168` dan email `info@pramatek.co.id`; nomor telepon tidak digunakan. Domain final masih menunggu konfirmasi (sementara `https://pramatek.co.id`) — lihat PRD Bagian 1 & 12.

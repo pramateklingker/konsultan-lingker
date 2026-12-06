@@ -4,7 +4,7 @@ Panduan wajib untuk agen/AI yang bekerja di repo ini.
 
 ## Ringkasan proyek
 
-- Situs statis **Astro 7** untuk **Konsultan Lingker** — konsultansi & pengujian lingkungan (bahasa Indonesia).
+- Situs statis **Astro 7** untuk **Pramatek** — konsultansi & pengujian lingkungan (bahasa Indonesia).
 - Bidang: perizinan lingkungan (AMDAL, UKL–UPL, SPPL, persetujuan teknis), laboratorium lingkungan, pemantauan air limbah, riksa uji K3 lingkungan kerja, biomonitoring, Greenship, RoHS/SoC.
 - Konten berada di `src/content/` (Markdown + schema Zod), hasil build di `dist/` (gitignored).
 - Arsitektur **Frontmatter & Blocks**: semua data di frontmatter; layout/komponen adalah theme tanpa teks literal.
@@ -12,7 +12,7 @@ Panduan wajib untuk agen/AI yang bekerja di repo ini.
 
 ## Perintah
 
-- `npm run build` — gerbang validasi berlapis: integritas frontmatter + validasi tanggal + typecheck (`astro sync` + `tsc --noEmit`) + `astro build` + pemeriksaan tautan internal, SEO output, `alt` gambar, isi artikel/panduan terbit, dan kualitas konten terpublikasi. **Wajib lulus sebelum tugas dianggap selesai.**
+- `npm run build` — gerbang validasi berlapis: integritas frontmatter + validasi tanggal + **hierarki layanan** + typecheck (`astro sync` + `tsc --noEmit`) + `astro build` + pemeriksaan tautan internal, SEO output, `alt` gambar, isi artikel/panduan terbit, dan kualitas konten terpublikasi. **Wajib lulus sebelum tugas dianggap selesai.**
 - `npm run dev` — server pengembangan.
 - `npm run preview` — pratinjau hasil build.
 - `npm run hooks:install` — memasang git hook pre-commit.
@@ -35,7 +35,10 @@ Catatan type-check: `tsc --noEmit` hanya memeriksa berkas `.ts`, bukan frontmatt
 | `src/layouts/BaseLayout.astro` | theme head/meta + JSON-LD graph (Organization, WebSite, WebPage, BreadcrumbList) |
 | `src/layouts/ArticleLayout.astro` | theme halaman artikel (`/artikel/`) |
 | `src/layouts/GuideLayout.astro` | theme halaman panduan |
-| `src/layouts/ServiceLayout.astro` | theme halaman layanan |
+| `src/layouts/ServiceLayout.astro` | theme halaman layanan (breadcrumb, header, CTA) |
+| `src/components/shared/Breadcrumb.astro` | breadcrumb visual halaman layanan |
+| `src/components/shared/ServiceDetail.astro` | perakit halaman layanan (JSON-LD + blok + artikel terkait) |
+| `src/utils/services.ts` | hierarki layanan: `servicePath`, `serviceGroups`, `serviceBreadcrumb`, validasi |
 | `src/components/blocks.ts` | registry blok: `component` → komponen |
 | `src/components/blocks/BlockRenderer.astro` | dispatcher blok |
 | `src/components/shared/*` | theme blok konten (menerima props) |
@@ -48,7 +51,7 @@ Catatan type-check: `tsc --noEmit` hanya memeriksa berkas `.ts`, bukan frontmatt
 | `src/config/ui.ts` | label UI bersama (navigasi, footer, tombol, label blok) |
 | `scripts/check-*.mjs` | gerbang validasi build |
 | `scripts/update-content-dates.mjs` | hook pre-commit: menulis `updatedDate` unik untuk semua konten yang berubah |
-| `scripts/generate-illustrations.mjs` | generator aset SVG brand + og-default.webp |
+| `scripts/generate-illustrations.mjs` | generator ilustrasi SVG, favicon, dan og-default.webp (logo resmi dikelola manual) |
 | `scripts/generate-ulid.mjs` | generator ULID Crockford untuk konten baru |
 
 ## Rute publik
@@ -57,7 +60,7 @@ Catatan type-check: `tsc --noEmit` hanya memeriksa berkas `.ts`, bukan frontmatt
 /                        beranda
 /tentang-kami/
 /legalitas-dan-akreditasi/
-/layanan/  +  /layanan/<slug>/
+/layanan/  +  /layanan/<pilar>/  +  /layanan/<pilar>/<anak>/
 /panduan/  +  /panduan/<slug>/
 /artikel/  +  /artikel/<slug>/
 /faq/
@@ -65,6 +68,16 @@ Catatan type-check: `tsc --noEmit` hanya memeriksa berkas `.ts`, bukan frontmatt
 ```
 
 URL memakai istilah Indonesia sesuai `docs/PRD-MIGRASI-WEBSITE.md`. Jangan mengubah slug yang sudah terpublikasi.
+
+## Hierarki layanan
+
+- Tujuh **pilar** tidak punya `parent`; **anak** wajib menulis `parent: <slug-pilar>` di frontmatter. Maksimal dua tingkat.
+- URL tidak boleh di-hardcode. Gunakan `servicePath()` dari `src/utils/services.ts` di tautan, sitemap, dan JSON-LD.
+- Halaman pilar mendaftar anaknya lewat blok `service-list` dengan `parent: <slug-pilar>` (lihat `src/content/services/laboratorium-lingkungan.md`).
+- Halaman `/layanan/` memakai blok `service-list` dengan `groupBy: pillar`.
+- Breadcrumb visual dan `BreadcrumbList` berasal dari `serviceBreadcrumb()` agar label dan URL konsisten.
+- URL flat lama anak layanan dialihkan 301 di `vercel.json`; tambahkan entri baru bila memindahkan slug.
+- `scripts/check-service-hierarchy.mjs` menggagalkan build bila `parent` tidak ada, bukan pilar, atau tidak aktif.
 
 ## Menambah / mengubah halaman
 
@@ -88,12 +101,13 @@ URL memakai istilah Indonesia sesuai `docs/PRD-MIGRASI-WEBSITE.md`. Jangan mengu
 
 - Satu gambar untuk satu halaman/konten; duplikasi path antar konten ditolak.
 - Ilustrasi SVG dibuat via `scripts/generate-illustrations.mjs` (palet: emerald/amber/zinc — jangan memakai palet brand repo lain).
+- Logo resmi: `public/images/logo-pramatek.png` (untuk latar terang) dan `public/images/logo-pramatek-inverse.png` (untuk latar gelap). Jangan digenerate ulang oleh skrip; ganti berkasnya bila ada logo resmi baru.
 - Gambar sosial (`socialImage`) wajib WebP di `public/images/social/` — di-generate `prebuild` oleh `scripts/generate-social-images.mjs` dari SVG ilustrasi terkait.
 - Selalu sediakan `alt` bermakna; `alt=""` hanya untuk gambar dekoratif.
 
 ## Standar build (gerbang berlapis)
 
-`npm run build` menjalankan: frontmatter integrity → content dates → typecheck (`astro sync` + `tsc --noEmit`) → `astro build` → internal links → SEO output → image alt → article/guide output → published content. **Jangan mengklaim lulus sebelum menjalankannya.**
+`npm run build` menjalankan: frontmatter integrity → content dates → service hierarchy → typecheck (`astro sync` + `tsc --noEmit`) → `astro build` → internal links → SEO output → image alt → article/guide output → published content. **Jangan mengklaim lulus sebelum menjalankannya.**
 
 Catatan type-check: `tsc` hanya memeriksa `.ts`. Kesalahan tipe di `.astro` ditangkap oleh `astro build` dan pemeriksa output — periksa manual juga.
 
@@ -102,5 +116,5 @@ Catatan type-check: `tsc` hanya memeriksa `.ts`. Kesalahan tipe di `.astro` dita
 - Konten mengikuti PRD (`docs/PRD-MIGRASI-WEBSITE.md`): jangan membuat klaim layanan/akreditasi/parameter tanpa verifikasi penanggung jawab.
 - Jangan menyalin identitas, kontak, testimoni, atau aset situs referensi.
 - Perbarui `updatedDate` hanya saat konten substansial berubah; jangan mengubah `pubDate` untuk membuat konten tampak baru.
-- Data identitas (nama badan usaha, kontak, alamat, domain) saat ini masih placeholder menunggu konfirmasi — lihat `src/config/site.ts`.
+- Identitas resmi ada di `src/config/site.ts`: Pramatek / PT Pramatek Andal Analitika. Kontak hanya WhatsApp dan email (tanpa nomor telepon). Domain final masih menunggu konfirmasi; sementara memakai `https://pramatek.co.id`.
 - Hook `.githooks/pre-commit` → `scripts/update-content-dates.mjs` menuliskan `updatedDate` unik otomatis; jalankan `npm run hooks:install` sekali setelah clone.

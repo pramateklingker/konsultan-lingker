@@ -8,6 +8,7 @@ import ArticlePreviousArticles from '../components/shared/ArticlePreviousArticle
 import GuideCta from '../components/shared/GuideCta.astro';
 import { ui } from '../config/ui.ts';
 import { serviceSchema } from '../utils/schema.ts';
+import { servicePath } from '../utils/services.ts';
 import '../styles/global.css';
 const { guide, headings = [] } = Astro.props as {
   guide: CollectionEntry<'guides'>;
@@ -39,12 +40,12 @@ if (guide.data.relatedType === 'service' && guide.data.relatedId) {
   const related = services.find((s) => s.data.id === guide.data.relatedId && !s.data.draft && s.data.status === 'active');
   if (related) {
     footerServiceTitle = related.data.title;
-    relatedServiceHref = `/layanan/${related.data.slug}/`;
+    relatedServiceHref = servicePath(related);
     guideCtaText = `Ikuti panduan ${related.data.title} dengan persiapan yang tepat, lalu diskusikan kebutuhan lokasi Anda bersama tim kami.`;
     guideCtaButton = 'Lihat layanan terkait';
     relatedServiceJsonLd = serviceSchema({
       base: siteUrl,
-      slug: related.data.slug,
+      path: servicePath(related),
       title: related.data.title,
       description: related.data.description,
       image: related.data.image,
@@ -133,7 +134,7 @@ const guideJsonLd = JSON.stringify({
           </nav>
         </details>}
         {tocItems.length > 0 && <nav class="hidden lg:block" aria-label={ui.guide.tocAriaLabel}>
-          <p class="mb-3 text-xs font-bold uppercase tracking-[0.14em] text-zinc-400">{ui.guide.tocTitle}</p>
+          <p class="mb-3 text-xs font-bold uppercase tracking-[0.14em] text-zinc-500">{ui.guide.tocTitle}</p>
           <ul class="space-y-2 border-l-2 border-emerald-200 pl-4">
             {tocItems.map((item) => <li class={item.depth === 3 ? 'ml-4' : ''}><a class="text-sm text-zinc-600 no-underline hover:text-emerald-700" href={`#${item.slug}`}>{item.text}</a></li>)}
           </ul>

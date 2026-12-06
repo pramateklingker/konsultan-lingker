@@ -3,11 +3,12 @@ id: 12
 ulid: "01M58BM1FK6J156R3NVSD3DQX2"
 type: service
 slug: uji-kualitas-air
+parent: laboratorium-lingkungan
 title: "Pengujian Kualitas Air"
 description: "Pengambilan sampel dan pengujian kualitas air lingkungan seperti air permukaan dan air tanah untuk data studi lingkungan, pemantauan, dan kebutuhan perusahaan Anda."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:34:00Z
-updatedDate: "2026-10-18T20:39:26Z"
+updatedDate: "2026-12-06T15:06:42Z"
 draft: false
 image: "/images/illustrations/uji-kualitas-air.svg"
 imageAlt: "Tabung sampel air dan laporan hasil pengujian kualitas air"

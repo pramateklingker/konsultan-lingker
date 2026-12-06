@@ -4,13 +4,13 @@ ulid: "01M57FKQVAFE66T88K71QRGXGJ"
 type: page
 slug: legalitas-dan-akreditasi
 title: "Legalitas dan Akreditasi"
-description: "Status dokumen legalitas dan akreditasi Konsultan Lingker. Klaim kemampuan dan kewenangan hanya ditampilkan dengan bukti dokumen yang masih berlaku."
+description: "Status dokumen legalitas dan akreditasi Pramatek. Klaim kemampuan dan kewenangan hanya ditampilkan dengan bukti dokumen yang masih berlaku."
 socialImage: "/images/social/legalitas-dan-akreditasi.webp"
 keywords:
   - legalitas konsultan lingkungan
   - akreditasi laboratorium
 pubDate: 2026-10-17T02:14:00Z
-updatedDate: 2026-10-17T02:15:00Z
+updatedDate: "2026-12-06T15:06:30Z"
 draft: false
 blocks:
   - component: page-header

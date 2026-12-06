@@ -3,11 +3,12 @@ id: 11
 ulid: "01M58B8R5STRYSRTHQTG5T6QDP"
 type: service
 slug: uji-air-limbah
+parent: laboratorium-lingkungan
 title: "Pengujian Air Limbah"
 description: "Pengambilan sampel dan pengujian kualitas air limbah di laboratorium lingkungan untuk mendukung pemantauan berkala dan persyaratan pelaporan kegiatan Anda."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:28:00Z
-updatedDate: "2026-10-18T20:34:11Z"
+updatedDate: "2026-12-06T15:06:39Z"
 draft: false
 image: "/images/illustrations/uji-air-limbah.svg"
 imageAlt: "Botol sampel dan laporan hasil pengujian air limbah di laboratorium"

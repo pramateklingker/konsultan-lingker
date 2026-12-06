@@ -10,7 +10,7 @@ keywords:
   - panduan sampling air limbah
   - persiapan pengujian lingkungan
 pubDate: 2026-10-17T02:06:00Z
-updatedDate: "2026-10-18T23:47:53Z"
+updatedDate: "2026-12-06T15:06:31Z"
 draft: false
 blocks:
   - component: page-header
@@ -18,8 +18,8 @@ blocks:
     eyebrow: "Panduan"
     heading: "Panduan persiapan sebelum pengujian"
     intro: "Panduan praktis berisi langkah persiapan sampling, data awal yang perlu disiapkan, dan cara membaca keluaran dokumen pengujian."
-    image: "/images/illustrations/panduan.svg"
-    imageAlt: "Ilustrasi daftar langkah panduan bernomor"
+    image: "/images/services/panduan-persiapan-pengujian-lingkungan-kerja.webp"
+    imageAlt: "Panduan persiapan pengujian lingkungan kerja"
   - component: article-list
     id: daftar-panduan
     heading: "Semua panduan"

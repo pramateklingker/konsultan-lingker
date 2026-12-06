@@ -246,7 +246,7 @@ try {
   // Missing file is already reported above.
 }
 
-// Build produksi tidak boleh memakai origin placeholder (fallback konfigurasi: http://konsultan-lingker.lan).
+// Build produksi tidak boleh memakai origin placeholder (localhost/.lan/.example).
 // Kegagalan ini senyap karena semua pemeriksaan lain hanya menguji konsistensi origin, bukan kebenarannya.
 if (process.env.VERCEL_ENV === 'production' || process.env.REQUIRE_PUBLIC_SITE_URL === '1') {
   const placeholderHosts = new Set();

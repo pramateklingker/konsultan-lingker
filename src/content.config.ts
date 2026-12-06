@@ -154,6 +154,18 @@ const contentBlocks = z.discriminatedUnion('component', [
     caption: z.string().optional(),
   }),
   z.object({
+    component: z.literal('gallery'),
+    id: z.string().min(1),
+    heading: z.string().min(1).optional(),
+    description: z.string().min(1).optional(),
+    columns: z.union([z.literal(2), z.literal(3)]).default(2),
+    items: z.array(z.object({
+      src: z.string().min(1),
+      alt: z.string().min(1),
+      caption: z.string().min(1).optional(),
+    })).min(1),
+  }),
+  z.object({
     component: z.literal('feature-card-grid'),
     id: z.string().min(1),
     title: z.string().min(1),
@@ -219,6 +231,12 @@ const contentBlocks = z.discriminatedUnion('component', [
     columns: z.union([z.literal(2), z.literal(3)]).default(3),
     showBenefits: z.boolean().default(false),
     category: z.string().optional(),
+    /** Batasi daftar pada anak dari pilar tertentu (mis. isi halaman pilar). */
+    parent: z.string().optional(),
+    /** Batasi daftar pada tujuh pilar (mis. beranda). */
+    pillarsOnly: z.boolean().default(false),
+    /** 'pillar' mengelompokkan layanan per pilar induk; 'none' menampilkan grid datar. */
+    groupBy: z.enum(['none', 'pillar']).default('none'),
   }),
   z.object({
     component: z.literal('home-process'),
@@ -345,13 +363,21 @@ const services = defineCollection({
     slug: z.string().min(1),
     pubDate: utcDate,
     updatedDate: utcDate,
+    /** Slug pilar induk; kosong berarti layanan ini adalah pilar. */
+    parent: z.string().min(1).optional(),
     serviceCategory: z.enum(['perizinan', 'laboratorium', 'k3-lingkungan-kerja', 'spesialis']).default('laboratorium'),
     order: z.number().int().default(100),
     status: z.enum(['active', 'inactive']).default('active'),
     eyebrow: z.string().default('Layanan'),
     imageAlt: z.string().default('Ilustrasi layanan lingkungan'),
+    /** Foto utama halaman (hero + Service JSON-LD); image tetap dipakai untuk social image. */
+    featuredImage: z.string().min(1).optional(),
+    featuredImageAlt: z.string().min(1).optional(),
     blocks: z.array(contentBlocks).default([]),
-  }),
+  }).refine(
+    (data) => !data.featuredImage || Boolean(data.featuredImageAlt),
+    { message: 'featuredImageAlt wajib diisi bila featuredImage diisi', path: ['featuredImageAlt'] },
+  ),
 });
 
 export const collections = { articles, guides, pages, services };

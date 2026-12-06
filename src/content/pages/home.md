@@ -3,9 +3,9 @@ id: 1
 ulid: "01M57FKQTX3CCJEBRV6T876F6R"
 type: page
 slug: home
-title: "Konsultan Lingker — Konsultansi Lingkungan, Laboratorium, dan Lingkungan Kerja"
+title: "Pramatek — Konsultansi Lingkungan, Laboratorium, dan Lingkungan Kerja"
 description: "Konsultansi perizinan lingkungan, pengujian laboratorium lingkungan, dan riksa uji K3 lingkungan kerja untuk industri dan fasilitas Anda."
-seoTitle: "Konsultan Lingker — Konsultansi Lingkungan, Laboratorium & K3 Lingkungan Kerja"
+seoTitle: "Pramatek — Konsultansi Lingkungan, Laboratorium & K3 Lingkungan Kerja"
 keywords:
   - konsultan lingkungan
   - laboratorium lingkungan
@@ -13,12 +13,12 @@ keywords:
   - AMDAL
   - UKL UPL
 pubDate: 2026-10-17T02:00:00Z
-updatedDate: "2026-10-18T23:57:14Z"
+updatedDate: "2026-12-06T15:06:27Z"
 draft: false
 socialImage: "/images/social/home-hero.webp"
 blocks:
   - component: home-hero
-    eyebrow: "Konsultan Lingker"
+    eyebrow: "Pramatek"
     titleLead: "Pengujian dan konsultansi"
     titleHighlight: "lingkungan & K3"
     description: "Pendampingan perizinan lingkungan, pengujian laboratorium lingkungan, dan pengujian faktor lingkungan kerja — disusun agar kebutuhan kepatuhan industri Anda jelas sejak awal."
@@ -27,8 +27,8 @@ blocks:
     secondaryCta: "Hubungi kami"
     secondaryHref: "/hubungi-kami/"
     note: "Diskusikan jenis lokasi, sampel, atau dokumen perizinan yang Anda butuhkan sebelum memulai."
-    image: "/images/illustrations/home-hero.svg"
-    imageAlt: "Ilustrasi kegiatan pengujian lingkungan: labu uji, tetesan air, dan daun"
+    image: "/images/services/pramatek-konsultan-pengujian-lingkungan-kerja.webp"
+    imageAlt: "Pramatek adalah konsultan pengujian lingkungan kerja"
     supportEyebrow: "Grup layanan utama"
     supportItems:
       - number: "01"
@@ -47,6 +47,7 @@ blocks:
     description: "Pilih grup layanan sesuai kebutuhan lokasi kerja Anda, mulai dari dokumen perizinan hingga pengujian parameter lingkungan."
     variant: home
     showBenefits: true
+    pillarsOnly: true
   - component: home-process
     id: proses
     eyebrow: "Alur kerja"
@@ -72,6 +73,6 @@ blocks:
     eyebrow: "Mulai konsultasi"
     heading: "Butuh pendapat awal tentang kebutuhan lingkungan lokasi Anda?"
     description: "Ceritakan kondisi lokasi dan kebutuhan dokumen atau pengujian Anda. Tim kami akan membantu menentukan langkah yang paling sesuai."
-    ctaLabel: "Hubungi Konsultan Lingker"
+    ctaLabel: "Hubungi Pramatek"
     ctaHref: "/hubungi-kami/"
 ---

@@ -3,11 +3,12 @@ id: 9
 ulid: "01M5896WC52YBYJ97QWZXA88VP"
 type: service
 slug: ukl-upl
+parent: konsultasi-perizinan-lingkungan
 title: "Konsultansi UKL–UPL"
 description: "Penyusunan dokumen atau formulir UKL–UPL untuk kegiatan yang tidak wajib AMDAL, dengan pendampingan proses persetujuan lingkungan di instansi yang berwenang."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:00:00Z
-updatedDate: "2026-10-18T20:15:07Z"
+updatedDate: "2026-12-06T15:06:44Z"
 draft: false
 image: "/images/illustrations/ukl-upl.svg"
 imageAlt: "Dokumen UKL–UPL dengan daftar periksa dampak dan tanda persetujuan"

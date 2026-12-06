@@ -7,6 +7,7 @@ import SiteFooter from '../components/shared/SiteFooter.astro';
 import ArticlePreviousArticles from '../components/shared/ArticlePreviousArticles.astro';
 import GuideCta from '../components/shared/GuideCta.astro';
 import { ui } from '../config/ui.ts';
+import { servicePath } from '../utils/services.ts';
 import '../styles/global.css';
 const { article, headings = [] } = Astro.props as {
   article: CollectionEntry<'articles'>;
@@ -39,7 +40,7 @@ if (article.data.relatedType === 'service' && article.data.relatedId) {
   const related = services.find((s) => s.data.id === article.data.relatedId && !s.data.draft && s.data.status === 'active');
   if (related) {
     footerServiceTitle = related.data.title;
-    relatedServiceHref = `/layanan/${related.data.slug}/`;
+    relatedServiceHref = servicePath(related);
     articleCtaText = `Pelajari layanan ${related.data.title} dan diskusikan kebutuhan lokasi serta sampel Anda bersama tim kami.`;
     articleCtaButton = 'Lihat layanan terkait';
 
@@ -155,7 +156,7 @@ const articleJsonLd = JSON.stringify({
           </nav>
         </details>}
         {tocItems.length > 0 && <nav class="hidden lg:block" aria-label={ui.article.tocAriaLabel}>
-          <p class="mb-3 text-xs font-bold uppercase tracking-[0.14em] text-zinc-400">{ui.article.tocTitle}</p>
+          <p class="mb-3 text-xs font-bold uppercase tracking-[0.14em] text-zinc-500">{ui.article.tocTitle}</p>
           <ul class="space-y-2 border-l-2 border-emerald-200 pl-4">
             {tocItems.map((item) => <li class={item.depth === 3 ? 'ml-4' : ''}><a class="text-sm text-zinc-600 no-underline hover:text-emerald-700" href={`#${item.slug}`}>{item.text}</a></li>)}
           </ul>

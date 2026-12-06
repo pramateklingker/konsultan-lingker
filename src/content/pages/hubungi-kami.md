@@ -3,20 +3,20 @@ id: 7
 ulid: "01M57FKQVA4TGF1B071Z1M2RVG"
 type: page
 slug: hubungi-kami
-title: "Hubungi Konsultan Lingker"
-description: "Hubungi Konsultan Lingker untuk konsultasi perizinan lingkungan, pengujian laboratorium, atau riksa uji K3 lingkungan kerja. Sampaikan kebutuhan lokasi Anda."
+title: "Hubungi Pramatek"
+description: "Hubungi Pramatek untuk konsultasi perizinan lingkungan, pengujian laboratorium, atau riksa uji K3 lingkungan kerja. Sampaikan kebutuhan lokasi Anda."
 socialImage: "/images/social/hubungi-kami.webp"
 keywords:
   - kontak konsultan lingkungan
   - konsultasi lingkungan
 pubDate: 2026-10-17T02:12:00Z
-updatedDate: 2026-10-17T02:13:00Z
+updatedDate: "2026-12-06T15:06:28Z"
 draft: false
 blocks:
   - component: page-header
     id: header-kontak
     eyebrow: "Kontak"
-    heading: "Hubungi Konsultan Lingker"
+    heading: "Hubungi Pramatek"
     intro: "Sampaikan kebutuhan konsultansi atau pengujian lingkungan Anda. Lengkapi jenis lokasi, target jadwal, dan catatan teknis agar tindak lanjut lebih cepat."
     image: "/images/illustrations/hubungi-kami.svg"
     imageAlt: "Ilustrasi surat elektronik dan gelembung percakapan"

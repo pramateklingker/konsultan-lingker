@@ -1,12 +1,12 @@
 /**
- * Pembangkit skema schema.org (JSON-LD) untuk Konsultan Lingker.
+ * Pembangkit skema schema.org (JSON-LD) untuk Pramatek.
  *
  * Setiap builder mengembalikan satu node JSON-LD mentah (tanpa `@context`);
  * injeksi `@context` dilakukan sentral di `src/components/seo/JsonLd.astro`
  * (JSON-LD tanpa `@context` tidak valid dan diabaikan Google).
  *
  * Parameter `base` adalah origin absolut tanpa garis miring
- * (mis. "https://konsultanlingker.co.id"); di route ambil dari
+ * (mis. "https://pramatek.co.id"); di route ambil dari
  * `Astro.site?.href ?? Astro.url.origin`.
  *
  * Pemakaian di BaseLayout (setiap halaman):
@@ -29,16 +29,15 @@ const iso = (date: Date) => date.toISOString().replace(/\.\d{3}Z$/, 'Z');
 export function organizationSchema(base: string) {
   const b = root(base);
   return {
-    '@type': ['Organization', 'LocalBusiness'],
+    '@type': 'Organization',
     '@id': `${b}/#organization`,
     name: site.name,
     legalName: site.legalName,
     url: `${b}/`,
     description: site.description,
-    logo: abs(base, '/logo-konsultan-lingker.svg'),
+    logo: abs(base, '/images/logo-pramatek.png'),
     image: abs(base, '/images/og-default.webp'),
     email: site.email,
-    telephone: site.phoneDisplay,
     address: {
       '@type': 'PostalAddress',
       streetAddress: site.address.street,
@@ -47,12 +46,6 @@ export function organizationSchema(base: string) {
       postalCode: site.address.postalCode,
       addressCountry: site.address.countryCode,
     },
-    // Recommended LocalBusiness fields to satisfy Google validator
-    openingHours: 'Mo-Fr 08:00-17:00',
-    priceRange: '$$',
-    paymentAccepted: 'Cash, Credit Card, Bank Transfer',
-    currenciesAccepted: 'IDR',
-    areaServed: ['ID'],
   };
 }
 
@@ -74,13 +67,14 @@ export function webSiteSchema(base: string) {
 }
 
 /**
- * Service — halaman `/layanan/<slug>/`. @id memakai sufiks `#service`
- * agar dirujuk WebPage.mainEntity. `serviceArea` frontmatter dipetakan
- * ke areaServed.
+ * Service — halaman `/layanan/<pilar>/` atau `/layanan/<pilar>/<anak>/`.
+ * @id memakai sufiks `#service` agar dirujuk WebPage.mainEntity.
+ * `serviceArea` frontmatter dipetakan ke areaServed.
  */
 export function serviceSchema(opts: {
   base: string;
-  slug: string;
+  /** Path publik layanan, mis. "/layanan/laboratorium-lingkungan/uji-air-limbah/". */
+  path: string;
   title: string;
   description: string;
   image?: string;
@@ -88,7 +82,7 @@ export function serviceSchema(opts: {
   serviceArea?: string[];
 }) {
   const b = root(opts.base);
-  const url = `${b}/layanan/${opts.slug}/`;
+  const url = `${b}${opts.path}`;
   return {
     '@type': 'Service',
     '@id': `${url}#service`,
@@ -97,7 +91,10 @@ export function serviceSchema(opts: {
     url,
     ...(opts.image ? { image: [abs(opts.base, opts.image)] } : {}),
     serviceType: opts.serviceType ?? opts.title,
-    provider: { '@id': `${b}/#organization` },
+    provider: {
+      '@type': 'Organization',
+      '@id': `${b}/#organization`
+    },
     ...(opts.serviceArea ? { areaServed: opts.serviceArea } : {}),
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${url}#webpage` },
   };
@@ -226,8 +223,21 @@ export function breadcrumbSchema(opts: {
   title?: string;
   homeLabel: string;
   labels?: Record<string, string>;
+  /** Breadcrumb eksplisit (mis. halaman layanan bertingkat). Menimpa pathname. */
+  items?: { name: string; path: string }[];
 }) {
   const b = root(opts.base);
+  if (opts.items?.length) {
+    return {
+      '@type': 'BreadcrumbList',
+      itemListElement: opts.items.map((item, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: item.name,
+        item: `${b}${item.path}`,
+      })),
+    };
+  }
   const segments = opts.pathname.split('/').filter(Boolean);
   const elements = segments.map((segment, i) => {
     const isLast = i === segments.length - 1;

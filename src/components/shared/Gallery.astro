@@ -1,0 +1,40 @@
+---
+/**
+ * Gallery — grid of documentation images with optional heading, description, and captions.
+ *
+ * Props:
+ * - id: string — anchor id
+ * - heading?: string — section heading
+ * - description?: string — section description
+ * - columns: 2 | 3 — grid columns (default 2)
+ * - items: Array<{src, alt, caption?}> — gallery items
+ *
+ * Usage:
+ * <Gallery id="dokumentasi" heading="Dokumentasi kegiatan" items={[{src: "/images/a.webp", alt: "Pengukuran", caption: "Pengukuran di area kerja"}]} />
+ */
+import { ui } from '../../config/ui.ts';
+
+const { id, heading, description, columns = 2, items } = Astro.props as {
+  id: string;
+  heading?: string;
+  description?: string;
+  columns?: 2 | 3;
+  items: { src: string; alt: string; caption?: string }[];
+};
+const headingId = `${id}-title`;
+const gridClass = columns === 3 ? 'sm:grid-cols-2 lg:grid-cols-3' : 'sm:grid-cols-2';
+---
+<section id={id} class="py-16 bg-white" aria-labelledby={heading ? headingId : undefined} aria-label={heading ? undefined : ui.gallery.ariaLabel}>
+  <div class="max-w-7xl mx-auto px-5">
+    {heading && <h2 id={headingId} class="text-2xl font-bold text-center text-zinc-950">{heading}</h2>}
+    {description && <p class="mt-4 max-w-3xl mx-auto text-center text-zinc-600 leading-relaxed">{description}</p>}
+    <div class={`mt-10 grid gap-6 ${gridClass}`}>
+      {items.map((item) => (
+        <figure class="overflow-hidden rounded-2xl bg-zinc-50 border border-zinc-200 shadow-sm">
+          <img src={item.src} alt={item.alt} width="600" height="448" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover" />
+          {item.caption && <figcaption class="px-5 py-4 text-sm text-zinc-600">{item.caption}</figcaption>}
+        </figure>
+      ))}
+    </div>
+  </div>
+</section>

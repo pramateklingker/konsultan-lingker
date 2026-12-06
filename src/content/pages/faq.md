@@ -4,13 +4,13 @@ ulid: "01M57FKQVAR126TZ5529TBP1T5"
 type: page
 slug: faq
 title: "Pertanyaan yang Sering Diajukan"
-description: "Jawaban atas pertanyaan umum seputar layanan konsultansi lingkungan, persiapan pengujian, keluaran laporan, dan alur konsultasi di Konsultan Lingker."
+description: "Jawaban atas pertanyaan umum seputar layanan konsultansi lingkungan, persiapan pengujian, keluaran laporan, dan alur konsultasi di Pramatek."
 socialImage: "/images/social/faq.webp"
 keywords:
   - faq konsultan lingkungan
   - pertanyaan pengujian lingkungan
 pubDate: 2026-10-17T02:10:00Z
-updatedDate: 2026-10-17T02:11:00Z
+updatedDate: "2026-12-06T15:06:26Z"
 draft: false
 blocks:
   - component: page-header
@@ -18,8 +18,8 @@ blocks:
     eyebrow: "FAQ"
     heading: "Pertanyaan yang sering diajukan"
     intro: "Ringkasan jawaban atas pertanyaan umum tentang ruang lingkup layanan, persiapan pengujian, dan keluaran dokumen."
-    image: "/images/illustrations/faq.svg"
-    imageAlt: "Ilustrasi gelembung percakapan dengan tanda tanya"
+    image: "/images/services/faq-konsultasi-lingkungan-kerja.webp"
+    imageAlt: "Pertanyaan yang sering diajukan terkait pengujian lingkungan kerja"
   - component: faq
     id: faq-umum
     heading: "Pertanyaan umum"

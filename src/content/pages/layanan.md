@@ -3,14 +3,14 @@ id: 3
 ulid: "01M57FKQVACTHTVF0AW257JB10"
 type: page
 slug: layanan
-title: "Layanan Konsultan Lingker"
-description: "Daftar layanan Konsultan Lingker: konsultansi perizinan lingkungan, laboratorium lingkungan, pemantauan air limbah, riksa uji K3, biomonitoring, Greenship, dan RoHS."
+title: "Layanan Pramatek"
+description: "Daftar layanan Pramatek: konsultansi perizinan lingkungan, laboratorium lingkungan, pemantauan air limbah, riksa uji K3, biomonitoring, Greenship, dan RoHS."
 socialImage: "/images/social/layanan.webp"
 keywords:
   - layanan konsultan lingkungan
   - jasa pengujian lingkungan
 pubDate: 2026-10-17T02:04:00Z
-updatedDate: "2026-10-18T21:10:55Z"
+updatedDate: "2026-12-06T15:06:29Z"
 draft: false
 blocks:
   - component: page-header
@@ -18,14 +18,15 @@ blocks:
     eyebrow: "Layanan"
     heading: "Layanan konsultansi dan pengujian lingkungan"
     intro: "Tujuh grup layanan utama untuk kebutuhan perizinan lingkungan, pengujian laboratorium, pemantauan air limbah, riksa uji K3 lingkungan kerja, dan pengujian khusus lainnya."
-    image: "/images/illustrations/layanan.svg"
-    imageAlt: "Ilustrasi layanan pengujian lingkungan: labu uji, tetesan air, dan meteran"
+    image: "/images/services/layanan-konsultansi-pengujian-lingkungan-kerja.webp"
+    imageAlt: "Layanan konsultansi dan pengujian lingkungan kerja"
   - component: service-list
     id: daftar-layanan
     heading: "Semua layanan"
     description: "Daftar layanan diperbarui mengikuti kemampuan dan kewenangan yang benar-benar tersedia."
     variant: listing
     columns: 3
+    groupBy: pillar
   - component: note
     variant: warning
     title: "PERHATIAN"

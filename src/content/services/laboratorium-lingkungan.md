@@ -7,10 +7,12 @@ title: "Laboratorium Lingkungan"
 description: "Pengujian sampel lingkungan melalui mitra laboratorium: air, udara, emisi, kebisingan, getaran, tanah, dan biota dengan laporan terdokumentasi."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:02:00Z
-updatedDate: "2026-10-18T15:35:09Z"
+updatedDate: "2026-12-06T15:06:35Z"
 draft: false
 image: "/images/illustrations/laboratorium-lingkungan.svg"
 imageAlt: "Labu ukur, botol reagen, dan botol sampel untuk pengujian lingkungan"
+featuredImage: "/images/services/laboratorium-lingkungan-01.webp"
+featuredImageAlt: "Pengujian sampel di meja laboratorium"
 socialImage: "/images/social/laboratorium-lingkungan.webp"
 serviceCategory: laboratorium
 order: 20
@@ -95,6 +97,18 @@ blocks:
         purpose: "Catatan kondisi lokasi dan pengukuran lapangan yang dilakukan saat pengambilan sampel."
       - name: "Saran tindak lanjut"
         purpose: "Ringkasan hal yang perlu ditindaklanjuti bila hasil menunjukkan penyimpangan dari batas yang berlaku."
+  - component: gallery
+    id: dokumentasi
+    heading: "Dokumentasi kegiatan"
+    description: "Sebagian proses pengujian sampel hingga penyampaian hasil uji di laboratorium."
+    columns: 2
+    items:
+      - src: "/images/services/laboratorium-lingkungan-02.webp"
+        alt: "Identifikasi dan analisis bioindikator di laboratorium"
+        caption: "Identifikasi dan analisis bioindikator"
+      - src: "/images/services/laboratorium-lingkungan-03.webp"
+        alt: "Presentasi hasil uji dan evaluasi data"
+        caption: "Presentasi hasil uji dan evaluasi data"
   - component: faq
     id: faq-laboratorium
     heading: "Pertanyaan umum"
@@ -107,6 +121,13 @@ blocks:
         answer: "Waktu pengerjaan bergantung pada jenis media, jumlah parameter, dan antrean laboratorium. Estimasi waktu diberikan bersama penawaran sebelum pekerjaan dimulai."
       - question: "Apakah laporan hasil dapat dipakai untuk pelaporan lingkungan?"
         answer: "Laporan disusun mengikuti format pengujian yang berlaku. Untuk kebutuhan pelaporan tertentu, sebutkan ketentuannya di awal agar parameter dan metode yang dipakai sesuai."
+  - component: service-list
+    id: sub-layanan
+    heading: "Jenis pengujian di laboratorium"
+    description: "Pengujian yang tersedia sebagai bagian dari layanan laboratorium lingkungan."
+    variant: listing
+    columns: 3
+    parent: laboratorium-lingkungan
   - component: cta
     id: cta-layanan
     heading: "Butuh pengujian sampel lingkungan?"

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Generator aset visual Konsultan Lingker.
+// Generator aset visual Pramatek.
 // - 28 ilustrasi SVG ke public/images/illustrations/ (9 halaman + 7 layanan + 8 sublayanan + 2 panduan + umum)
 // - logo (terang + inverse), favicon, og-default.svg + og-default.webp
 // Palet brand: emerald (utama), amber (aksen), zinc (netral).
@@ -612,28 +612,6 @@ const illustrations = {
   ${leaf(140, 300, 0.7, '#10b981', -14)}`),
 };
 
-const logoLight = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 60" width="300" height="60" role="img" aria-label="Konsultan Lingker">
-  <g transform="translate(30 30)">
-    <circle r="26" fill="#047857"/>
-    <path d="M0 -15 C 10 -7 12 6 0 17 C -12 7 -10 -7 0 -15 Z" fill="#ffffff"/>
-    <line x1="0" y1="-8" x2="0" y2="13" stroke="#022c22" stroke-width="2.4" stroke-linecap="round"/>
-  </g>
-  <text x="68" y="28" font-family="'Sora Variable','Sora',ui-sans-serif,system-ui,sans-serif" font-size="19" font-weight="700" fill="#022c22">Konsultan</text>
-  <text x="68" y="49" font-family="'Sora Variable','Sora',ui-sans-serif,system-ui,sans-serif" font-size="22" font-weight="700" fill="#047857">Lingker<tspan fill="#fbbf24">.</tspan></text>
-</svg>
-`;
-
-const logoInverse = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 60" width="300" height="60" role="img" aria-label="Konsultan Lingker">
-  <g transform="translate(30 30)">
-    <circle r="26" fill="#a7f3d0"/>
-    <path d="M0 -15 C 10 -7 12 10 0 17 C -12 10 -10 -7 0 -15 Z" fill="#022c22"/>
-    <line x1="0" y1="-8" x2="0" y2="13" stroke="#10b981" stroke-width="2.4" stroke-linecap="round"/>
-  </g>
-  <text x="68" y="30" font-family="'Sora Variable','Sora',ui-sans-serif,system-ui,sans-serif" font-size="19" font-weight="700" fill="#ffffff">Konsultan</text>
-  <text x="68" y="51" font-family="'Sora Variable','Sora',ui-sans-serif,system-ui,sans-serif" font-size="21" font-weight="700" fill="#a7f3d0">Lingker<tspan fill="#fbbf24">.</tspan></text>
-</svg>
-`;
-
 const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="14" fill="#022c22"/>
   <g transform="translate(32 33)">
@@ -658,7 +636,7 @@ const ogDefault = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630
     <path d="M0 -34 C 24 -18 28 16 0 40 C -28 16 -24 -18 0 -34 Z" fill="#ffffff"/>
     <line x1="0" y1="-20" x2="0" y2="30" stroke="#10b981" stroke-width="5" stroke-linecap="round"/>
   </g>
-  <text x="250" y="300" font-family="'Sora Variable','Sora',sans-serif" font-size="62" font-weight="700" fill="#ffffff">Konsultan Lingker</text>
+  <text x="250" y="300" font-family="'Sora Variable','Sora',sans-serif" font-size="62" font-weight="700" fill="#ffffff">Pramatek</text>
   <text x="250" y="352" font-family="sans-serif" font-size="29" fill="#a7f3d0">Konsultansi lingkungan, laboratorium, dan lingkungan kerja</text>
   <rect x="112" y="360" width="120" height="10" rx="5" fill="#fbbf24"/>
   <text x="110" y="470" font-family="sans-serif" font-size="30" fill="#a7f3d0">Perizinan lingkungan · Laboratorium · Riksa uji K3</text>
@@ -671,8 +649,6 @@ await mkdir(imagesDir, { recursive: true });
 for (const [name, svg] of Object.entries(illustrations)) {
   await writeFile(path.join(illoDir, name), svg, 'utf8');
 }
-await writeFile(path.join(imagesDir, 'logo-konsultan-lingker.svg'), logoLight, 'utf8');
-await writeFile(path.join(imagesDir, 'logo-konsultan-lingker-inverse.svg'), logoInverse, 'utf8');
 await writeFile(path.join(root, 'public/favicon.svg'), favicon, 'utf8');
 await writeFile(path.join(imagesDir, 'og-default.svg'), ogDefault, 'utf8');
 
@@ -682,4 +658,4 @@ await sharp(path.join(imagesDir, 'og-default.svg'))
   .webp({ quality: 82 })
   .toFile(path.join(imagesDir, 'og-default.webp'));
 
-console.log(`Illustrations: ${Object.keys(illustrations).length} SVG + logo, favicon, og-default (webp).`);
+console.log(`Illustrations: ${Object.keys(illustrations).length} SVG + favicon, og-default (webp). Logo resmi dikelola manual di public/images/logo-pramatek*.png.`);

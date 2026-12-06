@@ -1,0 +1,75 @@
+---
+import { getCollection } from 'astro:content';
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+import BlockRenderer from '../blocks/BlockRenderer.astro';
+import RelatedArticles from './RelatedArticles.astro';
+import { ui } from '../../config/ui.ts';
+import { serviceSchema } from '../../utils/schema.ts';
+import { serviceBreadcrumb, servicePath, type ServiceEntry } from '../../utils/services.ts';
+
+export interface Props {
+  service: ServiceEntry;
+  parent?: ServiceEntry | null;
+}
+
+const { service, parent = null } = Astro.props;
+const path = servicePath(service);
+const breadcrumb = serviceBreadcrumb(service, parent);
+const base = Astro.site?.toString().replace(/\/$/, '') || Astro.url.origin;
+const serviceUrl = new URL(path, base).toString();
+
+// Tipe utama = Service (dirujuk WebPage.mainEntity); FAQPage bila ada blok `faq`.
+const faqBlock = service.data.blocks.find((block) => block.component === 'faq');
+const faqItems = faqBlock && 'items' in faqBlock ? faqBlock.items : [];
+
+const stepsBlock = service.data.blocks.find((block) => block.component === 'steps');
+const howToSteps = stepsBlock && 'items' in stepsBlock ? stepsBlock.items : [];
+
+const faqJsonLd = faqItems.length > 0 ? {
+  '@type': 'FAQPage',
+  '@id': `${serviceUrl}#faq`,
+  inLanguage: 'id-ID',
+  mainEntity: faqItems.map((item: { question: string; answer: string }) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer,
+    },
+  })),
+} : null;
+
+const howToJsonLd = stepsBlock && howToSteps.length > 0 ? {
+  '@type': 'HowTo',
+  '@id': `${serviceUrl}#howto`,
+  name: stepsBlock.heading,
+  inLanguage: 'id-ID',
+  step: howToSteps.map((item, index) => ({
+    '@type': 'HowToStep',
+    position: index + 1,
+    name: item.title,
+    text: item.text,
+  })),
+} : null;
+
+const jsonLd = [
+  serviceSchema({
+    base,
+    path,
+    title: service.data.title,
+    description: service.data.description,
+    image: service.data.featuredImage ?? service.data.image,
+    serviceArea: service.data.serviceArea,
+  }),
+  ...(faqJsonLd ? [faqJsonLd] : []),
+  ...(howToJsonLd ? [howToJsonLd] : []),
+];
+
+const articles = await getCollection('articles');
+---
+<ServiceLayout service={service} path={path} breadcrumb={breadcrumb} jsonLd={jsonLd}>
+  <div class="space-y-6">
+    {service.data.blocks.map((block) => <BlockRenderer block={block} />)}
+  </div>
+  <RelatedArticles slot="related" articles={articles} type="service" id={service.data.id} heading={ui.article.relatedHeadingService} />
+</ServiceLayout>

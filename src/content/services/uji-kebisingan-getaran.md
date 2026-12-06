@@ -3,11 +3,12 @@ id: 15
 ulid: "01M58D4YD4T5T347NBYJKETDBP"
 type: service
 slug: uji-kebisingan-getaran
+parent: laboratorium-lingkungan
 title: "Pengujian Kebisingan dan Getaran"
 description: "Pengukuran kebisingan dan getaran di lingkungan sekitar kegiatan untuk data kondisi awal kajian lingkungan dan pemantauan berkala."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T21:00:00Z
-updatedDate: "2026-10-18T21:10:54Z"
+updatedDate: "2026-12-06T15:06:41Z"
 draft: false
 image: "/images/illustrations/uji-kebisingan-getaran.svg"
 imageAlt: "Alat pengukur kebisingan dengan gelombang suara dan laporan hasil pengukuran"

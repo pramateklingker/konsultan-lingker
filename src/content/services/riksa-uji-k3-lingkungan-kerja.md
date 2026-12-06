@@ -7,10 +7,12 @@ title: "Riksa Uji K3 Lingkungan Kerja"
 description: "Pemeriksaan dan pengujian faktor fisik, kimia, dan biologi lingkungan kerja: kebisingan, pencahayaan, ventilasi, gas, mikroorganisme, dan higiene sanitasi."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:06:00Z
-updatedDate: "2026-10-18T15:35:11Z"
+updatedDate: "2026-12-06T15:06:38Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Petugas memeriksa faktor lingkungan kerja dengan alat ukur"
+featuredImage: "/images/services/riksa-uji-k3-lingkungan-kerja-01.webp"
+featuredImageAlt: "Pengukuran parameter lingkungan kerja di area kerja"
 socialImage: "/images/social/riksa-uji-k3.webp"
 serviceCategory: k3-lingkungan-kerja
 order: 40
@@ -100,6 +102,18 @@ blocks:
         purpose: "Dokumentasi kondisi area kerja dan pencatatan saat pengujian dilakukan."
       - name: "Ringkasan dan rekomendasi"
         purpose: "Pembacaan hasil pengujian dan saran tindak lanjut sesuai kewenangan yang berlaku."
+  - component: gallery
+    id: dokumentasi
+    heading: "Dokumentasi kegiatan"
+    description: "Sebagian proses penelaahan data hingga penyampaian hasil pemeriksaan faktor lingkungan kerja."
+    columns: 2
+    items:
+      - src: "/images/services/riksa-uji-k3-lingkungan-kerja-02.webp"
+        alt: "Penelaahan data dan catatan pengukuran K3"
+        caption: "Penelaahan data dan catatan pengukuran"
+      - src: "/images/services/riksa-uji-k3-lingkungan-kerja-03.webp"
+        alt: "Presentasi dan evaluasi hasil riksa uji K3"
+        caption: "Presentasi dan evaluasi hasil riksa uji"
   - component: faq
     id: faq-riksa-uji
     heading: "Pertanyaan umum"

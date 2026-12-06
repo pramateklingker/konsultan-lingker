@@ -1,74 +1,17 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { getCollection } from 'astro:content';
-import ServiceLayout from '../../layouts/ServiceLayout.astro';
-import BlockRenderer from '../../components/blocks/BlockRenderer.astro';
-import RelatedArticles from '../../components/shared/RelatedArticles.astro';
-import { ui } from '../../config/ui.ts';
-import { serviceSchema } from '../../utils/schema.ts';
+import ServiceDetail from '../../components/shared/ServiceDetail.astro';
+import { isActiveService, isPillar } from '../../utils/services.ts';
 
+// Pilar layanan: /layanan/<slug>/. Anak pilar ditangani [pilar]/[slug].astro.
 export async function getStaticPaths() {
   const services = await getCollection('services');
   return services
-    .filter((service) => !service.data.draft && service.data.status === 'active')
+    .filter((service) => isActiveService(service) && isPillar(service))
     .map((service) => ({ params: { slug: service.data.slug }, props: { service } }));
 }
 
 const { service } = Astro.props as { service: CollectionEntry<'services'> };
-const articles = await getCollection('articles');
-const base = Astro.site?.toString().replace(/\/$/, '') || Astro.url.origin;
-const pagePath = `/layanan/${service.data.slug}/`;
-const siteUrl = base;
-const serviceUrl = new URL(pagePath, siteUrl).toString();
-// Tipe utama = Service (dirujuk WebPage.mainEntity); FAQPage bila ada blok `faq`.
-const faqBlock = service.data.blocks.find((block) => block.component === 'faq');
-const faqItems = faqBlock && 'items' in faqBlock ? faqBlock.items : [];
-
-const stepsBlock = service.data.blocks.find((block) => block.component === 'steps');
-const howToSteps = stepsBlock && 'items' in stepsBlock ? stepsBlock.items : [];
-
-const faqJsonLd = faqItems.length > 0 ? {
-  '@type': 'FAQPage',
-  '@id': `${serviceUrl}#faq`,
-  inLanguage: 'id-ID',
-  mainEntity: faqItems.map((item: { question: string; answer: string }) => ({
-    '@type': 'Question',
-    name: item.question,
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: item.answer,
-    },
-  })),
-} : null;
-
-const howToJsonLd = howToSteps.length > 0 ? {
-  '@type': 'HowTo',
-  '@id': `${serviceUrl}#howto`,
-  name: stepsBlock?.heading ?? 'Cara Melakukan Proses',
-  inLanguage: 'id-ID',
-  step: howToSteps.map((item, index) => ({
-    '@type': 'HowToStep',
-    position: index + 1,
-    name: item.title,
-    text: item.text,
-  })),
-} : null;
-const jsonLd = [
-  serviceSchema({
-    base,
-    slug: service.data.slug,
-    title: service.data.title,
-    description: service.data.description,
-    image: service.data.image,
-    serviceArea: service.data.serviceArea,
-  }),
-  ...(faqJsonLd ? [faqJsonLd] : []),
-  ...(howToJsonLd ? [howToJsonLd] : []),
-];
 ---
-<ServiceLayout service={service} jsonLd={jsonLd} mainEntityId={`${base}${pagePath}#service`}>
-  <div class="space-y-6">
-    {service.data.blocks.map((block) => <BlockRenderer block={block} />)}
-  </div>
-  <RelatedArticles slot="related" articles={articles} type="service" id={service.data.id} heading={ui.article.relatedHeadingService} />
-</ServiceLayout>
+<ServiceDetail service={service} parent={null} />

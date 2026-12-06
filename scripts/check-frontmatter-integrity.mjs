@@ -6,7 +6,7 @@ import path from 'node:path';
 
 const contentRoot = path.resolve('src/content');
 const collections = ['articles', 'guides', 'pages', 'services'];
-const frontmatterKeyPattern = /^(?:id|slug|ulid|title|description|pubDate|updatedDate|draft|image|socialImage|contentType|serviceArea|relatedArticles|relatedType|relatedId|blocks):\s/m;
+const frontmatterKeyPattern = /^(?:id|slug|parent|ulid|title|description|pubDate|updatedDate|draft|image|featuredImage|featuredImageAlt|socialImage|contentType|serviceArea|relatedArticles|relatedType|relatedId|blocks):\s/m;
 const errors = [];
 let checked = 0;
 

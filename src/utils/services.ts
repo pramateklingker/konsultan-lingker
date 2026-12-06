@@ -1,0 +1,88 @@
+import type { CollectionEntry } from 'astro:content';
+import { ui } from '../config/ui.ts';
+
+export type ServiceEntry = CollectionEntry<'services'>;
+
+export function isActiveService(service: ServiceEntry): boolean {
+  return !service.data.draft && service.data.status === 'active';
+}
+
+export function byServiceOrder(a: ServiceEntry, b: ServiceEntry): number {
+  return a.data.order - b.data.order;
+}
+
+/** Pilar = layanan tanpa `parent`; anak = layanan dengan `parent`. */
+export function isPillar(service: ServiceEntry): boolean {
+  return !service.data.parent;
+}
+
+/**
+ * URL publik satu layanan. Pilar di `/layanan/<slug>/`, anak di
+ * `/layanan/<pilar>/<slug>/` — hierarki mengikuti data `parent`.
+ */
+export function servicePath(service: ServiceEntry): string {
+  const parent = service.data.parent;
+  return parent ? `/layanan/${parent}/${service.data.slug}/` : `/layanan/${service.data.slug}/`;
+}
+
+/** Breadcrumb layanan: Beranda > Layanan > (Pilar) > Layanan. */
+export function serviceBreadcrumb(service: ServiceEntry, parent?: ServiceEntry | null) {
+  const items = [
+    { name: ui.nav.home, path: '/' },
+    { name: ui.nav.services, path: '/layanan/' },
+  ];
+  if (parent) items.push({ name: parent.data.title, path: servicePath(parent) });
+  items.push({ name: service.data.title, path: servicePath(service) });
+  return items;
+}
+
+export type ServiceGroup = { pillar: ServiceEntry; children: ServiceEntry[] };
+
+/** Kelompokkan layanan aktif: tujuh pilar beserta anak-anaknya, terurut `order`. */
+export function serviceGroups(services: ServiceEntry[]): ServiceGroup[] {
+  const active = services.filter(isActiveService).sort(byServiceOrder);
+  return active
+    .filter(isPillar)
+    .map((pillar) => ({
+      pillar,
+      children: active.filter((service) => service.data.parent === pillar.data.slug),
+    }));
+}
+
+/** Daftar seluruh layanan aktif dalam urutan tampil: pilar lalu anaknya. */
+export function orderedServices(services: ServiceEntry[]): ServiceEntry[] {
+  return serviceGroups(services).flatMap((group) => [group.pillar, ...group.children]);
+}
+
+/**
+ * Pelanggaran hierarki data yang wajib menggagalkan build:
+ * `parent` harus menunjuk pilar aktif, tidak boleh berantai, dan slug harus unik.
+ */
+export function serviceHierarchyErrors(services: ServiceEntry[]): string[] {
+  const errors: string[] = [];
+  const bySlug = new Map<string, ServiceEntry>();
+  for (const service of services) {
+    if (bySlug.has(service.data.slug)) errors.push(`slug layanan duplikat: "${service.data.slug}"`);
+    bySlug.set(service.data.slug, service);
+  }
+  for (const service of services) {
+    const parent = service.data.parent;
+    if (!parent) continue;
+    if (parent === service.data.slug) {
+      errors.push(`"${service.data.slug}": parent tidak boleh menunjuk dirinya sendiri`);
+      continue;
+    }
+    const parentService = bySlug.get(parent);
+    if (!parentService) {
+      errors.push(`"${service.data.slug}": parent "${parent}" tidak ditemukan`);
+      continue;
+    }
+    if (parentService.data.parent) {
+      errors.push(`"${service.data.slug}": parent "${parent}" bukan pilar (hierarki maksimal dua tingkat)`);
+    }
+    if (!isActiveService(parentService)) {
+      errors.push(`"${service.data.slug}": parent "${parent}" tidak aktif`);
+    }
+  }
+  return errors;
+}

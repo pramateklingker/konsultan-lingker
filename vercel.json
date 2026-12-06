@@ -1,4 +1,46 @@
 {
+  "redirects": [
+    {
+      "source": "/layanan/amdal",
+      "destination": "/layanan/konsultasi-perizinan-lingkungan/amdal/",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan/ukl-upl",
+      "destination": "/layanan/konsultasi-perizinan-lingkungan/ukl-upl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan/persetujuan-teknis-air-limbah",
+      "destination": "/layanan/konsultasi-perizinan-lingkungan/persetujuan-teknis-air-limbah/",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan/uji-air-limbah",
+      "destination": "/layanan/laboratorium-lingkungan/uji-air-limbah/",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan/uji-kualitas-air",
+      "destination": "/layanan/laboratorium-lingkungan/uji-kualitas-air/",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan/uji-udara-ambien",
+      "destination": "/layanan/laboratorium-lingkungan/uji-udara-ambien/",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan/uji-emisi-cerobong",
+      "destination": "/layanan/laboratorium-lingkungan/uji-emisi-cerobong/",
+      "statusCode": 301
+    },
+    {
+      "source": "/layanan/uji-kebisingan-getaran",
+      "destination": "/layanan/laboratorium-lingkungan/uji-kebisingan-getaran/",
+      "statusCode": 301
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

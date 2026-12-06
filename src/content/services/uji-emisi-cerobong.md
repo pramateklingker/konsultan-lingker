@@ -3,11 +3,12 @@ id: 14
 ulid: "01M58CEYVRS421VB3VMGBWHGS0"
 type: service
 slug: uji-emisi-cerobong
+parent: laboratorium-lingkungan
 title: "Pengujian Emisi Cerobong"
 description: "Pengujian emisi sumber tidak bergerak pada saluran pembuangan udara seperti cerobong untuk pemenuhan pemantauan berkala dan persyaratan kegiatan Anda."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:48:00Z
-updatedDate: "2026-10-18T20:54:56Z"
+updatedDate: "2026-12-06T15:06:40Z"
 draft: false
 image: "/images/illustrations/uji-emisi-cerobong.svg"
 imageAlt: "Cerobong kegiatan dengan alat pengukur emisi dan laporan hasil pengujian"

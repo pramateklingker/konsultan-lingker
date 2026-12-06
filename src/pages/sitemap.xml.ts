@@ -1,8 +1,9 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
+import { servicePath } from '../utils/services.ts';
 
 export const GET: APIRoute = async ({ site }) => {
-  const base = (site ?? new URL(import.meta.env.SITE_URL ?? 'http://konsultan-lingker.lan')).toString().replace(/\/$/, '');
+  const base = (site ?? new URL(import.meta.env.SITE_URL ?? 'https://pramatek.co.id')).toString().replace(/\/$/, '');
   const [articles, guides, services, pages] = await Promise.all([
     getCollection('articles'),
     getCollection('guides'),
@@ -28,7 +29,7 @@ export const GET: APIRoute = async ({ site }) => {
       lastmod: item.data.updatedDate ?? item.data.pubDate,
     })),
     ...services.filter((item) => !item.data.draft).map((item) => ({
-      loc: `${base}/layanan/${item.data.slug}/`,
+      loc: `${base}${servicePath(item)}`,
       lastmod: item.data.updatedDate ?? item.data.pubDate,
     })),
   ];

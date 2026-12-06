@@ -2,28 +2,30 @@
 import { getCollection } from 'astro:content';
 import { ui } from '../../config/ui.ts';
 import { site } from '../../config/site.ts';
+import { byServiceOrder, isActiveService, isPillar, servicePath } from '../../utils/services.ts';
 
 export interface Props {
   ariaLabel?: string;
-  category?: 'perizinan' | 'laboratorium' | 'k3-lingkungan-kerja' | 'spesialis';
   serviceTitle?: string;
 }
 
-const { ariaLabel = ui.nav.footerAriaLabel, category, serviceTitle } = Astro.props;
+const { ariaLabel = ui.nav.footerAriaLabel, serviceTitle } = Astro.props;
 const year = new Date().getFullYear();
 
+// Footer hanya menampilkan tujuh pilar; anak pilar dijangkau lewat halaman pilar.
 const activeServices = (await getCollection('services'))
-  .filter((s) => !s.data.draft && s.data.status === 'active' && (!category || s.data.serviceCategory === category))
-  .sort((a, b) => a.data.order - b.data.order);
+  .filter((s) => isActiveService(s) && isPillar(s))
+  .sort(byServiceOrder);
 
 let footerTagline = ui.footer.tagline;
 if (serviceTitle) {
-  footerTagline = `${site.name} menyediakan jasa ${serviceTitle}.`;
+  footerTagline = `${site.legalName} menyediakan jasa ${serviceTitle}.`;
 }
 const footerServices = activeServices.slice(0, 7);
+const legalPageHref = '/legalitas-dan-akreditasi/';
+const legalPageLabel = ui.nav.items.footer.find((item) => item.href === legalPageHref)?.label;
 const contactDetails = [
   site.whatsapp ? { label: ui.contact.whatsappLabel, href: `https://wa.me/${site.whatsapp}` } : null,
-  site.phone ? { label: site.phoneDisplay || ui.contact.phoneLabel, href: `tel:${site.phone}` } : null,
   site.email ? { label: ui.contact.emailLabel, href: `mailto:${site.email}` } : null,
 ].filter((item): item is { label: string; href: string } => item !== null);
 ---
@@ -32,11 +34,11 @@ const contactDetails = [
     <div>
       <a href="/" class="flex items-center gap-2.5 no-underline">
         <img
-          src="/images/logo-konsultan-lingker-inverse.svg"
+          src="/images/logo-pramatek-inverse.png"
           alt={ui.brand.logoAlt}
           class="h-10 w-auto"
-          width="300"
-          height="60"
+          width="520"
+          height="126"
           loading="eager"
           decoding="async"
         />
@@ -61,7 +63,7 @@ const contactDetails = [
       {footerServices.length > 0 ? (
         <ul class="mt-4 space-y-2.5 text-sm text-emerald-200/90">
           {footerServices.map((service) => (
-            <li><a class="no-underline transition hover:text-white" href={`/layanan/${service.data.slug}/`}>{service.data.title}</a></li>
+            <li><a class="no-underline transition hover:text-white" href={servicePath(service)}>{service.data.title}</a></li>
           ))}
         </ul>
       ) : (
@@ -73,7 +75,6 @@ const contactDetails = [
       {site.address && <p class="mt-4 text-sm leading-7 text-emerald-200/90">{site.address.full || site.address.street}</p>}
       <div class="mt-4 space-y-1.5 text-sm text-emerald-200/90">
         {site.whatsapp && <p><a class="no-underline transition hover:text-white" href={`https://wa.me/${site.whatsapp}`}>{ui.contact.whatsappLabel}: {site.whatsappDisplay}</a></p>}
-        {site.phone && <p><a class="no-underline transition hover:text-white" href={`tel:${site.phone}`}>{ui.contact.phoneLabel}: {site.phoneDisplay}</a></p>}
         {site.email && <p><a class="no-underline transition hover:text-white" href={`mailto:${site.email}`}>{ui.contact.emailLabel}: {site.email}</a></p>}
       </div>
     </div>
@@ -81,7 +82,7 @@ const contactDetails = [
   <div class="border-t border-white/10">
     <div class="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-6 text-xs text-emerald-300/70 sm:flex-row sm:items-center sm:justify-between">
       <p>© {year} {site.legalName}. Seluruh hak cipta.</p>
-      <p><a href="/legalitas-dan-akreditasi/" class="no-underline transition hover:text-white">{ui.nav.items.footer.find((item) => item.href === '/legalitas-dan-akreditasi/')?.label ?? 'Legalitas'}</a></p>
+      {legalPageLabel && <p><a href={legalPageHref} class="no-underline transition hover:text-white">{legalPageLabel}</a></p>}
     </div>
   </div>
 </footer>

@@ -7,10 +7,12 @@ title: "Konsultasi dan Perizinan Lingkungan"
 description: "Pendampingan penyusunan dokumen lingkungan dan pengurusan persetujuan: AMDAL, UKL–UPL, SPPL, ANDALALIN, persetujuan teknis, hingga SLO."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:00:00Z
-updatedDate: "2026-10-18T15:35:08Z"
+updatedDate: "2026-12-06T15:06:34Z"
 draft: false
 image: "/images/illustrations/perizinan-lingkungan.svg"
 imageAlt: "Dokumen lingkungan yang ditandai tanda verifikasi dan cap persetujuan"
+featuredImage: "/images/services/konsultasi-perizinan-lingkungan-01.webp"
+featuredImageAlt: "Penelaahan dokumen lingkungan untuk persiapan perizinan"
 socialImage: "/images/social/perizinan-lingkungan.webp"
 serviceCategory: perizinan
 order: 10
@@ -99,6 +101,18 @@ blocks:
         purpose: "Rincian kewajiban pengelolaan dan pemantauan beserta jadwal pelaporan yang menyertainya."
       - name: "Catatan proses penelaahan"
         purpose: "Rekaman masukan instansi dan tanggapan perbaikan sebagai rujukan internal perusahaan."
+  - component: gallery
+    id: dokumentasi
+    heading: "Dokumentasi kegiatan"
+    description: "Tahapan penelaahan dokumen, pembahasan data kegiatan, dan persyaratan perizinan lingkungan."
+    columns: 2
+    items:
+      - src: "/images/services/konsultasi-perizinan-lingkungan-02.webp"
+        alt: "Pembahasan data dan persyaratan dokumen lingkungan"
+        caption: "Pembahasan data kegiatan dan persyaratan dokumen perizinan lingkungan."
+      - src: "/images/services/konsultasi-perizinan-lingkungan-03.webp"
+        alt: "Diskusi dokumen lingkungan"
+        caption: "Dua orang membahas dokumen dan data pendukung perizinan lingkungan di meja kerja."
   - component: faq
     id: faq-perizinan
     heading: "Pertanyaan umum"
@@ -111,6 +125,13 @@ blocks:
         answer: "Tidak. Keputusan persetujuan adalah kewenangan instansi. Yang dapat diberikan adalah dokumen yang lengkap, proses yang tertib, dan penanganan tanggapan penelaahan secara cepat."
       - question: "Dokumen lingkungan berlaku selama berapa lama?"
         answer: "Masa berlaku mengikuti ketentuan perizinan yang berlaku dan jenis dokumennya. Konfirmasi pada saat konsultasi awal agar kebutuhan pembaruan dapat direncanakan sejak awal."
+  - component: service-list
+    id: sub-layanan
+    heading: "Dokumen dan pendampingan perizinan"
+    description: "Layanan pendampingan dokumen lingkungan yang tersedia di bawah konsultasi dan perizinan lingkungan."
+    variant: listing
+    columns: 3
+    parent: konsultasi-perizinan-lingkungan
   - component: cta
     id: cta-layanan
     heading: "Perlu dokumen lingkungan untuk kegiatan Anda?"

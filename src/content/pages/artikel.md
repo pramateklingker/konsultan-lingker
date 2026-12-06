@@ -10,7 +10,7 @@ keywords:
   - artikel lingkungan
   - edukasi pengujian lingkungan
 pubDate: 2026-10-17T02:08:00Z
-updatedDate: "2026-10-18T23:57:13Z"
+updatedDate: "2026-12-06T15:06:25Z"
 draft: false
 blocks:
   - component: page-header
@@ -18,8 +18,8 @@ blocks:
     eyebrow: "Artikel"
     heading: "Wawasan untuk pengelola lingkungan dan tim K3"
     intro: "Artikel edukatif yang membantu Anda memahami perbedaan parameter, media uji, dan istilah regulasi lingkungan sebelum memutuskan layanan."
-    image: "/images/illustrations/artikel.svg"
-    imageAlt: "Ilustrasi dokumen artikel dengan pena"
+    image: "/images/services/wawasan-untuk-pengelola-lingkungan-kerja.webp"
+    imageAlt: "Wawasan untuk pengelola lingkungan kerja"
   - component: article-list
     id: daftar-artikel
     heading: "Daftar artikel"

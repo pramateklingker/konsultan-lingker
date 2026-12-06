@@ -3,11 +3,12 @@ id: 8
 ulid: "01M5896WBSEE5CMZPRRYSBRSZH"
 type: service
 slug: amdal
+parent: konsultasi-perizinan-lingkungan
 title: "Konsultansi AMDAL"
 description: "Penyusunan dokumen AMDAL beserta KA-ANDAL, ANDAL, dan RKL–RPL untuk kegiatan berdampak penting, dengan pendampingan rapat pembahasan hingga penelaahan instansi."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T16:00:00Z
-updatedDate: "2026-10-18T20:04:19Z"
+updatedDate: "2026-12-06T15:06:33Z"
 draft: false
 image: "/images/illustrations/amdal.svg"
 imageAlt: "Tumpukan dokumen AMDAL dengan daftar kajian dan tanda pemeriksaan"

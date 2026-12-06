@@ -1,6 +1,6 @@
 ---
 /**
- * ContactPanel — contact section with WhatsApp/phone links, office address,
+ * ContactPanel — contact section with WhatsApp link, office address,
  * operating hours, and a consultation form.
  *
  * All identity values (company name, phone, WhatsApp, address) come from
@@ -51,18 +51,18 @@ const formId = `${id}-form`;
         <div class="rounded-xl border border-zinc-200 bg-zinc-50 p-8">
           <h3 class="mb-4 text-xl font-bold text-zinc-950">{ui.contact.channelsHeading}</h3>
           <div class="space-y-4">
-            <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener noreferrer" class="block rounded-lg bg-green-600 p-4 text-white shadow-sm transition-colors hover:bg-green-700">
+            <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener noreferrer" class="block rounded-lg bg-green-700 p-4 text-white shadow-sm transition-colors hover:bg-green-800">
               <span class="text-lg font-bold">{ui.contact.whatsappLabel}: {site.whatsappDisplay}</span>
             </a>
-            <a href={`tel:${site.phone}`} class="block rounded-lg border border-zinc-300 bg-white p-4 text-zinc-800 transition-colors hover:border-emerald-400 hover:text-emerald-700">
-              <span class="text-lg font-bold">{ui.contact.phoneLabel}: {site.phoneDisplay}</span>
+            <a href={`mailto:${site.email}`} class="block rounded-lg border border-zinc-300 bg-white p-4 text-zinc-800 transition-colors hover:border-emerald-400 hover:text-emerald-700">
+              <span class="text-lg font-bold">{ui.contact.emailLabel}: {site.email}</span>
             </a>
           </div>
         </div>
         <div class="rounded-xl border border-zinc-200 bg-zinc-50 p-8">
           <h3 class="mb-4 text-xl font-bold text-zinc-950">{ui.contact.addressHeading}</h3>
           <address class="space-y-1 text-sm not-italic leading-7 text-zinc-600">
-            <p class="font-semibold text-zinc-900">{site.name}</p>
+            <p class="font-semibold text-zinc-900">{site.legalName}</p>
             {[site.address.street, [site.address.village, site.address.city].filter(Boolean).join(', '), [site.address.province, site.address.country].filter(Boolean).join(', ')].filter((line) => line && line.trim()).map((line) => <p>{line}</p>)}
           </address>
         </div>
@@ -98,7 +98,7 @@ const formId = `${id}-form`;
             <label for={`${formId}-message`} class="mb-1 block text-sm font-medium text-zinc-700">{ui.contact.fields.message.label}</label>
             <textarea id={`${formId}-message`} name="message" rows="4" class="w-full rounded-lg border border-zinc-300 px-4 py-2 focus:border-emerald-500 focus:ring-emerald-500" placeholder={ui.contact.fields.message.placeholder}></textarea>
           </div>
-          <button type="submit" class="w-full rounded-lg bg-emerald-600 py-3 font-medium text-white shadow-sm transition-colors hover:bg-emerald-700">
+          <button type="submit" class="w-full rounded-lg bg-emerald-700 py-3 font-medium text-white shadow-sm transition-colors hover:bg-emerald-800">
             {ui.contact.submitLabel}
           </button>
           <p class="text-xs text-zinc-500">{ui.contact.disclaimer}</p>

@@ -7,10 +7,12 @@ title: "Pemantauan Kualitas Air Limbah"
 description: "Pemantauan berkala kualitas air limbah keluaran: perencanaan sampling, pengambilan sampel, pengujian laboratorium, dan rekap hasil untuk pelaporan."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:04:00Z
-updatedDate: "2026-10-18T15:35:10Z"
+updatedDate: "2026-12-06T15:06:36Z"
 draft: false
 image: "/images/illustrations/pemantauan-air-limbah.svg"
 imageAlt: "Botol sampel air limbah, pita ukur kertas, dan catatan lapangan"
+featuredImage: "/images/services/pemantauan-kualitas-air-limbah-01.webp"
+featuredImageAlt: "Pengambilan sampel air limbah di outlet IPAL"
 socialImage: "/images/social/pemantauan-air-limbah.webp"
 serviceCategory: laboratorium
 order: 30
@@ -100,6 +102,18 @@ blocks:
         purpose: "Dokumentasi kondisi titik pengambilan sampel dan pengukuran lapangan saat sampling."
       - name: "Rekap tren kinerja"
         purpose: "Ringkasan hasil antarperiode untuk kebutuhan evaluasi dan pelaporan periodik Anda."
+  - component: gallery
+    id: dokumentasi
+    heading: "Dokumentasi kegiatan"
+    description: "Proses pemantauan air limbah, mulai dari pengambilan sampel hingga pembahasan hasil dan pelaporan."
+    columns: 2
+    items:
+      - src: "/images/services/pemantauan-kualitas-air-limbah-02.webp"
+        alt: "Analisis dan penelaahan data kualitas air"
+        caption: "Analisis dan penelaahan data kualitas air hasil pemantauan."
+      - src: "/images/services/pemantauan-kualitas-air-limbah-03.webp"
+        alt: "Evaluasi kepatuhan dan diskusi pelaporan"
+        caption: "Evaluasi hasil pemantauan dan pembahasan kebutuhan pelaporan."
   - component: faq
     id: faq-pemantauan
     heading: "Pertanyaan umum"

@@ -8,7 +8,7 @@ title: "Konsultansi UKL–UPL"
 description: "Penyusunan dokumen atau formulir UKL–UPL untuk kegiatan yang tidak wajib AMDAL, dengan pendampingan proses persetujuan lingkungan di instansi yang berwenang."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:00:00Z
-updatedDate: "2026-12-06T15:41:25Z"
+updatedDate: "2026-12-06T21:38:47Z"
 draft: false
 image: "/images/illustrations/ukl-upl.svg"
 imageAlt: "Dokumen UKL–UPL dengan daftar periksa dampak dan tanda persetujuan"
@@ -18,6 +18,12 @@ order: 90
 status: active
 eyebrow: "Layanan Perizinan"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah UKL–UPL"
+    items:
+      - term: "Upaya Pengelolaan Lingkungan dan Upaya Pemantauan Lingkungan (UKL–UPL)"
+        definition: "UKL–UPL adalah dokumen yang memuat upaya pengelolaan dan pemantauan lingkungan hidup untuk rencana usaha atau kegiatan yang tidak wajib AMDAL dan memenuhi kriteria sesuai ketentuan yang berlaku."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

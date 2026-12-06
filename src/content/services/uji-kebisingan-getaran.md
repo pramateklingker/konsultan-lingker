@@ -8,7 +8,7 @@ title: "Pengujian Kebisingan dan Getaran"
 description: "Pengukuran kebisingan dan getaran di lingkungan sekitar kegiatan untuk data kondisi awal kajian lingkungan dan pemantauan berkala."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T21:00:00Z
-updatedDate: "2026-12-06T15:41:22Z"
+updatedDate: "2026-12-06T21:38:44Z"
 draft: false
 image: "/images/illustrations/uji-kebisingan-getaran.svg"
 imageAlt: "Alat pengukur kebisingan dengan gelombang suara dan laporan hasil pengukuran"
@@ -18,6 +18,12 @@ order: 150
 status: active
 eyebrow: "Kebisingan dan Getaran"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah kebisingan dan getaran"
+    items:
+      - term: "Kebisingan dan Getaran Lingkungan"
+        definition: "Kebisingan dan getaran lingkungan adalah gangguan suara dan gerakan mekanis yang merambat melalui udara atau media lain dan dapat diukur pada lokasi serta kondisi tertentu untuk menilai keadaan lingkungan sekitar."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

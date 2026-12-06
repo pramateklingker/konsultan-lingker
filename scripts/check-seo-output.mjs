@@ -146,13 +146,80 @@ for (const file of pages) {
   }
 
   const jsonLdBlocks = [...html.matchAll(/<script\b(?=[^>]*\btype=["']application\/ld\+json["'])[^>]*>([\s\S]*?)<\/script>/gi)];
+  const pageJsonLdObjects = [];
   for (const block of jsonLdBlocks) {
     try {
       const data = JSON.parse(block[1]);
       jsonLdChecked++;
       validateJsonLd(data, page, failures);
+      collectJsonLdObjects(data, pageJsonLdObjects);
     } catch (error) {
       failures.push(`${page}: invalid JSON-LD (${error instanceof Error ? error.message : String(error)})`);
+    }
+  }
+
+  const expectedTermsByPage = {
+    'layanan/konsultasi-perizinan-lingkungan/index.html': [
+      'Perizinan Lingkungan',
+      'Konsultan Perizinan Lingkungan',
+    ],
+    'layanan/laboratorium-lingkungan/index.html': [
+      'Laboratorium Lingkungan',
+    ],
+    'layanan/pemantauan-kualitas-air-limbah/index.html': [
+      'Pemantauan Kualitas Air Limbah',
+    ],
+    'layanan/riksa-uji-k3-lingkungan-kerja/index.html': [
+      'Riksa Uji K3 Lingkungan Kerja',
+    ],
+    'layanan/biomonitoring/index.html': [
+      'Biomonitoring Paparan Bahan Kimia',
+    ],
+    'layanan/greenship-building-assessment/index.html': [
+      'Greenship',
+    ],
+    'layanan/rohs-soc-test/index.html': [
+      'RoHS',
+      'Substances of Concern (SoC)',
+    ],
+    'layanan/konsultasi-perizinan-lingkungan/amdal/index.html': [
+      'Analisis Mengenai Dampak Lingkungan (AMDAL)',
+    ],
+    'layanan/konsultasi-perizinan-lingkungan/ukl-upl/index.html': [
+      'Upaya Pengelolaan Lingkungan dan Upaya Pemantauan Lingkungan (UKL–UPL)',
+    ],
+    'layanan/konsultasi-perizinan-lingkungan/persetujuan-teknis-air-limbah/index.html': [
+      'Persetujuan Teknis Air Limbah',
+    ],
+    'layanan/laboratorium-lingkungan/uji-air-limbah/index.html': [
+      'Pengujian Air Limbah',
+    ],
+    'layanan/laboratorium-lingkungan/uji-kualitas-air/index.html': [
+      'Pengujian Kualitas Air',
+    ],
+    'layanan/laboratorium-lingkungan/uji-udara-ambien/index.html': [
+      'Udara Ambien',
+    ],
+    'layanan/laboratorium-lingkungan/uji-emisi-cerobong/index.html': [
+      'Emisi Cerobong',
+    ],
+    'layanan/laboratorium-lingkungan/uji-kebisingan-getaran/index.html': [
+      'Kebisingan dan Getaran Lingkungan',
+    ],
+  };
+  const expectedTerms = expectedTermsByPage[page];
+  if (expectedTerms) {
+    const definedTerms = pageJsonLdObjects.filter((item) => item['@type'] === 'DefinedTerm');
+    if (definedTerms.length !== expectedTerms.length) {
+      failures.push(`${page}: expected exactly ${expectedTerms.length} DefinedTerm JSON-LD nodes, found ${definedTerms.length}`);
+    }
+    for (const name of expectedTerms) {
+      const term = definedTerms.find((item) => item.name === name);
+      if (!term) failures.push(`${page}: missing DefinedTerm JSON-LD for "${name}"`);
+      else {
+        if (typeof term.description !== 'string' || !term.description.trim()) failures.push(`${page}: DefinedTerm "${name}" must have a non-empty description`);
+        if ('inLanguage' in term) failures.push(`${page}: DefinedTerm "${name}" must not have inLanguage (not valid for DefinedTerm)`);
+      }
     }
   }
 }
@@ -265,6 +332,16 @@ if (failures.length) {
   process.exitCode = 1;
 } else {
   console.log(`SEO output check passed: ${pagesChecked} HTML pages, ${jsonLdChecked} valid JSON-LD blocks, ${socialImagesChecked} local social images, ${rasterFallbackChecked ? 'WebP and SVG social fallbacks' : 'social fallback validation incomplete'}, robots.txt, and sitemap.xml.`);
+}
+
+function collectJsonLdObjects(value, output) {
+  if (Array.isArray(value)) {
+    value.forEach((item) => collectJsonLdObjects(item, output));
+    return;
+  }
+  if (!value || typeof value !== 'object') return;
+  output.push(value);
+  if (Array.isArray(value['@graph'])) value['@graph'].forEach((item) => collectJsonLdObjects(item, output));
 }
 
 function validateJsonLd(data, page, failures) {

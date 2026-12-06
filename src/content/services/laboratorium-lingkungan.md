@@ -7,7 +7,7 @@ title: "Laboratorium Lingkungan"
 description: "Pengujian sampel lingkungan melalui mitra laboratorium: air, udara, emisi, kebisingan, getaran, tanah, dan biota dengan laporan terdokumentasi."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:02:00Z
-updatedDate: "2026-12-06T15:41:15Z"
+updatedDate: "2026-12-06T21:38:37Z"
 draft: false
 image: "/images/illustrations/laboratorium-lingkungan.svg"
 imageAlt: "Labu ukur, botol reagen, dan botol sampel untuk pengujian lingkungan"
@@ -19,6 +19,12 @@ order: 20
 status: active
 eyebrow: "Layanan Laboratorium"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah laboratorium lingkungan"
+    items:
+      - term: "Laboratorium Lingkungan"
+        definition: "Laboratorium Lingkungan adalah laboratorium yang memiliki sertifikat akreditasi untuk pengujian parameter kualitas lingkungan dan pengambilan contoh uji sesuai peraturan, serta identitas registrasi resmi untuk mendukung pengelolaan lingkungan hidup."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

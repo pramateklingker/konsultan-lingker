@@ -8,7 +8,7 @@ title: "Konsultansi AMDAL"
 description: "Penyusunan dokumen AMDAL beserta KA-ANDAL, ANDAL, dan RKL–RPL untuk kegiatan berdampak penting, dengan pendampingan rapat pembahasan hingga penelaahan instansi."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T16:00:00Z
-updatedDate: "2026-12-06T15:41:11Z"
+updatedDate: "2026-12-06T21:38:33Z"
 draft: false
 image: "/images/illustrations/amdal.svg"
 imageAlt: "Tumpukan dokumen AMDAL dengan daftar kajian dan tanda pemeriksaan"
@@ -18,6 +18,12 @@ order: 80
 status: active
 eyebrow: "Layanan Perizinan"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah AMDAL"
+    items:
+      - term: "Analisis Mengenai Dampak Lingkungan (AMDAL)"
+        definition: "AMDAL adalah kajian mengenai dampak penting suatu rencana usaha atau kegiatan terhadap lingkungan hidup sebagai dasar pengambilan keputusan dan pemenuhan persyaratan lingkungan sesuai ketentuan yang berlaku."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

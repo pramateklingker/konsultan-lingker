@@ -7,7 +7,7 @@ title: "Pemantauan Kualitas Air Limbah"
 description: "Pemantauan berkala kualitas air limbah keluaran: perencanaan sampling, pengambilan sampel, pengujian laboratorium, dan rekap hasil untuk pelaporan."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:04:00Z
-updatedDate: "2026-12-06T15:41:16Z"
+updatedDate: "2026-12-06T21:38:38Z"
 draft: false
 image: "/images/illustrations/pemantauan-air-limbah.svg"
 imageAlt: "Botol sampel air limbah, pita ukur kertas, dan catatan lapangan"
@@ -19,6 +19,12 @@ order: 30
 status: active
 eyebrow: "Pemantauan Air Limbah"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah pemantauan air limbah"
+    items:
+      - term: "Pemantauan Kualitas Air Limbah"
+        definition: "Pemantauan kualitas air limbah adalah kegiatan pengambilan sampel dan pengujian berkala pada air limbah untuk memperoleh data yang digunakan dalam evaluasi pengelolaan serta pelaporan sesuai persyaratan kegiatan."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

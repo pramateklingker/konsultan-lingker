@@ -7,7 +7,7 @@ title: "Pengujian Pendukung Bangunan Hijau Greenship"
 description: "Pengujian kualitas air, udara dalam ruang, kenyamanan termal, visual, dan akustik sebagai pendukung penilaian bangunan hijau (Greenship)."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:10:00Z
-updatedDate: "2026-12-06T15:41:13Z"
+updatedDate: "2026-12-06T21:38:35Z"
 draft: false
 image: "/images/illustrations/greenship.svg"
 imageAlt: "Gedung bertingkat dengan daftar titik pengukuran kenyamanan dalam ruang"
@@ -17,6 +17,12 @@ order: 60
 status: active
 eyebrow: "Greenship"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah Greenship"
+    items:
+      - term: "Greenship"
+        definition: "Greenship adalah sistem penilaian bangunan hijau yang dikembangkan Green Building Council Indonesia; pengujian lingkungan dapat menyediakan data pendukung penilaian, tetapi bukan penerbitan sertifikasi."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

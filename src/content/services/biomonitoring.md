@@ -7,7 +7,7 @@ title: "Biomonitoring Paparan Bahan Kimia"
 description: "Pengukuran paparan bahan kimia pada pekerja melalui pengujian spesimen: pelarut organik dan logam berat, dengan perlindungan data kesehatan."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:08:00Z
-updatedDate: "2026-12-06T15:41:12Z"
+updatedDate: "2026-12-06T21:38:34Z"
 draft: false
 image: "/images/illustrations/biomonitoring.svg"
 imageAlt: "Tabung spesimen berlabel bersama formulir dan catatan pengambilan sampel"
@@ -17,6 +17,12 @@ order: 50
 status: active
 eyebrow: "Biomonitoring"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah biomonitoring"
+    items:
+      - term: "Biomonitoring Paparan Bahan Kimia"
+        definition: "Biomonitoring paparan bahan kimia adalah pengukuran zat atau hasil metabolismenya dalam spesimen biologis untuk membantu menilai paparan pekerja; hasilnya bukan diagnosis medis dan perlu ditafsirkan dalam konteks pemeriksaan kesehatan kerja."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

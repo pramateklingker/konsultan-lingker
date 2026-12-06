@@ -7,7 +7,7 @@ title: "Konsultasi dan Perizinan Lingkungan"
 description: "Pendampingan penyusunan dokumen lingkungan dan pengurusan persetujuan: AMDAL, UKL–UPL, SPPL, ANDALALIN, persetujuan teknis, hingga SLO."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:00:00Z
-updatedDate: "2026-12-06T15:41:14Z"
+updatedDate: "2026-12-06T21:38:36Z"
 draft: false
 image: "/images/illustrations/perizinan-lingkungan.svg"
 imageAlt: "Dokumen lingkungan yang ditandai tanda verifikasi dan cap persetujuan"
@@ -91,6 +91,14 @@ blocks:
         description: "Pendampingan pengajuan, penyelesaian permintaan perbaikan, dan keikutsertaan dalam rapat penelaahan bila diadakan."
       - title: "Serah terima dan tindak lanjut"
         description: "Penyerahan dokumen final beserta rangkuman kewajiban pengelolaan dan pemantauan yang harus dijalankan setelah persetujuan terbit."
+  - component: glossary
+    id: pengertian-istilah
+    heading: "Pengertian istilah"
+    items:
+      - term: "Perizinan Lingkungan"
+        definition: "Perizinan lingkungan adalah rangkaian persetujuan dan dokumen lingkungan yang diperlukan untuk suatu rencana atau kegiatan usaha. Persyaratan yang berlaku ditentukan berdasarkan skala dan risiko kegiatan serta peraturan yang relevan; istilah ini tidak merujuk pada satu jenis izin saja."
+      - term: "Konsultan Perizinan Lingkungan"
+        definition: "Konsultan perizinan lingkungan adalah tenaga ahli atau badan usaha jasa yang membantu pelaku usaha menyusun kajian dan dokumen lingkungan serta mengurus persetujuan lingkungan sesuai ketentuan pemerintah Indonesia. Konsultan berperan menghubungkan pemenuhan regulasi lingkungan hidup dengan kelancaran perizinan usaha, termasuk melalui sistem OSS-RBA."
   - component: document-list
     id: keluaran
     title: "Hasil yang Anda terima"

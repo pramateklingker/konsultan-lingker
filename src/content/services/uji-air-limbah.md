@@ -8,7 +8,7 @@ title: "Pengujian Air Limbah"
 description: "Pengambilan sampel dan pengujian kualitas air limbah di laboratorium lingkungan untuk mendukung pemantauan berkala dan persyaratan pelaporan kegiatan Anda."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:28:00Z
-updatedDate: "2026-12-06T15:41:20Z"
+updatedDate: "2026-12-06T21:38:42Z"
 draft: false
 image: "/images/illustrations/uji-air-limbah.svg"
 imageAlt: "Botol sampel dan laporan hasil pengujian air limbah di laboratorium"
@@ -18,6 +18,12 @@ order: 110
 status: active
 eyebrow: "Pengujian Air Limbah"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah pengujian air limbah"
+    items:
+      - term: "Pengujian Air Limbah"
+        definition: "Pengujian air limbah adalah pemeriksaan sampel air limbah menggunakan metode analisis yang sesuai untuk menghasilkan data karakteristik sampel pada parameter yang ditetapkan."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

@@ -7,7 +7,7 @@ title: "Pengujian RoHS dan SoC"
 description: "Pengujian bahan berbahaya pada produk dan material, termasuk logam berat, senyawa bromin, dan ftalat, dengan lingkup menurut material serta pasar tujuan."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:12:00Z
-updatedDate: "2026-12-06T15:41:19Z"
+updatedDate: "2026-12-06T21:38:41Z"
 draft: false
 image: "/images/illustrations/rohs-soc.svg"
 imageAlt: "Komponen elektronik dan sampel material yang disiapkan untuk pengujian bahan berbahaya"
@@ -17,6 +17,14 @@ order: 70
 status: active
 eyebrow: "RoHS dan SoC"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah RoHS dan SoC"
+    items:
+      - term: "RoHS"
+        definition: "RoHS adalah pembatasan penggunaan bahan berbahaya tertentu pada peralatan listrik dan elektronik berdasarkan ketentuan yang berlaku di pasar tujuan; daftar zat dan batasnya harus diperiksa terhadap ketentuan yang relevan."
+      - term: "Substances of Concern (SoC)"
+        definition: "Substances of Concern (SoC) adalah bahan yang menjadi perhatian dalam produk atau material berdasarkan persyaratan pelanggan, regulasi, atau pasar tertentu; cakupannya tidak selalu sama dengan daftar RoHS."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

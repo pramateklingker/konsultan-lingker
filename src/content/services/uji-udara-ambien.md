@@ -8,7 +8,7 @@ title: "Pengujian Udara Ambien"
 description: "Pengukuran kualitas udara ambien di lingkungan sekitar lokasi kegiatan untuk data kondisi awal kajian lingkungan dan pemantauan berkala."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:39:00Z
-updatedDate: "2026-12-06T15:41:24Z"
+updatedDate: "2026-12-06T21:38:46Z"
 draft: false
 image: "/images/illustrations/uji-udara-ambien.svg"
 imageAlt: "Alat pemantau udara di lapangan dan laporan hasil pengujian udara ambien"
@@ -18,6 +18,12 @@ order: 130
 status: active
 eyebrow: "Pengujian Udara Ambien"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah udara ambien"
+    items:
+      - term: "Udara Ambien"
+        definition: "Udara ambien adalah udara bebas di lingkungan sekitar yang berada pada lapisan troposfer bumi, di atas permukaan tanah, dan memengaruhi kesehatan manusia, makhluk hidup, serta unsur lingkungan lainnya."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

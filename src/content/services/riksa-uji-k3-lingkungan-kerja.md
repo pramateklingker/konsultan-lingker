@@ -7,7 +7,7 @@ title: "Riksa Uji K3 Lingkungan Kerja"
 description: "Pemeriksaan dan pengujian faktor fisik, kimia, dan biologi lingkungan kerja: kebisingan, pencahayaan, ventilasi, gas, mikroorganisme, dan higiene sanitasi."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:06:00Z
-updatedDate: "2026-12-06T15:41:18Z"
+updatedDate: "2026-12-06T21:38:40Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Petugas memeriksa faktor lingkungan kerja dengan alat ukur"
@@ -19,6 +19,12 @@ order: 40
 status: active
 eyebrow: "K3 Lingkungan Kerja"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah riksa uji lingkungan kerja"
+    items:
+      - term: "Riksa Uji K3 Lingkungan Kerja"
+        definition: "Riksa uji K3 lingkungan kerja adalah pemeriksaan dan pengujian faktor fisik, kimia, dan biologi di tempat kerja untuk memperoleh data kondisi lingkungan kerja sebagai bahan pengelolaan dan pengawasan K3."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

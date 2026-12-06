@@ -8,7 +8,7 @@ title: "Konsultansi Persetujuan Teknis Air Limbah"
 description: "Pendampingan pengurusan persetujuan teknis instalasi pengelolaan air limbah, mulai dari penelaahan persyaratan teknis hingga pengajuan ke instansi yang berwenang."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:20:00Z
-updatedDate: "2026-12-06T15:41:17Z"
+updatedDate: "2026-12-06T21:38:39Z"
 draft: false
 image: "/images/illustrations/persetujuan-teknis-air-limbah.svg"
 imageAlt: "Dokumen persetujuan teknis dengan diagram instalasi pengelolaan air limbah"
@@ -18,6 +18,12 @@ order: 100
 status: active
 eyebrow: "Layanan Perizinan"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah persetujuan teknis air limbah"
+    items:
+      - term: "Persetujuan Teknis Air Limbah"
+        definition: "Persetujuan Teknis Air Limbah adalah persetujuan yang menetapkan persyaratan teknis pengelolaan air limbah bagi usaha atau kegiatan sesuai ketentuan yang berlaku dan kondisi kegiatannya."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

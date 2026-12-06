@@ -8,7 +8,7 @@ title: "Pengujian Kualitas Air"
 description: "Pengambilan sampel dan pengujian kualitas air lingkungan seperti air permukaan dan air tanah untuk data studi lingkungan, pemantauan, dan kebutuhan perusahaan Anda."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:34:00Z
-updatedDate: "2026-12-06T15:41:23Z"
+updatedDate: "2026-12-06T21:38:45Z"
 draft: false
 image: "/images/illustrations/uji-kualitas-air.svg"
 imageAlt: "Tabung sampel air dan laporan hasil pengujian kualitas air"
@@ -18,6 +18,12 @@ order: 120
 status: active
 eyebrow: "Pengujian Air Lingkungan"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah kualitas air"
+    items:
+      - term: "Pengujian Kualitas Air"
+        definition: "Pengujian kualitas air adalah analisis sampel air untuk memperoleh data karakteristiknya berdasarkan parameter dan metode yang ditentukan sesuai tujuan pengujian."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

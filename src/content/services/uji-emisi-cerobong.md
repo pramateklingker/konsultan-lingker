@@ -8,7 +8,7 @@ title: "Pengujian Emisi Cerobong"
 description: "Pengujian emisi sumber tidak bergerak pada saluran pembuangan udara seperti cerobong untuk pemenuhan pemantauan berkala dan persyaratan kegiatan Anda."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:48:00Z
-updatedDate: "2026-12-06T15:41:21Z"
+updatedDate: "2026-12-06T21:38:43Z"
 draft: false
 image: "/images/illustrations/uji-emisi-cerobong.svg"
 imageAlt: "Cerobong kegiatan dengan alat pengukur emisi dan laporan hasil pengujian"
@@ -18,6 +18,12 @@ order: 140
 status: active
 eyebrow: "Pengujian Emisi"
 blocks:
+  - component: glossary
+    id: glosarium
+    heading: "Istilah emisi cerobong"
+    items:
+      - term: "Emisi Cerobong"
+        definition: "Emisi cerobong adalah zat, energi, atau komponen lain yang dilepaskan ke udara melalui saluran pembuangan dari sumber tidak bergerak, seperti cerobong proses atau peralatan pembakaran."
   - component: section
     id: kebutuhan
     heading: "Kebutuhan yang ditangani"

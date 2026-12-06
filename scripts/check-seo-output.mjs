@@ -393,6 +393,28 @@ function validateJsonLd(data, page, failures) {
       if (item.url && !isAbsoluteHttpUrl(item.url)) {
         failures.push(`${page}: Service JSON-LD url must be an absolute HTTP(S) URL`);
       }
+      
+      // Lewati validasi FAQ/HowTo untuk halaman induk direktori utama "/layanan/"
+      const isLayananRoot = page === 'layanan/index.html';
+      
+      if (!isLayananRoot) {
+        // Pastikan setiap halaman layanan memiliki FAQPage dan HowTo
+        const hasFaq = objects.some((obj) => {
+          const t = obj['@type'];
+          return Array.isArray(t) ? t.includes('FAQPage') : t === 'FAQPage';
+        });
+        const hasHowTo = objects.some((obj) => {
+          const t = obj['@type'];
+          return Array.isArray(t) ? t.includes('HowTo') : t === 'HowTo';
+        });
+
+        if (!hasFaq) {
+          failures.push(`${page}: Service page is missing FAQPage JSON-LD (set "faq" blocks in frontmatter)`);
+        }
+        if (!hasHowTo) {
+          failures.push(`${page}: Service page is missing HowTo JSON-LD (set "process-timeline" or "steps" blocks in frontmatter)`);
+        }
+      }
     }
     if (types.includes('BreadcrumbList')) {
       if (!Array.isArray(item.itemListElement) || item.itemListElement.length === 0) {

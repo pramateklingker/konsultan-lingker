@@ -7,8 +7,8 @@ parent: riksa-uji-k3-lingkungan-kerja
 title: "Pemeriksaan dan Pengujian Faktor Fisika Lingkungan Kerja"
 description: "Pemeriksaan faktor fisika lingkungan kerja meliputi iklim kerja, kebisingan, getaran, gelombang radio atau mikro, radiasi ultraviolet, medan magnet statis, tekanan udara ekstrem, dan pencahayaan sesuai potensi pajanan."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T00:00:00Z
-updatedDate: "2026-12-07T00:00:00Z"
+pubDate: 2026-10-18T03:00:00Z
+updatedDate: "2026-12-06T22:51:30Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Petugas melakukan pengukuran faktor fisika di lingkungan kerja"
@@ -168,6 +168,6 @@ blocks:
     heading: "Layanan induk"
     description: "Pemeriksaan faktor fisika merupakan bagian dari layanan Riksa Uji K3 Lingkungan Kerja."
     variant: listing
-    columns: 1
+    columns: 2
     parent: riksa-uji-k3-lingkungan-kerja
 ---

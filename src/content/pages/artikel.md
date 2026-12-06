@@ -10,7 +10,7 @@ keywords:
   - artikel lingkungan
   - edukasi pengujian lingkungan
 pubDate: 2026-10-17T02:08:00Z
-updatedDate: "2026-12-06T15:06:25Z"
+updatedDate: "2026-12-06T22:51:32Z"
 draft: false
 blocks:
   - component: page-header

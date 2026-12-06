@@ -8,8 +8,8 @@ title: "Tips Memilih Metode Uji Air Limbah"
 description: "Panduan memilih metode pengujian air limbah yang tepat agar hasil laboratorium akurat dan sesuai dengan regulasi lingkungan yang berlaku."
 draft: false
 pubDate: 2025-10-19T09:00:00Z
-updatedDate: "2026-10-18T23:57:12Z"
-image: "/images/illustrations/uji-air-limbah.svg"
+updatedDate: "2026-12-06T22:51:29Z"
+image: "/images/articles/tips-memilih-metode-uji-air-limbah.webp"
 imageAlt: "Analisis air limbah di laboratorium"
 relatedType: service
 relatedId: 11

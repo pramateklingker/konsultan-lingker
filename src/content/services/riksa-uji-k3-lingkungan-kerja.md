@@ -7,7 +7,7 @@ title: "Riksa Uji K3 Lingkungan Kerja"
 description: "Pemeriksaan dan pengujian faktor fisika, kimia, biologi, ergonomi, psikologi, kualitas udara dalam ruangan, serta higiene dan sanitasi tempat kerja."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:06:00Z
-updatedDate: "2026-12-07T00:00:00Z"
+updatedDate: "2026-12-06T22:51:31Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Petugas memeriksa faktor lingkungan kerja dengan alat ukur"

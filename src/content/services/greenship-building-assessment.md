@@ -7,7 +7,7 @@ title: "Pengujian Pendukung Bangunan Hijau Greenship"
 description: "Pengujian kualitas air, udara dalam ruang, kenyamanan termal, visual, dan akustik sebagai pendukung penilaian bangunan hijau (Greenship)."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:10:00Z
-updatedDate: "2026-10-18T15:35:07Z"
+updatedDate: "2026-12-06T15:41:13Z"
 draft: false
 image: "/images/illustrations/greenship.svg"
 imageAlt: "Gedung bertingkat dengan daftar titik pengukuran kenyamanan dalam ruang"
@@ -112,9 +112,4 @@ blocks:
         answer: "Pengujian dijadwalkan saat gedung beroperasi dalam kondisi normal agar hasil mencerminkan kondisi nyata. Waktu pelaksanaan disesuaikan dengan tahap penilaian yang sedang ditempuh."
       - question: "Apakah hasil pengujian menjamin skor tertentu?"
         answer: "Tidak ada jaminan skor. Hasil pengujian menunjukkan kondisi terukur pada saat pelaksanaan dan menjadi bahan penilaian. Bila ada nilai yang belum sesuai, hasil pengujian dapat menjadi dasar perbaikan sebelum penilaian dilakukan."
-  - component: cta
-    id: cta-layanan
-    heading: "Perlu pengujian pendukung bangunan hijau?"
-    message: "Sampaikan kriteria penilaian yang dituju, kami bantu menyusun rencana pengujian pendukungnya."
-    button: "Hubungi kami"
 ---

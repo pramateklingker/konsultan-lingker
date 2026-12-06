@@ -8,7 +8,7 @@ title: "Pengujian Kualitas Air"
 description: "Pengambilan sampel dan pengujian kualitas air lingkungan seperti air permukaan dan air tanah untuk data studi lingkungan, pemantauan, dan kebutuhan perusahaan Anda."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:34:00Z
-updatedDate: "2026-12-06T15:06:42Z"
+updatedDate: "2026-12-06T15:41:23Z"
 draft: false
 image: "/images/illustrations/uji-kualitas-air.svg"
 imageAlt: "Tabung sampel air dan laporan hasil pengujian kualitas air"
@@ -112,9 +112,4 @@ blocks:
         answer: "Waktu pengambilan sampel menyesuaikan tujuan pengujian dan kondisi lingkungan di titik sampel, misalnya periode operasional kegiatan. Rekomendasi waktu dikonfirmasi saat konsultasi agar hasil dapat dibandingkan antar periode."
       - question: "Apakah hasil uji bisa dibandingkan antar periode?"
         answer: "Bisa, dengan syarat titik, waktu, dan cara pengambilan sampel konsisten antar periode. Itulah alasan kami menyarankan menjaga catatan titik dan metode pengambilan sampel, termasuk menggunakan hasil periode sebelumnya sebagai referensi."
-  - component: cta
-    id: cta-layanan
-    heading: "Perlu data kualitas air lingkungan?"
-    message: "Kirim informasi lokasi kegiatan, sumber air, dan tujuan pengujian Anda, kami bantu menyusun rencana titik sampel dan pengujian yang sesuai."
-    button: "Hubungi kami"
 ---

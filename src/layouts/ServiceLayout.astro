@@ -4,6 +4,7 @@ import BaseLayout from './BaseLayout.astro';
 import SiteHeader from '../components/shared/SiteHeader.astro';
 import SiteFooter from '../components/shared/SiteFooter.astro';
 import Breadcrumb from '../components/shared/Breadcrumb.astro';
+import ServiceContextualCta from '../components/shared/ServiceContextualCta.astro';
 import { ui } from '../config/ui.ts';
 import '../styles/global.css';
 
@@ -51,14 +52,6 @@ const heroImageAlt = service.data.featuredImage
       <slot name="related" />
     </article>
   </main>
-  <section class="bg-emerald-950 text-white">
-    <div class="mx-auto flex max-w-7xl flex-col gap-5 px-5 py-10 sm:flex-row sm:items-center sm:justify-between lg:py-12">
-      <div class="max-w-2xl">
-        <h2 class="font-display text-xl font-extrabold tracking-tight text-white">{ui.article.ctaHeading}</h2>
-        <p class="mt-2 leading-7 text-emerald-100/85">{ui.article.ctaText}</p>
-      </div>
-      <a href="/layanan/" class="inline-flex shrink-0 items-center justify-center rounded-full bg-amber-400 px-6 py-3 text-sm font-bold text-emerald-950 no-underline transition hover:bg-amber-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400">{ui.article.ctaButton}</a>
-    </div>
-  </section>
+  <ServiceContextualCta service={service} href={path} />
   <SiteFooter serviceTitle={pageTitle} />
 </BaseLayout>

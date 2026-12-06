@@ -7,7 +7,7 @@ title: "Riksa Uji K3 Lingkungan Kerja"
 description: "Pemeriksaan dan pengujian faktor fisik, kimia, dan biologi lingkungan kerja: kebisingan, pencahayaan, ventilasi, gas, mikroorganisme, dan higiene sanitasi."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:06:00Z
-updatedDate: "2026-12-06T15:06:38Z"
+updatedDate: "2026-12-06T15:41:18Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Petugas memeriksa faktor lingkungan kerja dengan alat ukur"
@@ -126,9 +126,4 @@ blocks:
         answer: "Pengujian dilakukan sesuai jadwal ketentuan pengawasan K3 yang berlaku, saat ada perubahan signifikan pada proses atau area kerja, atau saat diperlukan data untuk keperluan audit dan pengajuan ke instansi."
       - question: "Apakah kami perlu menghentikan operasi saat pengujian?"
         answer: "Umumnya pengujian dilakukan pada kondisi operasi normal agar data mencerminkan kondisi kerja yang sebenarnya. Kami koordinasikan jadwal pengujian dengan manajemen agar tidak mengganggu aktivitas kritis."
-  - component: cta
-    id: cta-layanan
-    heading: "Perlu riksa uji faktor lingkungan kerja?"
-    message: "Sampaikan area kerja dan faktor lingkungan yang perlu diperiksa, kami bantu menyiapkan pemeriksaan dan dokumennya."
-    button: "Hubungi kami"
 ---

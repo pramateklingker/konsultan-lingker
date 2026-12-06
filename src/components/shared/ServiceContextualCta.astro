@@ -1,0 +1,17 @@
+---
+import ContextualCta from './ContextualCta.astro';
+import { ui } from '../../config/ui.ts';
+
+import { servicePath } from '../../utils/services.ts';
+
+const { service } = Astro.props;
+const href = servicePath(service);
+const serviceTitle = service.data.title;
+---
+<ContextualCta
+  id="cta-layanan"
+  title={service.data.ctaHeading ?? ui.contextualCta.heading.replace('{service}', serviceTitle)}
+  text={service.data.ctaText ?? ui.contextualCta.text.replaceAll('{service}', serviceTitle)}
+  buttonLabel={service.data.ctaButton ?? ui.contextualCta.button}
+  href={href}
+/>

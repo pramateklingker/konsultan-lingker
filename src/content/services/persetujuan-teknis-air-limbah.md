@@ -8,7 +8,7 @@ title: "Konsultansi Persetujuan Teknis Air Limbah"
 description: "Pendampingan pengurusan persetujuan teknis instalasi pengelolaan air limbah, mulai dari penelaahan persyaratan teknis hingga pengajuan ke instansi yang berwenang."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:20:00Z
-updatedDate: "2026-12-06T15:06:37Z"
+updatedDate: "2026-12-06T15:41:17Z"
 draft: false
 image: "/images/illustrations/persetujuan-teknis-air-limbah.svg"
 imageAlt: "Dokumen persetujuan teknis dengan diagram instalasi pengelolaan air limbah"
@@ -112,9 +112,4 @@ blocks:
         answer: "Bisa. Proses pemeriksaan tetap dapat diikuti dengan melengkapi dokumen sesuai kondisi eksisting. Perbedaannya, pemeriksaan kesesuaian dilakukan terhadap instalasi yang sudah ada, dan catatan yang muncul bisa berbeda dibanding kegiatan yang belum berjalan."
       - question: "Apakah persetujuan teknis dijamin terbit?"
         answer: "Tidak. Keputusan persetujuan adalah kewenangan instansi. Yang kami kerjakan adalah dokumen teknis yang lengkap dan sesuai, berkas yang tertib, serta penanganan tanggapan pemeriksaan yang cepat."
-  - component: cta
-    id: cta-layanan
-    heading: "Perlu persetujuan teknis air limbah?"
-    message: "Kirim ringkasan jenis kegiatan, timbulan air limbah, dan tahap pembangunan Anda, kami bantu memetakan persyaratan dan data yang perlu disiapkan."
-    button: "Hubungi kami"
 ---

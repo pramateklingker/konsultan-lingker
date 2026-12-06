@@ -7,7 +7,7 @@ title: "Pengujian RoHS dan SoC"
 description: "Pengujian bahan berbahaya pada produk dan material, termasuk logam berat, senyawa bromin, dan ftalat, dengan lingkup menurut material serta pasar tujuan."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:12:00Z
-updatedDate: "2026-10-18T15:35:12Z"
+updatedDate: "2026-12-06T15:41:19Z"
 draft: false
 image: "/images/illustrations/rohs-soc.svg"
 imageAlt: "Komponen elektronik dan sampel material yang disiapkan untuk pengujian bahan berbahaya"
@@ -112,9 +112,4 @@ blocks:
         answer: "Sampel perlu mewakili material atau bagian yang akan dinilai. Jumlah dan bentuk sampel per parameter dikonfirmasi sebelum pengiriman, dan bila diperlukan penyiapan sampel dilakukan di laboratorium."
       - question: "Apakah hasil pengujian berarti produk otomatis memenuhi regulasi?"
         answer: "Hasil pengujian adalah data kadar bahan pada sampel yang diuji. Penilaian kepatuhan produk terhadap regulasi tertentu menjadi keputusan pemilik produk, dan hasil pengujian dapat digunakan sebagai bagian dari dokumen kepatuhan tersebut."
-  - component: cta
-    id: cta-layanan
-    heading: "Perlu pengujian RoHS atau SoC?"
-    message: "Sampaikan jenis material dan pasar tujuan produk, kami bantu menyusun daftar parameter yang sesuai."
-    button: "Hubungi kami"
 ---

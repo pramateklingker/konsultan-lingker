@@ -8,7 +8,7 @@ title: "Pengujian Udara Ambien"
 description: "Pengukuran kualitas udara ambien di lingkungan sekitar lokasi kegiatan untuk data kondisi awal kajian lingkungan dan pemantauan berkala."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T20:39:00Z
-updatedDate: "2026-12-06T15:06:43Z"
+updatedDate: "2026-12-06T15:41:24Z"
 draft: false
 image: "/images/illustrations/uji-udara-ambien.svg"
 imageAlt: "Alat pemantau udara di lapangan dan laporan hasil pengujian udara ambien"
@@ -112,9 +112,4 @@ blocks:
         answer: "Pengambilan sampel udara ambien memerlukan durasi tertentu agar hasilnya mewakili kondisi lingkungan, dan durasi ini berbeda untuk setiap jenis pengukuran. Durasi dan jadwal akan dikonfirmasi saat konsultasi, termasuk antisipasi terhadap kondisi cuaca."
       - question: "Apakah hasil pengukuran selalu sama antar periode?"
         answer: "Belum tentu. Hasil pengukuran dipengaruhi kondisi cuaca dan aktivitas lingkungan saat pengambilan sampel. Perbandingan antar periode tetap dapat dilakukan asalkan titik, waktu, dan metode pengambilan sampel konsisten."
-  - component: cta
-    id: cta-layanan
-    heading: "Perlu pengujian udara ambien?"
-    message: "Kirim informasi lokasi kegiatan dan tujuan pengukuran Anda, kami bantu menyusun rencana titik pemantauan dan jadwal pengambilan sampelnya."
-    button: "Hubungi kami"
 ---

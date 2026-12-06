@@ -7,7 +7,7 @@ title: "Pemantauan Kualitas Air Limbah"
 description: "Pemantauan berkala kualitas air limbah keluaran: perencanaan sampling, pengambilan sampel, pengujian laboratorium, dan rekap hasil untuk pelaporan."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:04:00Z
-updatedDate: "2026-12-06T15:06:36Z"
+updatedDate: "2026-12-06T15:41:16Z"
 draft: false
 image: "/images/illustrations/pemantauan-air-limbah.svg"
 imageAlt: "Botol sampel air limbah, pita ukur kertas, dan catatan lapangan"
@@ -126,9 +126,4 @@ blocks:
         answer: "Hasil dibacakan bersama beserta saran tindak lanjutnya, misalnya evaluasi kinerja pengolahan dan pengujian ulang pada periode berikutnya sesuai ketentuan yang berlaku."
       - question: "Apakah hasil pemantauan bisa dipakai untuk pelaporan ke instansi?"
         answer: "Ya, hasil disusun mengikuti format pengujian yang berlaku. Sebutkan persyaratan pelaporan yang melekat pada perizinan Anda sejak awal agar parameter dan metodenya sesuai."
-  - component: cta
-    id: cta-layanan
-    heading: "Perlu jadwal pemantauan air limbah?"
-    message: "Sampaikan kondisi instalasi pengolahan dan persyaratan pemantauannya, kami bantu menyusun jadwal dan pelaksanaannya."
-    button: "Hubungi kami"
 ---

@@ -7,7 +7,7 @@ title: "Biomonitoring Paparan Bahan Kimia"
 description: "Pengukuran paparan bahan kimia pada pekerja melalui pengujian spesimen: pelarut organik dan logam berat, dengan perlindungan data kesehatan."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:08:00Z
-updatedDate: "2026-10-18T15:35:06Z"
+updatedDate: "2026-12-06T15:41:12Z"
 draft: false
 image: "/images/illustrations/biomonitoring.svg"
 imageAlt: "Tabung spesimen berlabel bersama formulir dan catatan pengambilan sampel"
@@ -112,9 +112,4 @@ blocks:
         answer: "Data pribadi dan data kesehatan peserta diperlakukan sebagai data rahasia. Penyampaian hasil mengikuti kesepakatan yang dibuat sebelum pemeriksaan, termasuk bentuk laporan agregat untuk kebutuhan manajemen."
       - question: "Zat apa saja yang dapat diperiksa?"
         answer: "Secara umum mencakup kelompok pelarut organik seperti benzena, toluena, xilena, aseton, dan metil isobutil keton, serta logam berat seperti timbal, merkuri, kadmium, kromium heksavalen, dan arsen. Cakupan pastinya dikonfirmasi sesuai bahan yang digunakan di tempat kerja Anda."
-  - component: cta
-    id: cta-layanan
-    heading: "Perlu program biomonitoring pekerja?"
-    message: "Sampaikan jenis bahan kimia yang digunakan di tempat kerja Anda, kami bantu menyusun rancangan pemeriksaan biomonitoringnya."
-    button: "Hubungi kami"
 ---

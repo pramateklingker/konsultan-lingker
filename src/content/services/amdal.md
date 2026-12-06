@@ -8,7 +8,7 @@ title: "Konsultansi AMDAL"
 description: "Penyusunan dokumen AMDAL beserta KA-ANDAL, ANDAL, dan RKL–RPL untuk kegiatan berdampak penting, dengan pendampingan rapat pembahasan hingga penelaahan instansi."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T16:00:00Z
-updatedDate: "2026-12-06T15:06:33Z"
+updatedDate: "2026-12-06T15:41:11Z"
 draft: false
 image: "/images/illustrations/amdal.svg"
 imageAlt: "Tumpukan dokumen AMDAL dengan daftar kajian dan tanda pemeriksaan"
@@ -114,9 +114,4 @@ blocks:
         answer: "Waktunya bergantung pada skala kegiatan, kedalaman kajian, kelengkapan data awal, dan jadwal rapat penelaahan instansi. Estimasi per tahap diberikan setelah informasi kegiatan dan lokasi tersedia."
       - question: "Apakah dokumen AMDAL dijamin disetujui?"
         answer: "Tidak. Keputusan penelaahan adalah kewenangan instansi. Yang kami kerjakan adalah dokumen yang lengkap sesuai ketentuan, proses yang tertib, dan penanganan tanggapan yang cepat."
-  - component: cta
-    id: cta-layanan
-    heading: "Perlu AMDAL untuk kegiatan Anda?"
-    message: "Kirim ringkasan jenis kegiatan, lokasi, dan skala rencana usaha Anda, kami bantu menilai kewajiban AMDAL dan data yang perlu disiapkan."
-    button: "Hubungi kami"
 ---

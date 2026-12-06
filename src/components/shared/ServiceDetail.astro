@@ -39,7 +39,7 @@ const faqJsonLd = faqItems.length > 0 ? {
   })),
 } : null;
 
-const howToJsonLd = stepsBlock && howToSteps.length > 0 ? {
+const howToJsonLd = (stepsBlock && howToSteps.length > 0) ? {
   '@type': 'HowTo',
   '@id': `${serviceUrl}#howto`,
   name: stepsBlock.heading,
@@ -50,7 +50,23 @@ const howToJsonLd = stepsBlock && howToSteps.length > 0 ? {
     name: item.title,
     text: item.text,
   })),
-} : null;
+} : (service.data.blocks.find((block) => block.component === 'process-timeline') ? (() => {
+  const timeline = service.data.blocks.find((block) => block.component === 'process-timeline');
+  const steps = timeline && 'steps' in timeline ? timeline.steps : [];
+  if (!steps || steps.length === 0) return null;
+  return {
+    '@type': 'HowTo',
+    '@id': `${serviceUrl}#howto`,
+    name: timeline.title,
+    inLanguage: 'id-ID',
+    step: steps.map((item, index) => ({
+      '@type': 'HowToStep',
+      position: index + 1,
+      name: item.title,
+      text: item.description,
+    })),
+  };
+})() : null);
 
 const jsonLd = [
   serviceSchema({
@@ -63,6 +79,15 @@ const jsonLd = [
   }),
   ...(faqJsonLd ? [faqJsonLd] : []),
   ...(howToJsonLd ? [howToJsonLd] : []),
+  ...service.data.blocks
+    .filter((block) => block.component === 'glossary')
+    .flatMap((block) => 'items' in block ? block.items : [])
+    .map((item, index) => ({
+      '@type': 'DefinedTerm',
+      '@id': `${serviceUrl}#term-${index + 1}`,
+      name: item.term,
+      description: item.definition,
+    })),
 ];
 
 const articles = await getCollection('articles');

@@ -147,4 +147,11 @@ blocks:
         answer: "Pada umumnya pemeriksaan direncanakan agar kondisi yang dinilai mewakili kegiatan kerja sebenarnya. Kebutuhan penghentian atau pengaturan aktivitas tertentu akan dikoordinasikan terlebih dahulu berdasarkan metode, risiko, dan keselamatan pelaksanaan."
       - question: "Dokumen apa yang perlu disiapkan?"
         answer: "Umumnya berupa denah area, informasi proses dan aktivitas, daftar bahan atau SDS, jadwal kerja, data pemeriksaan terdahulu bila ada, serta informasi akses dan PIC lokasi. Kebutuhan dokumen dapat berbeda sesuai ruang lingkup."
+  - component: service-list
+    id: sub-layanan
+    heading: "Pendalaman ruang lingkup pemeriksaan"
+    description: "Pelajari rincian pemeriksaan untuk setiap kelompok faktor lingkungan kerja. Halaman sub-layanan akan ditambahkan secara bertahap."
+    variant: listing
+    columns: 2
+    parent: riksa-uji-k3-lingkungan-kerja
 ---

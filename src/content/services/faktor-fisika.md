@@ -1,6 +1,6 @@
 ---
 id: 19
-ulid: "01MFXK3FISIKA000000000001"
+ulid: "01MFXK3F5K9X4Q8N2R6T7V0W1Z"
 type: service
 slug: faktor-fisika
 parent: riksa-uji-k3-lingkungan-kerja

@@ -150,7 +150,7 @@ blocks:
   - component: service-list
     id: sub-layanan
     heading: "Pendalaman ruang lingkup pemeriksaan"
-    description: "Pelajari rincian pemeriksaan untuk setiap kelompok faktor lingkungan kerja. Halaman sub-layanan akan ditambahkan secara bertahap."
+    description: "Pelajari rincian pemeriksaan faktor fisika, termasuk delapan kelompok parameter dan cara penentuan pengukurannya."
     variant: listing
     columns: 2
     parent: riksa-uji-k3-lingkungan-kerja

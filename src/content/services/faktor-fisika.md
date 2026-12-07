@@ -57,18 +57,24 @@ blocks:
         href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-fisika/iklim-kerja/"
         description: "Evaluasi tekanan panas dan tekanan dingin melalui penilaian kondisi termal, pengukuran ISBB bila relevan, analisis beban kerja dan pola pajanan, serta rekomendasi pengendalian. Pelajari ruang lingkup pemeriksaan iklim kerja."
       - title: "Kebisingan"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-fisika/kebisingan/"
         description: "Evaluasi tingkat kebisingan di area kerja, baik kebisingan kontinu, terputus-putus, impulsif, maupun impulsif berulang. Penentuan titik dan durasi pengukuran mempertimbangkan sumber suara, pola operasi, serta posisi pekerja."
       - title: "Getaran"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-fisika/getaran/"
         description: "Pemeriksaan getaran yang diterima seluruh tubuh maupun getaran yang diteruskan melalui tangan dan lengan saat menggunakan perkakas atau mengoperasikan peralatan. Penilaian mempertimbangkan sumber, arah, durasi, dan pola pajanan."
       - title: "Gelombang radio atau gelombang mikro"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-fisika/gelombang-radio-gelombang-mikro/"
         description: "Evaluasi pajanan dari peralatan atau proses yang menghasilkan medan elektromagnetik pada rentang frekuensi radio atau gelombang mikro. Pemeriksaan ditujukan pada tempat kerja yang memang memiliki sumber relevan."
       - title: "Radiasi ultraviolet"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-fisika/radiasi-ultraviolet/"
         description: "Penilaian pajanan radiasi UV dari sumber alami maupun buatan, misalnya proses pengelasan atau peralatan yang menggunakan sumber ultraviolet. Lokasi, durasi aktivitas, dan posisi pekerja menjadi pertimbangan pemeriksaan."
       - title: "Medan magnet statis"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-fisika/medan-magnet-statis/"
         description: "Evaluasi medan magnet statis pada area dengan peralatan atau proses yang menghasilkan medan magnet relevan. Pemeriksaan dilakukan berdasarkan identifikasi sumber dan kemungkinan pajanan pekerja."
       - title: "Tekanan udara ekstrem"
         description: "Penilaian kondisi tekanan udara di atas atau di bawah tekanan normal, misalnya pada pekerjaan bawah air, ruang bertekanan, atau lingkungan kerja khusus. Ini bukan parameter rutin untuk kantor atau tempat kerja biasa."
       - title: "Pencahayaan"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-fisika/pencahayaan/"
         description: "Pengukuran tingkat pencahayaan alami dan buatan pada bidang kerja atau area aktivitas. Evaluasi mempertimbangkan jenis pekerjaan, kebutuhan ketelitian visual, tata letak lampu, potensi bayangan, dan kesilauan."
   - component: section
     id: pendekatan-pengukuran
@@ -96,8 +102,8 @@ blocks:
   - component: note
     id: catatan-cakupan
     variant: info
-    title: "Tidak semua delapan parameter selalu diukur"
-    text: "Delapan kelompok di atas merupakan klasifikasi faktor fisika dalam regulasi, bukan paket pengukuran wajib yang otomatis diterapkan pada setiap perusahaan. Parameter aktual dipilih berdasarkan sumber bahaya dan potensi pajanan di tempat kerja. Contohnya, tekanan udara ekstrem hanya relevan pada pekerjaan atau fasilitas dengan kondisi tekanan khusus."
+    title: "Tidak semua parameter selalu diukur"
+    text: "Delapan kelompok di atas merupakan klasifikasi faktor fisika dalam regulasi, bukan paket pengukuran wajib yang otomatis diterapkan pada setiap perusahaan. Pendalaman pada situs ini mencakup Iklim Kerja, Kebisingan, Getaran, Gelombang Radio atau Gelombang Mikro, Radiasi Ultraviolet, Medan Magnet Statis, dan Pencahayaan. Tekanan udara ekstrem tetap tercantum sebagai kelompok regulasi, tetapi tidak dibuat sebagai halaman sublayanan tersendiri. Parameter aktual dipilih berdasarkan sumber bahaya dan potensi pajanan di tempat kerja."
   - component: checklist-card
     id: persiapan
     title: "Data yang perlu disiapkan"

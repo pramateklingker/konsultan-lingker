@@ -17,12 +17,19 @@ export function isPillar(service: ServiceEntry): boolean {
 }
 
 /**
- * URL publik satu layanan. Pilar di `/layanan/<slug>/`, anak di
- * `/layanan/<pilar>/<slug>/` — hierarki mengikuti data `parent`.
+ * URL publik mengikuti rantai parent: pilar/anak/topik.
+ * Contoh: /layanan/riksa-uji-k3-lingkungan-kerja/faktor-fisika/iklim-kerja/
  */
-export function servicePath(service: ServiceEntry): string {
-  const parent = service.data.parent;
-  return parent ? `/layanan/${parent}/${service.data.slug}/` : `/layanan/${service.data.slug}/`;
+export function servicePath(service: ServiceEntry, services?: ServiceEntry[]): string {
+  const bySlug = new Map((services ?? []).map((entry) => [entry.data.slug, entry]));
+  const segments = [service.data.slug];
+  let parentSlug = service.data.parent;
+  while (parentSlug) {
+    segments.unshift(parentSlug);
+    parentSlug = bySlug.get(parentSlug)?.data.parent;
+    if (!services && parentSlug) break;
+  }
+  return `/layanan/${segments.join('/')}/`;
 }
 
 /** Breadcrumb layanan: Beranda > Layanan > (Pilar) > Layanan. */
@@ -77,8 +84,9 @@ export function serviceHierarchyErrors(services: ServiceEntry[]): string[] {
       errors.push(`"${service.data.slug}": parent "${parent}" tidak ditemukan`);
       continue;
     }
-    if (parentService.data.parent) {
-      errors.push(`"${service.data.slug}": parent "${parent}" bukan pilar (hierarki maksimal dua tingkat)`);
+    const grandparent = parentService.data.parent ? bySlug.get(parentService.data.parent) : undefined;
+    if (grandparent?.data.parent) {
+      errors.push(`"${service.data.slug}": hierarki layanan melebihi tiga tingkat`);
     }
     if (!isActiveService(parentService)) {
       errors.push(`"${service.data.slug}": parent "${parent}" tidak aktif`);

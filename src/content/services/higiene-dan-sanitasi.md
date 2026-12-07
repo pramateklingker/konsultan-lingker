@@ -7,8 +7,8 @@ parent: riksa-uji-k3-lingkungan-kerja
 title: "Pemeriksaan Higiene dan Sanitasi Tempat Kerja"
 description: "Pemeriksaan kondisi bangunan, toilet, air bersih, fasilitas cuci tangan, pengelolaan limbah, fasilitas kebersihan, ventilasi, dan housekeeping untuk mendukung tempat kerja yang sehat dan layak."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T08:30:00Z
-updatedDate: "2026-12-07T08:30:00Z"
+pubDate: 2026-12-07T01:30:06Z
+updatedDate: "2026-12-07T01:37:50Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan higiene dan sanitasi di lingkungan kerja"

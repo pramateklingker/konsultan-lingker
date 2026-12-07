@@ -7,8 +7,8 @@ parent: riksa-uji-k3-lingkungan-kerja
 title: "Pemeriksaan dan Pengujian Faktor Kimia Lingkungan Kerja"
 description: "Identifikasi dan evaluasi pajanan bahan kimia di udara tempat kerja, meliputi gas, uap, debu, fume, mist, dan partikulat berdasarkan bahan, proses, jalur pajanan, serta standar yang berlaku."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T08:30:00Z
-updatedDate: "2026-12-07T08:30:00Z"
+pubDate: 2026-12-07T01:30:01Z
+updatedDate: "2026-12-07T01:37:48Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan faktor kimia di lingkungan kerja"

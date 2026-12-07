@@ -7,8 +7,8 @@ parent: riksa-uji-k3-lingkungan-kerja
 title: "Pemeriksaan Kualitas Udara Dalam Ruangan (KUDR)"
 description: "Evaluasi kondisi udara ruang kerja tertutup, termasuk ventilasi, suhu, kelembapan, sirkulasi, serta kontaminan fisik, kimia, dan biologi yang relevan dengan fungsi ruang dan sumber pencemar."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T08:30:00Z
-updatedDate: "2026-12-07T08:30:00Z"
+pubDate: 2026-12-07T01:30:05Z
+updatedDate: "2026-12-07T01:37:51Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan kualitas udara dalam ruangan di lingkungan kerja"

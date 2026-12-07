@@ -7,8 +7,8 @@ parent: riksa-uji-k3-lingkungan-kerja
 title: "Pemeriksaan dan Penilaian Faktor Ergonomi Kerja"
 description: "Evaluasi kesesuaian postur, metode kerja, gerakan berulang, desain fasilitas dan peralatan, serta aktivitas manual handling untuk mengenali risiko gangguan muskuloskeletal dan kelelahan."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T08:30:00Z
-updatedDate: "2026-12-07T08:30:00Z"
+pubDate: 2026-12-07T01:30:03Z
+updatedDate: "2026-12-07T01:37:47Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan faktor ergonomi di lingkungan kerja"

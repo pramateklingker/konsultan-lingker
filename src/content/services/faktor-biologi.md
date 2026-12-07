@@ -7,8 +7,8 @@ parent: riksa-uji-k3-lingkungan-kerja
 title: "Pemeriksaan dan Penilaian Faktor Biologi Lingkungan Kerja"
 description: "Identifikasi dan penilaian potensi pajanan mikroorganisme, toksin, alergen, serta bahaya biologis lain melalui penelusuran sumber, media, jalur penularan, dan kondisi kerja."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T08:30:00Z
-updatedDate: "2026-12-07T08:30:00Z"
+pubDate: 2026-12-07T01:30:02Z
+updatedDate: "2026-12-07T01:37:46Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan faktor biologi di lingkungan kerja"

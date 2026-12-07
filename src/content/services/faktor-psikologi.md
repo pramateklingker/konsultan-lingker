@@ -7,8 +7,8 @@ parent: riksa-uji-k3-lingkungan-kerja
 title: "Penilaian Faktor Psikologi dan Risiko Psikososial Kerja"
 description: "Evaluasi faktor psikologi dan psikososial yang berkaitan dengan desain serta pengorganisasian pekerjaan, termasuk beban kerja, ketidakjelasan dan konflik peran, pengembangan karier, serta tanggung jawab terhadap orang lain."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T08:30:00Z
-updatedDate: "2026-12-07T08:30:00Z"
+pubDate: 2026-12-07T01:30:04Z
+updatedDate: "2026-12-07T01:37:49Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan faktor psikologi di lingkungan kerja"

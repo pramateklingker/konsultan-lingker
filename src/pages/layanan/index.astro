@@ -35,7 +35,7 @@ const jsonLd = [
           name: page.data.title,
           items: services.map((service) => ({
             name: service.data.title,
-            url: `${base}${servicePath(service)}`,
+            url: `${base}${servicePath(service, allServices)}`,
           })),
         }),
       ]

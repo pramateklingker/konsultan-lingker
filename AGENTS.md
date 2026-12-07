@@ -60,7 +60,7 @@ Catatan type-check: `tsc --noEmit` hanya memeriksa berkas `.ts`, bukan frontmatt
 /                        beranda
 /tentang-kami/
 /legalitas-dan-akreditasi/
-/layanan/  +  /layanan/<pilar>/  +  /layanan/<pilar>/<anak>/
+/layanan/  +  /layanan/<pilar>/  +  /layanan/<pilar>/<anak>/  +  /layanan/<pilar>/<anak>/<topik>/
 /panduan/  +  /panduan/<slug>/
 /artikel/  +  /artikel/<slug>/
 /faq/
@@ -71,13 +71,14 @@ URL memakai istilah Indonesia sesuai `docs/PRD-MIGRASI-WEBSITE.md`. Jangan mengu
 
 ## Hierarki layanan
 
-- Tujuh **pilar** tidak punya `parent`; **anak** wajib menulis `parent: <slug-pilar>` di frontmatter. Maksimal dua tingkat.
-- URL tidak boleh di-hardcode. Gunakan `servicePath()` dari `src/utils/services.ts` di tautan, sitemap, dan JSON-LD.
+- Tujuh **pilar** tidak punya `parent`; **anak** wajib menulis `parent: <slug-pilar>`; **topik** wajib menulis `parent: <slug-anak>`. Maksimal tiga tingkat (pilar → anak → topik).
+- URL tidak boleh di-hardcode. Gunakan `servicePath()` dari `src/utils/services.ts` di tautan, sitemap, dan JSON-LD. Untuk topik, kirim seluruh koleksi `services` sebagai argumen kedua agar rantai parent sampai pilar ikut terbentuk.
 - Halaman pilar mendaftar anaknya lewat blok `service-list` dengan `parent: <slug-pilar>` (lihat `src/content/services/laboratorium-lingkungan.md`).
+- Halaman anak mendaftar topiknya lewat blok `feature-card-grid` dengan `href` per item (lihat kartu "Iklim kerja" di `src/content/services/faktor-fisika.md`).
 - Halaman `/layanan/` memakai blok `service-list` dengan `groupBy: pillar`.
-- Breadcrumb visual dan `BreadcrumbList` berasal dari `serviceBreadcrumb()` agar label dan URL konsisten.
+- Breadcrumb visual dan `BreadcrumbList` berasal dari `serviceBreadcrumb()` agar label dan URL konsisten, termasuk topik tiga tingkat.
 - URL flat lama anak layanan dialihkan 301 di `vercel.json`; tambahkan entri baru bila memindahkan slug.
-- `scripts/check-service-hierarchy.mjs` menggagalkan build bila `parent` tidak ada, bukan pilar, atau tidak aktif.
+- `scripts/check-service-hierarchy.mjs` menggagalkan build bila `parent` tidak ada, tidak aktif, membentuk siklus, atau hierarki melebihi tiga tingkat.
 
 ## Menambah / mengubah halaman
 

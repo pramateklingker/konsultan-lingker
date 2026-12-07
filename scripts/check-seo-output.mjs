@@ -206,6 +206,13 @@ for (const file of pages) {
     'layanan/laboratorium-lingkungan/uji-kebisingan-getaran/index.html': [
       'Kebisingan dan Getaran Lingkungan',
     ],
+    'layanan/riksa-uji-k3-lingkungan-kerja/faktor-fisika/iklim-kerja/index.html': [
+      'Iklim kerja',
+      'Tekanan panas',
+      'Tekanan dingin',
+      'ISBB / WBGT',
+      'Aklimatisasi',
+    ],
   };
   const expectedTerms = expectedTermsByPage[page];
   if (expectedTerms) {

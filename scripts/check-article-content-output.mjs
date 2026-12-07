@@ -41,6 +41,22 @@ for (const file of await markdownFiles(serviceContentDir)) {
   if (Number.isFinite(id)) serviceRecords.set(id, { slug, title, parent, ctaHeading, ctaText, ctaButton, inlineCtaId, available: !draft && active });
 }
 
+const serviceBySlug = new Map([...serviceRecords.values()].map((record) => [record.slug, record]));
+
+// URL layanan mengikuti rantai parent: pilar -> anak -> topik.
+function serviceUrlPath(slug) {
+  const segments = [slug];
+  const seen = new Set([slug]);
+  let record = serviceBySlug.get(slug);
+  while (record?.parent) {
+    if (seen.has(record.parent)) break;
+    seen.add(record.parent);
+    segments.unshift(record.parent);
+    record = serviceBySlug.get(record.parent);
+  }
+  return `/layanan/${segments.join('/')}/`;
+}
+
 for (const { contentDir, distDir, relatedType, pageType } of contentSources) {
   for (const file of await markdownFiles(contentDir)) {
   const label = relative(process.cwd(), file);
@@ -54,15 +70,15 @@ for (const { contentDir, distDir, relatedType, pageType } of contentSources) {
 
   const slug = unquote(frontmatter.match(/^slug:\s*(.+)$/m)?.[1] ?? path.basename(file, '.md'));
   const serviceRecord = pageType === 'service' ? serviceRecords.get(Number(frontmatter.match(/^id:\s*(\d+)\s*$/m)?.[1])) : undefined;
-  const servicePath = serviceRecord?.parent ? `/${distDir}/${serviceRecord.parent}/${slug}/` : `/${distDir}/${slug}/`;
-  const outputPath = pageType === 'service' ? servicePath.slice(1) : `${distDir}/${slug}/`;
+  const servicePath = pageType === 'service' ? serviceUrlPath(serviceRecord?.slug ?? slug) : `/${distDir}/${slug}/`;
+  const outputPath = servicePath.slice(1);
   const htmlPath = path.join(distRoot, outputPath, 'index.html');
 
   let html;
   try {
     html = await readFile(htmlPath, 'utf8');
   } catch {
-    errors.push(label + ': halaman terbit tidak ditemukan di "dist/' + distDir + '/' + slug + '/index.html"');
+    errors.push(label + ': halaman terbit tidak ditemukan di "' + outputPath + 'index.html"');
     continue;
   }
 
@@ -93,7 +109,7 @@ for (const { contentDir, distDir, relatedType, pageType } of contentSources) {
         : distDir === 'panduan' ? ui.guide.ctaButton : ui.article.ctaButton;
     const expectedHref = pageType === 'service'
       ? servicePath
-      : related?.available ? `/${distDir === 'artikel' ? 'layanan' : 'layanan'}/${related.parent ? `${related.parent}/` : ''}${related.slug}/` : '/layanan/';
+      : related?.available ? serviceUrlPath(related.slug) : '/layanan/';
 
     if (!ctaHtml.includes(`href="${expectedHref}"`)) {
       errors.push(label + ': tautan CTA seharusnya menuju "' + expectedHref + '"');
@@ -117,7 +133,7 @@ for (const { contentDir, distDir, relatedType, pageType } of contentSources) {
           heading: related.ctaHeading ?? ui.contextualCta.heading.replace('{service}', related.title),
           text: related.ctaText ?? ui.contextualCta.text.replaceAll('{service}', related.title),
           button: related.ctaButton ?? ui.contextualCta.button,
-          href: `/layanan/${related.parent ? `${related.parent}/` : ''}${related.slug}/`,
+          href: serviceUrlPath(related.slug),
         }
         : { heading: ui.article.ctaHeading, text: ui.article.ctaText, button: ui.article.ctaButton, href: '/layanan/' };
       if (!inlineHtml.includes(`href="${expectedInline.href}"`)) {

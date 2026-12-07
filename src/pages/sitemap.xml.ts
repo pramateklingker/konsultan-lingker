@@ -29,7 +29,7 @@ export const GET: APIRoute = async ({ site }) => {
       lastmod: item.data.updatedDate ?? item.data.pubDate,
     })),
     ...services.filter((item) => !item.data.draft).map((item) => ({
-      loc: `${base}${servicePath(item)}`,
+      loc: `${base}${servicePath(item, services)}`,
       lastmod: item.data.updatedDate ?? item.data.pubDate,
     })),
   ];

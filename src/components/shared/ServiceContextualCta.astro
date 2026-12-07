@@ -1,11 +1,13 @@
 ---
+import { getCollection } from 'astro:content';
 import ContextualCta from './ContextualCta.astro';
 import { ui } from '../../config/ui.ts';
 
 import { servicePath } from '../../utils/services.ts';
 
 const { service } = Astro.props;
-const href = servicePath(service);
+const allServices = await getCollection('services');
+const href = servicePath(service, allServices);
 const serviceTitle = service.data.title;
 ---
 <ContextualCta

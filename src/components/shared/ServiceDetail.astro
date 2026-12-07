@@ -13,8 +13,9 @@ export interface Props {
 }
 
 const { service, parent = null } = Astro.props;
-const path = servicePath(service);
-const breadcrumb = serviceBreadcrumb(service, parent);
+const allServices = await getCollection('services');
+const path = servicePath(service, allServices);
+const breadcrumb = serviceBreadcrumb(service, parent, allServices);
 const base = Astro.site?.toString().replace(/\/$/, '') || Astro.url.origin;
 const serviceUrl = new URL(path, base).toString();
 

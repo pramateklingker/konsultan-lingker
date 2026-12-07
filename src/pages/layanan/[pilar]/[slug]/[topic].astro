@@ -1,0 +1,39 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import ServiceDetail from '../../../../components/shared/ServiceDetail.astro';
+import { isActiveService } from '../../../../utils/services.ts';
+
+// Topik layanan: /layanan/<pilar>/<anak>/<topik>/.
+export async function getStaticPaths() {
+  const services = await getCollection('services');
+  const activeBySlug = new Map(
+    services.filter(isActiveService).map((service) => [service.data.slug, service]),
+  );
+
+  return services
+    .filter((service) => {
+      if (!isActiveService(service) || !service.data.parent) return false;
+      const parent = activeBySlug.get(service.data.parent);
+      return Boolean(parent?.data.parent && activeBySlug.has(parent.data.parent));
+    })
+    .map((service) => {
+      const parent = activeBySlug.get(service.data.parent as string) as CollectionEntry<'services'>;
+      const pillar = activeBySlug.get(parent.data.parent as string) as CollectionEntry<'services'>;
+      return {
+        params: {
+          pilar: pillar.data.slug,
+          slug: parent.data.slug,
+          topic: service.data.slug,
+        },
+        props: { service, parent },
+      };
+    });
+}
+
+const { service, parent } = Astro.props as {
+  service: CollectionEntry<'services'>;
+  parent: CollectionEntry<'services'>;
+};
+---
+<ServiceDetail service={service} parent={parent} />

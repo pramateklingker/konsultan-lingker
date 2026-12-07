@@ -91,6 +91,8 @@ Jangan menyalin logo, identitas, nomor kontak, testimoni, foto, sertifikat, izin
      /layanan/laboratorium-lingkungan/uji-kebisingan-getaran/
    /layanan/pemantauan-kualitas-air-limbah/
    /layanan/riksa-uji-k3-lingkungan-kerja/
+     /layanan/riksa-uji-k3-lingkungan-kerja/faktor-fisika/
+       /layanan/riksa-uji-k3-lingkungan-kerja/faktor-fisika/iklim-kerja/
    /layanan/biomonitoring/
    /layanan/greenship-building-assessment/
    /layanan/rohs-soc-test/
@@ -101,16 +103,16 @@ Jangan menyalin logo, identitas, nomor kontak, testimoni, foto, sertifikat, izin
 ```
 
 **Aturan hierarki:**
-- **Dua tingkat.** Tujuh layanan utama menjadi halaman pilar di `/layanan/<pilar>/`; jenis pengujian/dokumen di dalamnya menjadi halaman anak di `/layanan/<pilar>/<anak>/`. Tidak ada tingkat ketiga.
-- **Anak selalu di bawah pilar.** Tidak ada halaman anak di akar `/layanan/`. URL mencerminkan hierarki, bukan sebaliknya.
+- **Tiga tingkat.** Tujuh layanan utama menjadi halaman pilar di `/layanan/<pilar>/`; jenis pengujian/dokumen di dalamnya menjadi halaman anak di `/layanan/<pilar>/<anak>/`; topik yang perlu penjelasan mendalam menjadi halaman topik di `/layanan/<pilar>/<anak>/<topik>/`. Tidak ada tingkat keempat.
+- **Anak di bawah pilar; topik di bawah anak.** Tidak ada halaman anak di akar `/layanan/` dan tidak ada topik langsung di bawah pilar. URL mencerminkan hierarki, bukan sebaliknya.
 - **Pilar tetap punya isi.** Halaman pilar wajib memuat ringkasan pilar, cakupan, dan daftar anak — bukan halaman kosong yang hanya menampung tautan.
-- **Anak bersyarat.** Halaman anak hanya dibuat bila layanan terkonfirmasi dan ada informasi unik yang cukup; tanpa induk yang jelas, halaman tidak diterbitkan.
-- **Struktur harus terlihat, bukan hanya di URL.** Sediakan breadcrumb terlihat "Beranda > Layanan > <Pilar> > <Anak>", tautan balik ke pilar di setiap halaman anak, dan daftar anak di halaman pilar.
+- **Anak dan topik bersyarat.** Halaman anak/topik hanya dibuat bila layanan terkonfirmasi dan ada informasi unik yang cukup; tanpa induk yang jelas, halaman tidak diterbitkan.
+- **Struktur harus terlihat, bukan hanya di URL.** Sediakan breadcrumb terlihat "Beranda > Layanan > <Pilar> > <Anak> > <Topik>", tautan balik ke induk di setiap halaman, daftar anak di halaman pilar, dan tautan ke topik dari kartu di halaman anak.
 - **Konsisten di seluruh keluaran.** Canonical, `BreadcrumbList`, sitemap, dan tautan internal memakai URL bertingkat yang sama.
 - **Pengalihan.** Jika URL flat lama (`/layanan/<anak>/`) pernah terindeks atau dibagikan, sediakan pengalihan 301 ke URL bertingkat.
 - **Slug dipertahankan.** Slug layanan yang sudah ada tidak diubah; yang berubah hanya kedalaman URL, kecuali slug pilar baru yang belum pernah dipakai.
 
-**Catatan pemetaan:** pilar tanpa anak saat ini adalah Pemantauan Kualitas Air Limbah, Riksa Uji K3 Lingkungan Kerja, Biomonitoring, Greenship Building Assessment, dan RoHS & SoC Test. "Pemantauan Kualitas Air Limbah" (pilar mandiri) tetap dipisahkan dari "Pengujian Air Limbah" (anak Laboratorium Lingkungan) sesuai struktur situs referensi.
+**Catatan pemetaan:** pilar tanpa anak saat ini adalah Pemantauan Kualitas Air Limbah, Biomonitoring, Greenship Building Assessment, dan RoHS & SoC Test. Riksa Uji K3 Lingkungan Kerja memiliki anak Faktor Fisika, dan Faktor Fisika memiliki topik Iklim Kerja. "Pemantauan Kualitas Air Limbah" (pilar mandiri) tetap dipisahkan dari "Pengujian Air Limbah" (anak Laboratorium Lingkungan) sesuai struktur situs referensi.
 
 Ini merupakan arsitektur informasi dan usulan URL publik, bukan arahan teknis framework.
 

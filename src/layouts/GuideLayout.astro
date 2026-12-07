@@ -41,10 +41,10 @@ if (guide.data.relatedType === 'service' && guide.data.relatedId) {
   relatedService = services.find((s) => s.data.id === guide.data.relatedId && !s.data.draft && s.data.status === 'active');
   if (relatedService) {
     footerServiceTitle = relatedService.data.title;
-    relatedServiceHref = servicePath(relatedService);
+    relatedServiceHref = servicePath(relatedService, services);
     relatedServiceJsonLd = serviceSchema({
       base: siteUrl,
-      path: servicePath(relatedService),
+      path: servicePath(relatedService, services),
       title: relatedService.data.title,
       description: relatedService.data.description,
       image: relatedService.data.image,

@@ -41,7 +41,7 @@ if (article.data.relatedType === 'service' && article.data.relatedId) {
   relatedService = services.find((s) => s.data.id === article.data.relatedId && !s.data.draft && s.data.status === 'active');
   if (relatedService) {
     footerServiceTitle = relatedService.data.title;
-    relatedServiceHref = servicePath(relatedService);
+    relatedServiceHref = servicePath(relatedService, services);
 
     // Build related service JSON-LD
     const relServiceUrl = new URL(relatedServiceHref, siteUrl).toString();

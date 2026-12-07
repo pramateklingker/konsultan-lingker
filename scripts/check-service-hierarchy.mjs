@@ -1,5 +1,5 @@
-// Memvalidasi hierarki layanan (pilar -> anak) sebelum Astro membangun rute.
-// Setiap `parent` wajib menunjuk slug pilar yang ada, aktif, dan bukan anak lain.
+// Memvalidasi hierarki layanan (pilar -> anak -> topik) sebelum Astro membangun rute.
+// Setiap `parent` wajib menunjuk slug yang ada, aktif, maksimal tiga tingkat, dan tanpa siklus.
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 
@@ -38,21 +38,31 @@ for (const file of await markdownFiles(servicesDir)) {
 }
 
 for (const service of services.values()) {
-  if (!service.parent) continue;
-  if (service.parent === service.slug) {
-    errors.push(service.label + ': "parent" tidak boleh menunjuk dirinya sendiri');
-    continue;
-  }
-  const parent = services.get(service.parent);
-  if (!parent) {
-    errors.push(service.label + ': parent "' + service.parent + '" tidak ditemukan');
-    continue;
-  }
-  if (parent.parent) {
-    errors.push(service.label + ': parent "' + service.parent + '" bukan pilar (hierarki maksimal dua tingkat)');
-  }
-  if (!parent.active) {
-    errors.push(service.label + ': parent "' + service.parent + '" tidak aktif');
+  const visited = new Set([service.slug]);
+  let current = service;
+  let depth = 1;
+  while (current.parent) {
+    const parentSlug = current.parent;
+    if (visited.has(parentSlug)) {
+      errors.push(service.label + ': siklus parent terdeteksi pada "' + parentSlug + '"');
+      break;
+    }
+    const parent = services.get(parentSlug);
+    if (!parent) {
+      errors.push(service.label + ': parent "' + parentSlug + '" tidak ditemukan');
+      break;
+    }
+    visited.add(parentSlug);
+    depth++;
+    if (depth > 3) {
+      errors.push(service.label + ': hierarki layanan melebihi tiga tingkat');
+      break;
+    }
+    if (!parent.active) {
+      errors.push(service.label + ': parent "' + parentSlug + '" tidak aktif');
+      break;
+    }
+    current = parent;
   }
 }
 

@@ -7,8 +7,8 @@ parent: faktor-fisika
 title: "Pemeriksaan Pajanan Gelombang Radio dan Gelombang Mikro"
 description: "Evaluasi pajanan medan elektromagnetik frekuensi radio dan gelombang mikro dari pemancar, antena, pemanas industri, serta peralatan komunikasi atau proses yang relevan dengan keselamatan pekerja."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T00:30:00Z
-updatedDate: "2026-12-07T01:15:00Z"
+pubDate: 2026-12-07T01:45:03Z
+updatedDate: "2026-12-07T02:01:32Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan gelombang radio gelombang mikro di lingkungan kerja"

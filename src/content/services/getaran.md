@@ -7,8 +7,8 @@ parent: faktor-fisika
 title: "Pemeriksaan dan Pengukuran Getaran Lingkungan Kerja"
 description: "Pengukuran pajanan getaran lengan-tangan dan seluruh tubuh dari perkakas, mesin, kendaraan, serta peralatan kerja dengan mempertimbangkan arah, frekuensi, percepatan, durasi, dan cara kontak pekerja."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T00:30:00Z
-updatedDate: "2026-12-07T01:15:00Z"
+pubDate: 2026-12-07T01:45:02Z
+updatedDate: "2026-12-07T02:01:33Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan getaran di lingkungan kerja"

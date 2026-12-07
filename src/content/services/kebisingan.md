@@ -7,8 +7,8 @@ parent: faktor-fisika
 title: "Pemeriksaan dan Pengukuran Kebisingan Lingkungan Kerja"
 description: "Pengukuran tingkat kebisingan dan evaluasi pajanan suara di tempat kerja, meliputi kebisingan kontinu, terputus-putus, impulsif, dan impulsif berulang berdasarkan sumber, pola operasi, posisi pekerja, serta durasi pajanan."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T00:30:00Z
-updatedDate: "2026-12-07T01:15:00Z"
+pubDate: 2026-12-07T01:45:01Z
+updatedDate: "2026-12-07T02:01:34Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan kebisingan di lingkungan kerja"

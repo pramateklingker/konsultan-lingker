@@ -7,8 +7,8 @@ parent: faktor-fisika
 title: "Pemeriksaan dan Pengukuran Medan Magnet Statis di Tempat Kerja"
 description: "Evaluasi pajanan medan magnet statis pada fasilitas dan peralatan yang menghasilkan medan magnet kuat, dengan pemetaan intensitas, posisi pekerja, jarak, durasi, serta kondisi operasi."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T00:30:00Z
-updatedDate: "2026-12-07T01:15:00Z"
+pubDate: 2026-12-07T01:45:05Z
+updatedDate: "2026-12-07T02:01:35Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan medan magnet statis di lingkungan kerja"

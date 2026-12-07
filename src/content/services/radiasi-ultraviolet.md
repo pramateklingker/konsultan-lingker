@@ -7,8 +7,8 @@ parent: faktor-fisika
 title: "Pemeriksaan dan Pengukuran Radiasi Ultraviolet di Tempat Kerja"
 description: "Penilaian pajanan radiasi ultraviolet (UV) dari proses pengelasan, lampu germisida, UV curing, dan sumber buatan lain dengan mempertimbangkan panjang gelombang, iradiasi efektif, jarak, arah, serta durasi pajanan pekerja."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T00:30:00Z
-updatedDate: "2026-12-07T01:15:00Z"
+pubDate: 2026-12-07T01:45:04Z
+updatedDate: "2026-12-07T02:01:37Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan radiasi ultraviolet di lingkungan kerja"

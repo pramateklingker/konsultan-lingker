@@ -7,8 +7,8 @@ parent: faktor-fisika
 title: "Pemeriksaan dan Pengukuran Pencahayaan Tempat Kerja"
 description: "Pengukuran intensitas pencahayaan alami dan buatan pada area serta bidang kerja untuk menilai kecukupan penerangan sesuai jenis aktivitas, kebutuhan ketelitian visual, keselamatan, dan standar pencahayaan tempat kerja."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T00:30:00Z
-updatedDate: "2026-12-07T01:15:00Z"
+pubDate: 2026-12-07T01:45:06Z
+updatedDate: "2026-12-07T02:01:36Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan pencahayaan di lingkungan kerja"

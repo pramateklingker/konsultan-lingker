@@ -38,8 +38,17 @@ export function serviceBreadcrumb(service: ServiceEntry, parent?: ServiceEntry |
     { name: ui.nav.home, path: '/' },
     { name: ui.nav.services, path: '/layanan/' },
   ];
-  if (parent) items.push({ name: parent.data.title, path: servicePath(parent, services) });
-  items.push({ name: service.data.title, path: servicePath(service) });
+  const bySlug = new Map((services ?? []).map((entry) => [entry.data.slug, entry]));
+  const ancestors: ServiceEntry[] = [];
+  let current = parent ?? null;
+  while (current) {
+    ancestors.unshift(current);
+    current = current.data.parent ? bySlug.get(current.data.parent) ?? null : null;
+  }
+  for (const ancestor of ancestors) {
+    items.push({ name: ancestor.data.title, path: servicePath(ancestor, services) });
+  }
+  items.push({ name: service.data.title, path: servicePath(service, services) });
   return items;
 }
 

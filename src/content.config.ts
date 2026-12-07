@@ -171,6 +171,8 @@ const contentBlocks = z.discriminatedUnion('component', [
     title: z.string().min(1),
     columns: z.union([z.literal(2), z.literal(3)]).default(3),
     items: z.array(z.object({
+      id: z.string().min(1).optional(),
+      href: z.string().min(1).optional(),
       title: z.string().min(1),
       description: z.string().optional(),
       points: z.array(z.string().min(1)).optional(),

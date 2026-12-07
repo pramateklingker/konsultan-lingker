@@ -7,7 +7,7 @@ title: "Riksa Uji K3 Lingkungan Kerja"
 description: "Pemeriksaan dan pengujian faktor fisika, kimia, biologi, ergonomi, psikologi, kualitas udara dalam ruangan, serta higiene dan sanitasi tempat kerja."
 serviceArea: ["Indonesia"]
 pubDate: 2026-10-18T03:06:00Z
-updatedDate: "2026-12-06T23:12:17Z"
+updatedDate: "2026-12-07T00:10:56Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Petugas memeriksa faktor lingkungan kerja dengan alat ukur"
@@ -51,6 +51,7 @@ blocks:
     items:
       - title: "Faktor Fisika"
         id: faktor-fisika
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-fisika/"
         description: "Meliputi iklim kerja (panas atau dingin), kebisingan, getaran seluruh tubuh maupun lengan-tangan, gelombang radio atau gelombang mikro, radiasi ultraviolet, medan magnet statis, tekanan udara ekstrem, dan pencahayaan. Parameter dipilih berdasarkan sumber bahaya dan karakteristik aktivitas di lokasi kerja."
       - title: "Faktor Kimia"
         description: "Evaluasi potensi pajanan bahan kimia di udara tempat kerja, antara lain gas, uap, dan partikulat. Jenis zat yang diperiksa ditentukan dari bahan yang digunakan, proses produksi, lembar data keselamatan (SDS), serta jalur dan pola pajanan pekerja."

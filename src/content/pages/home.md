@@ -13,7 +13,7 @@ keywords:
   - AMDAL
   - UKL UPL
 pubDate: 2026-10-17T02:00:00Z
-updatedDate: "2026-12-06T23:12:19Z"
+updatedDate: "2026-12-07T00:10:58Z"
 draft: false
 socialImage: "/images/social/home-hero.webp"
 blocks:

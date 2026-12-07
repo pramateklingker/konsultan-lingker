@@ -33,12 +33,12 @@ export function servicePath(service: ServiceEntry, services?: ServiceEntry[]): s
 }
 
 /** Breadcrumb layanan: Beranda > Layanan > (Pilar) > Layanan. */
-export function serviceBreadcrumb(service: ServiceEntry, parent?: ServiceEntry | null) {
+export function serviceBreadcrumb(service: ServiceEntry, parent?: ServiceEntry | null, services?: ServiceEntry[]) {
   const items = [
     { name: ui.nav.home, path: '/' },
     { name: ui.nav.services, path: '/layanan/' },
   ];
-  if (parent) items.push({ name: parent.data.title, path: servicePath(parent) });
+  if (parent) items.push({ name: parent.data.title, path: servicePath(parent, services) });
   items.push({ name: service.data.title, path: servicePath(service) });
   return items;
 }

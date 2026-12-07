@@ -7,8 +7,8 @@ parent: faktor-fisika
 title: "Pemeriksaan dan Pengujian Iklim Kerja"
 description: "Evaluasi tekanan panas dan tekanan dingin di tempat kerja melalui penilaian kondisi termal, pengukuran ISBB bila relevan, analisis beban kerja dan pola pajanan, serta rekomendasi pengendalian."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-07T00:00:00Z
-updatedDate: "2026-12-07T00:00:00Z"
+pubDate: 2026-12-07T00:23:03Z
+updatedDate: "2026-12-07T00:44:09Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pengukuran kondisi iklim kerja di area produksi"

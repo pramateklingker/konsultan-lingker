@@ -54,7 +54,8 @@ blocks:
     columns: 2
     items:
       - title: "Iklim kerja"
-        description: "Penilaian tekanan panas atau dingin di area kerja. Pada kondisi panas, pengukuran dapat menggunakan Indeks Suhu Basah dan Bola (ISBB/WBGT) dengan mempertimbangkan suhu udara kering, suhu basah alami, suhu bola, beban kerja, dan pengaturan waktu kerja."
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-fisika/iklim-kerja/"
+        description: "Evaluasi tekanan panas dan tekanan dingin melalui penilaian kondisi termal, pengukuran ISBB bila relevan, analisis beban kerja dan pola pajanan, serta rekomendasi pengendalian. Pelajari ruang lingkup pemeriksaan iklim kerja."
       - title: "Kebisingan"
         description: "Evaluasi tingkat kebisingan di area kerja, baik kebisingan kontinu, terputus-putus, impulsif, maupun impulsif berulang. Penentuan titik dan durasi pengukuran mempertimbangkan sumber suara, pola operasi, serta posisi pekerja."
       - title: "Getaran"

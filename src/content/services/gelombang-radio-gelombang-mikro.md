@@ -89,6 +89,11 @@ blocks:
       - ["3–30 GHz","Densitas daya (mW/cm²), waktu pajanan"]
       - ["30–300 GHz","Densitas daya (mW/cm²), waktu pajanan"]
     note: "Nilai numerik dan rumus pada setiap rentang harus dibaca langsung dari Lampiran 1 bagian E, termasuk definisi frekuensi f dan ketentuan waktu pajanan. Pemilihan instrumen serta interpretasi harus dilakukan personel kompeten."
+  - component: note
+    id: kehati-hatian-redaksi-regulasi
+    variant: warning
+    title: "Perhatikan pembacaan rentang frekuensi dalam regulasi"
+    text: "Permenaker 5/2018 mendefinisikan radiasi gelombang radio atau gelombang mikro pada rentang 30 kHz sampai 300 GHz dan Lampiran 1 bagian E menyajikan tabel bertingkat dari 30 kHz hingga 300 GHz. Namun redaksi Pasal 12 ayat (2) dan ayat (3) menyebut batas sampai 300 MHz untuk gelombang radio dan di atas 300 GHz untuk gelombang mikro, sehingga terdapat ketidaksesuaian redaksional dengan rentang pada definisi dan tabel lampiran. Penentuan klasifikasi, parameter, dan NAB harus merujuk keseluruhan lampiran serta standar teknis tervalidasi yang sesuai frekuensi sumber; jangan menafsirkan batas Pasal 12 secara terpisah atau menganggap rentang 300 MHz sampai 300 GHz tidak memiliki acuan."
   - component: section
     id: metode-pemeriksaan
     heading: "Bagaimana pemeriksaan dilakukan?"

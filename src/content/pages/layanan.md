@@ -10,7 +10,7 @@ keywords:
   - layanan konsultan lingkungan
   - jasa pengujian lingkungan
 pubDate: 2026-10-17T02:04:00Z
-updatedDate: "2026-12-07T00:44:10Z"
+updatedDate: "2026-12-07T01:37:52Z"
 draft: false
 blocks:
   - component: page-header

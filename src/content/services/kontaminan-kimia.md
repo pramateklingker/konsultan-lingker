@@ -7,8 +7,8 @@ parent: kualitas-udara-dalam-ruangan
 title: "Pemeriksaan Kontaminan Kimia Udara Dalam Ruangan"
 description: "Evaluasi kontaminan gas dan uap terpilih di ruang kerja berdasarkan sumber emisi, proses, bahan, ventilasi, dan pola pajanan."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-09T17:40:03Z
-updatedDate: "2026-12-09T17:40:03Z"
+pubDate: 2026-12-08T17:00:00Z
+updatedDate: "2026-12-08T17:39:00Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan Kontaminan Kimia Udara Dalam Ruangan"

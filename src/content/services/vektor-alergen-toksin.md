@@ -12,7 +12,7 @@ updatedDate: "2026-12-08T13:05:31Z"
 draft: false
 image: "/images/illustrations/biologi-vektor-alergen.svg"
 imageAlt: "Pemantauan Vektor, Alergen, dan Toksin Biologis di Lingkungan Kerja"
-socialImage: "/images/social/vektor-alergen-toksin.webp"
+socialImage: "/images/social/biologi-vektor-alergen.webp"
 serviceCategory: k3-lingkungan-kerja
 order: 5
 status: active

@@ -12,7 +12,7 @@ updatedDate: "2026-12-08T13:04:31Z"
 draft: false
 image: "/images/illustrations/biologi-parasit.svg"
 imageAlt: "Penilaian Pajanan Parasit dan Protozoa di Lingkungan Kerja"
-socialImage: "/images/social/parasit.webp"
+socialImage: "/images/social/biologi-parasit.webp"
 serviceCategory: k3-lingkungan-kerja
 order: 4
 status: active

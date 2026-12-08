@@ -12,7 +12,7 @@ updatedDate: "2026-12-08T13:03:31Z"
 draft: false
 image: "/images/illustrations/biologi-virus.svg"
 imageAlt: "Penilaian Risiko Pajanan Virus di Lingkungan Kerja"
-socialImage: "/images/social/virus.webp"
+socialImage: "/images/social/biologi-virus.webp"
 serviceCategory: k3-lingkungan-kerja
 order: 3
 status: active

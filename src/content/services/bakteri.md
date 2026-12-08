@@ -12,7 +12,7 @@ updatedDate: "2026-12-08T13:01:31Z"
 draft: false
 image: "/images/illustrations/biologi-bakteri.svg"
 imageAlt: "Pemeriksaan Bakteri dan Toksinnya di Lingkungan Kerja"
-socialImage: "/images/social/bakteri.webp"
+socialImage: "/images/social/biologi-bakteri.webp"
 serviceCategory: k3-lingkungan-kerja
 order: 1
 status: active

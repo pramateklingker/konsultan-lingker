@@ -12,7 +12,7 @@ updatedDate: "2026-12-08T13:02:31Z"
 draft: false
 image: "/images/illustrations/biologi-jamur.svg"
 imageAlt: "Pemeriksaan Jamur dan Spora di Lingkungan Kerja"
-socialImage: "/images/social/jamur.webp"
+socialImage: "/images/social/biologi-jamur.webp"
 serviceCategory: k3-lingkungan-kerja
 order: 2
 status: active

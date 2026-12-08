@@ -8,7 +8,7 @@ title: "Pemeriksaan dan Penilaian Faktor Biologi Lingkungan Kerja"
 description: "Identifikasi dan penilaian potensi pajanan mikroorganisme, toksin, alergen, serta bahaya biologis lain melalui penelusuran sumber, media, jalur penularan, dan kondisi kerja."
 serviceArea: ["Indonesia"]
 pubDate: 2026-12-07T01:30:02Z
-updatedDate: "2026-12-07T01:37:46Z"
+updatedDate: "2026-12-08T14:00:01Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan faktor biologi di lingkungan kerja"
@@ -59,6 +59,26 @@ blocks:
         description: "Gigitan atau sengatan, vektor, hewan pembawa penyakit, tanaman beralergen, serta bahan biologis dari hewan."
       - title: "Laboratorium dan proses biologis"
         description: "Kultur, preparasi spesimen, fermentasi, proses bioteknologi, dan kegiatan yang memerlukan prosedur containment."
+  - component: feature-card-grid
+    id: sublayanan-agen-biologis
+    title: "Kelompok agen biologis yang dapat diperiksa"
+    columns: 2
+    items:
+      - title: "Bakteri dan toksinnya"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-biologi/bakteri/"
+        description: "Penilaian bakteri di udara, air, permukaan, bahan, dan proses kerja dengan target serta metode yang sesuai."
+      - title: "Jamur dan spora"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-biologi/jamur/"
+        description: "Pemeriksaan pertumbuhan jamur, spora, kelembapan, material terdampak, dan potensi pajanan bioaerosol."
+      - title: "Virus dan agen non-seluler"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-biologi/virus/"
+        description: "Penilaian risiko pajanan virus melalui droplet, aerosol, darah, cairan tubuh, spesimen, dan permukaan."
+      - title: "Parasit dan protozoa"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-biologi/parasit/"
+        description: "Penilaian pajanan parasit, protozoa, telur atau larva cacing, serta siklus penularan yang terkait pekerjaan."
+      - title: "Vektor, alergen, dan toksin biologis"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-biologi/vektor-alergen-toksin/"
+        description: "Pemantauan arthropoda, hewan invertebrata, alergen dan toksin tumbuhan, serta produk biologis berbahaya."
   - component: section
     id: parameter-penilaian
     heading: "Apa yang dinilai dalam pemeriksaan?"

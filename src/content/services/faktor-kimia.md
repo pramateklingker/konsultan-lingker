@@ -8,7 +8,7 @@ title: "Pemeriksaan dan Pengujian Faktor Kimia Lingkungan Kerja"
 description: "Identifikasi dan evaluasi pajanan bahan kimia di udara tempat kerja, meliputi gas, uap, debu, fume, mist, dan partikulat berdasarkan bahan, proses, jalur pajanan, serta standar yang berlaku."
 serviceArea: ["Indonesia"]
 pubDate: 2026-12-07T01:30:01Z
-updatedDate: "2026-12-07T01:37:48Z"
+updatedDate: "2026-12-08T12:20:01Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan faktor kimia di lingkungan kerja"
@@ -59,6 +59,23 @@ blocks:
         description: "Sambungan pipa, valve, tangki, drum, area pengisian, ruang penyimpanan, serta kegiatan pemindahan bahan."
       - title: "Pekerjaan nonrutin"
         description: "Pembersihan, perawatan, pembukaan peralatan, tanggap tumpahan, dan pekerjaan di ruang terbatas sesuai kajian risikonya."
+  - component: feature-card-grid
+    id: kelompok-kontaminan
+    title: "Kelompok kontaminan kimia yang dapat diperiksa"
+    columns: 2
+    items:
+      - title: "Gas"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-kimia/gas/"
+        description: "Evaluasi pajanan gas proses, gas hasil reaksi atau pembakaran, dan gas yang terlepas dari kebocoran atau sistem penyimpanan."
+      - title: "Uap"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-kimia/uap/"
+        description: "Evaluasi uap dari pelarut, bahan bakar, pembersih, pelapis, dan bahan lain yang menguap pada kondisi kerja."
+      - title: "Debu"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-kimia/debu/"
+        description: "Evaluasi partikulat padat yang terbentuk dari pemotongan, penggerindaan, pengamplasan, pemindahan, dan penanganan bahan."
+      - title: "Partikulat, fume, dan mist"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-kimia/partikulat/"
+        description: "Evaluasi aerosol proses berupa fume, kabut cair, asap, serat, dan bentuk partikulat khusus berdasarkan komposisi serta ukuran."
   - component: section
     id: parameter-penilaian
     heading: "Apa yang dinilai dalam pemeriksaan?"

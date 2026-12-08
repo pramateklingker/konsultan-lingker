@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Pemeriksaan Gas</title><desc id="desc">Sampling dan pemantauan gas di tempat kerja</desc>
+<rect width="1200" height="800" rx="48" fill="#f4f5f2"/>
+<circle cx="950" cy="150" r="120" fill="#dceee8"/><circle cx="220" cy="650" r="170" fill="#f8e7cf"/>
+<path d="M0 620 C220 560 390 690 600 620 S980 540 1200 630 V800 H0Z" fill="#e7ece7"/>
+<rect x="160" y="170" width="880" height="470" rx="34" fill="#fff" stroke="#d7ded8" stroke-width="8"/>
+<rect x="210" y="220" width="780" height="42" rx="18" fill="#e8efea"/>
+<path d="M250 580h700" stroke="#cbd5ce" stroke-width="14" stroke-linecap="round"/>
+<g transform="translate(420 310)">
+<rect x="30" y="20" width="220" height="250" rx="48" fill="#dceee8" stroke="#267a69" stroke-width="12"/><rect x="95" y="-12" width="90" height="38" rx="12" fill="#267a69"/><path d="M140 -12v-48h70" fill="none" stroke="#267a69" stroke-width="14" stroke-linecap="round"/><circle cx="140" cy="130" r="52" fill="#fff" stroke="#267a69" stroke-width="12"/><path d="M140 130l32-26" stroke="#267a69" stroke-width="12" stroke-linecap="round"/><path d="M290 75c-28-28-28-58 0-86 28 28 28 58 0 86zm70 110c-28-28-28-58 0-86 28 28 28 58 0 86z" fill="#e5a24b"/>
+</g>
+<text x="600" y="700" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#243b34">Pemeriksaan Gas</text>
+<text x="600" y="748" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#587168">Sampling dan pemantauan gas di tempat kerja</text>
+</svg>

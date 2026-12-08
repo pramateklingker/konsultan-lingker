@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Pemeriksaan Partikulat</title><desc id="desc">Evaluasi fume, mist, asap, dan serat</desc>
+<rect width="1200" height="800" rx="48" fill="#f4f5f2"/>
+<circle cx="950" cy="150" r="120" fill="#dceee8"/><circle cx="220" cy="650" r="170" fill="#f8e7cf"/>
+<path d="M0 620 C220 560 390 690 600 620 S980 540 1200 630 V800 H0Z" fill="#e7ece7"/>
+<rect x="160" y="170" width="880" height="470" rx="34" fill="#fff" stroke="#d7ded8" stroke-width="8"/>
+<rect x="210" y="220" width="780" height="42" rx="18" fill="#e8efea"/>
+<path d="M250 580h700" stroke="#cbd5ce" stroke-width="14" stroke-linecap="round"/>
+<g transform="translate(420 310)">
+<path d="M60 235c80-90 150-90 230 0s150 90 230 0" fill="none" stroke="#267a69" stroke-width="14" stroke-linecap="round"/><circle cx="100" cy="100" r="25" fill="#e5a24b"/><circle cx="190" cy="55" r="16" fill="#e5a24b"/><circle cx="285" cy="125" r="32" fill="#dceee8" stroke="#267a69" stroke-width="8"/><circle cx="390" cy="70" r="20" fill="#e5a24b"/><path d="M100 300c30-45 65-45 95 0m65 0c30-45 65-45 95 0" fill="none" stroke="#267a69" stroke-width="14" stroke-linecap="round"/>
+</g>
+<text x="600" y="700" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#243b34">Pemeriksaan Partikulat</text>
+<text x="600" y="748" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#587168">Evaluasi fume, mist, asap, dan serat</text>
+</svg>

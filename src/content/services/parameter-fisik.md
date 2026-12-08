@@ -7,8 +7,8 @@ parent: kualitas-udara-dalam-ruangan
 title: "Pemeriksaan Parameter Fisik Udara Dalam Ruangan"
 description: "Pengukuran suhu, kelembapan relatif, pergerakan udara, dan kondisi termal ruang kerja untuk menilai kenyamanan serta kondisi lingkungan."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-09T17:40:02Z
-updatedDate: "2026-12-09T17:40:02Z"
+pubDate: 2026-12-08T17:00:00Z
+updatedDate: "2026-12-08T17:38:00Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan Parameter Fisik Udara Dalam Ruangan"

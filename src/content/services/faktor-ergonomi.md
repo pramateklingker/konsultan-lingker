@@ -8,7 +8,7 @@ title: "Pemeriksaan dan Penilaian Faktor Ergonomi Kerja"
 description: "Evaluasi kesesuaian postur, metode kerja, gerakan berulang, desain fasilitas dan peralatan, serta aktivitas manual handling untuk mengenali risiko gangguan muskuloskeletal dan kelelahan."
 serviceArea: ["Indonesia"]
 pubDate: 2026-12-07T01:30:03Z
-updatedDate: "2026-12-07T01:37:47Z"
+updatedDate: "2026-12-09T10:20:01Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan faktor ergonomi di lingkungan kerja"
@@ -61,6 +61,23 @@ blocks:
         description: "Berat, bentuk pegangan, getaran, keseimbangan alat, kebutuhan gaya, dan kesesuaian dengan ukuran tangan."
       - title: "Organisasi tugas"
         description: "Kecepatan lini, durasi tugas, jeda, rotasi, variasi pekerjaan, jumlah personel, dan peluang pemulihan."
+  - component: feature-card-grid
+    id: sublayanan-ergonomi
+    title: "Ruang lingkup pemeriksaan faktor ergonomi"
+    columns: 2
+    items:
+      - title: "Postur dan posisi kerja"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-ergonomi/postur-posisi-kerja/"
+        description: "Evaluasi postur janggal, posisi statis, jangkauan, pembebanan segmen tubuh, dan kesesuaian cara kerja dengan tugas."
+      - title: "Gerakan berulang dan metode kerja"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-ergonomi/gerakan-berulang-metode-kerja/"
+        description: "Penilaian frekuensi tindakan, gaya, durasi siklus, pemulihan, variasi tugas, dan rancangan metode kerja."
+      - title: "Desain fasilitas dan antropometri"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-ergonomi/desain-fasilitas-antropometri/"
+        description: "Evaluasi dimensi stasiun, meja, kursi, rak, alat, kontrol, jangkauan, ruang gerak, dan variasi ukuran tubuh pekerja."
+      - title: "Manual handling"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-ergonomi/manual-handling/"
+        description: "Penilaian aktivitas mengangkat, menurunkan, membawa, mendorong, dan menarik beban serta kebutuhan alat bantu."
   - component: section
     id: parameter-penilaian
     heading: "Apa yang dinilai dalam pemeriksaan?"

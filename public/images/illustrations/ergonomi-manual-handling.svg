@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-labelledby="title desc">
+<title id="title">Manual handling</title><desc id="desc">Ilustrasi penilaian pengangkatan dan pemindahan beban</desc>
+<rect width="600" height="450" rx="28" fill="#f0fdf4"/>
+<rect x="46" y="44" width="508" height="362" rx="24" fill="#ffffff" stroke="#bbf7d0" stroke-width="4"/>
+<path d="M90 330 H510" stroke="#d1d5db" stroke-width="8" stroke-linecap="round"/>
+<circle cx="300" cy="112" r="42" fill="#fbbf24"/>
+<path d="M300 156 L300 250 M300 185 L235 225 M300 185 L365 225 M300 250 L250 320 M300 250 L350 320" fill="none" stroke="#047857" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="112" y="354" width="376" height="16" rx="8" fill="#a7f3d0"/>
+<rect x="150" y="382" width="300" height="8" rx="4" fill="#d1d5db"/>
+<circle cx="420" cy="125" r="35" fill="#ecfdf5" stroke="#10b981" stroke-width="5"/>
+<path d="M405 125 L416 137 L438 111" fill="none" stroke="#047857" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -7,8 +7,8 @@ parent: kualitas-udara-dalam-ruangan
 title: "Pemeriksaan Kontaminan Mikrobiologi Udara Dalam Ruangan"
 description: "Investigasi potensi bioaerosol, bakteri dan jamur di udara, serta kondisi kelembapan dan sistem bangunan yang mendukung pertumbuhan mikroorganisme."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-08T17:00:00Z
-updatedDate: "2026-12-08T17:41:00Z"
+pubDate: 2026-12-08T16:50:02Z
+updatedDate: "2026-12-08T17:38:19Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan Kontaminan Mikrobiologi Udara Dalam Ruangan"
@@ -56,6 +56,7 @@ blocks:
       - type: p
         text: "Parameter akhir ditetapkan berdasarkan identifikasi sumber, fungsi ruang, tujuan pemeriksaan, dan acuan teknis yang berlaku. Unsur yang dapat diperiksa meliputi:"
       - type: list
+        items:
           - "Indikasi pertumbuhan jamur pada material, permukaan, atau komponen sistem tata udara."
           - "Bioaerosol dan mikroorganisme udara pada area yang memiliki sumber atau jalur pajanan yang teridentifikasi."
           - "Kelembapan, kebocoran, kondensasi, genangan, dan material bangunan yang basah."
@@ -70,6 +71,7 @@ blocks:
       - type: p
         text: "Pemeriksaan dimulai dengan telaah denah, fungsi ruang, okupansi, aktivitas, sumber pencemar, riwayat keluhan, dan dokumen sistem ventilasi. Penentuan titik dan waktu sampling harus mempertimbangkan kondisi operasi yang hendak diwakili."
       - type: list
+        items:
           - "Mulai dengan inspeksi visual dan penelusuran sumber air, kelembapan, material terdampak, serta riwayat kebocoran."
           - "Tentukan apakah sampling udara diperlukan dan agen atau kelompok mikroba apa yang hendak dievaluasi; sampling bukan pengganti inspeksi sumber kelembapan."
           - "Pilih metode sampling aktif atau pasif, media kultur atau analisis lain sesuai target, dengan memperhatikan keterbatasan metode dan keselamatan petugas."
@@ -84,6 +86,7 @@ blocks:
       - type: p
         text: "Pengendalian mengikuti sumber dan jalur perpindahan kontaminan. Prioritaskan penghilangan atau pengurangan sumber, dilanjutkan rekayasa ventilasi atau filtrasi, pengelolaan operasional, dan perlindungan pekerja sesuai penilaian risiko."
       - type: list
+        items:
           - "Perbaiki kebocoran, kondensasi, dan sumber kelembapan; keringkan material terdampak dan ganti material yang tidak dapat dipulihkan dengan aman."
           - "Bersihkan atau perbaiki komponen HVAC yang terkontaminasi menggunakan prosedur dan personel kompeten."
           - "Jaga drainase, tray kondensat, humidifier, cooling system, dan filter agar tidak menjadi sumber pertumbuhan atau penyebaran mikroba."

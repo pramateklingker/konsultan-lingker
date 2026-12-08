@@ -7,8 +7,8 @@ parent: kualitas-udara-dalam-ruangan
 title: "Pemeriksaan Parameter Fisik Udara Dalam Ruangan"
 description: "Pengukuran suhu, kelembapan relatif, pergerakan udara, dan kondisi termal ruang kerja untuk menilai kenyamanan serta kondisi lingkungan."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-08T17:00:00Z
-updatedDate: "2026-12-08T17:38:00Z"
+pubDate: 2026-12-08T16:50:04Z
+updatedDate: "2026-12-08T17:38:20Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan Parameter Fisik Udara Dalam Ruangan"
@@ -56,6 +56,7 @@ blocks:
       - type: p
         text: "Parameter akhir ditetapkan berdasarkan identifikasi sumber, fungsi ruang, tujuan pemeriksaan, dan acuan teknis yang berlaku. Unsur yang dapat diperiksa meliputi:"
       - type: list
+        items:
           - "Suhu udara pada zona aktivitas dan lokasi yang mewakili ruang."
           - "Kelembapan relatif serta indikasi kondensasi atau kelembapan berlebih."
           - "Kecepatan dan pola pergerakan udara pada area kerja atau zona penghuni."
@@ -70,6 +71,7 @@ blocks:
       - type: p
         text: "Pemeriksaan dimulai dengan telaah denah, fungsi ruang, okupansi, aktivitas, sumber pencemar, riwayat keluhan, dan dokumen sistem ventilasi. Penentuan titik dan waktu sampling harus mempertimbangkan kondisi operasi yang hendak diwakili."
       - type: list
+        items:
           - "Identifikasi fungsi ruang, aktivitas, pakaian kerja bila relevan, jumlah penghuni, serta jam penggunaan."
           - "Lakukan pengukuran suhu dan kelembapan menggunakan thermo-hygrometer terkalibrasi pada titik yang mewakili zona penghuni."
           - "Ukur kecepatan udara dengan anemometer yang sesuai; catat posisi, arah, dan kondisi sistem saat pengukuran."
@@ -84,6 +86,7 @@ blocks:
       - type: p
         text: "Pengendalian mengikuti sumber dan jalur perpindahan kontaminan. Prioritaskan penghilangan atau pengurangan sumber, dilanjutkan rekayasa ventilasi atau filtrasi, pengelolaan operasional, dan perlindungan pekerja sesuai penilaian risiko."
       - type: list
+        items:
           - "Atur set point dan jadwal HVAC sesuai fungsi ruang serta beban penghuni."
           - "Perbaiki distribusi udara dan hindari hembusan langsung yang menimbulkan ketidaknyamanan."
           - "Kendalikan sumber kelembapan, kebocoran, kondensasi, dan drainase unit pendingin."

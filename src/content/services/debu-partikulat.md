@@ -7,8 +7,8 @@ parent: kualitas-udara-dalam-ruangan
 title: "Pemeriksaan Debu dan Partikulat Udara Dalam Ruangan"
 description: "Pemeriksaan debu tersuspensi dan fraksi partikulat terpilih untuk menelusuri sumber, pola penyebaran, serta efektivitas filtrasi dan pengendalian."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-08T17:00:00Z
-updatedDate: "2026-12-08T17:40:00Z"
+pubDate: 2026-12-08T16:50:03Z
+updatedDate: "2026-12-08T17:38:17Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan Debu dan Partikulat Udara Dalam Ruangan"
@@ -56,6 +56,7 @@ blocks:
       - type: p
         text: "Parameter akhir ditetapkan berdasarkan identifikasi sumber, fungsi ruang, tujuan pemeriksaan, dan acuan teknis yang berlaku. Unsur yang dapat diperiksa meliputi:"
       - type: list
+        items:
           - "PM2.5 dan PM10 bila relevan dengan sumber pembakaran, udara luar, aktivitas, atau kebutuhan pemantauan ruang."
           - "Debu total atau fraksi partikulat tertentu berdasarkan karakteristik proses dan metode sampling."
           - "Sumber partikulat: aktivitas penghuni, printer, konstruksi, proses produksi, pembersihan, dan infiltrasi udara luar."
@@ -70,6 +71,7 @@ blocks:
       - type: p
         text: "Pemeriksaan dimulai dengan telaah denah, fungsi ruang, okupansi, aktivitas, sumber pencemar, riwayat keluhan, dan dokumen sistem ventilasi. Penentuan titik dan waktu sampling harus mempertimbangkan kondisi operasi yang hendak diwakili."
       - type: list
+        items:
           - "Identifikasi sumber debu dan tentukan fraksi ukuran yang perlu diukur berdasarkan tujuan pemeriksaan."
           - "Pilih alat direct-reading atau metode gravimetri yang sesuai; pastikan rentang ukur, kalibrasi, dan batas deteksinya memadai."
           - "Tentukan titik sampling representatif pada zona penghuni serta lokasi dekat sumber atau udara masuk bila diperlukan."
@@ -84,6 +86,7 @@ blocks:
       - type: p
         text: "Pengendalian mengikuti sumber dan jalur perpindahan kontaminan. Prioritaskan penghilangan atau pengurangan sumber, dilanjutkan rekayasa ventilasi atau filtrasi, pengelolaan operasional, dan perlindungan pekerja sesuai penilaian risiko."
       - type: list
+        items:
           - "Kendalikan debu pada sumber melalui enclosure, metode kerja basah yang aman, atau local exhaust sesuai proses."
           - "Gunakan vacuum dengan filtrasi yang sesuai; hindari metode pembersihan yang menghamburkan kembali debu."
           - "Periksa kesesuaian filter dan kebocoran bypass pada unit HVAC serta lakukan penggantian sesuai spesifikasi."

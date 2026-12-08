@@ -7,8 +7,8 @@ parent: kualitas-udara-dalam-ruangan
 title: "Pemeriksaan Kontaminan Kimia Udara Dalam Ruangan"
 description: "Evaluasi kontaminan gas dan uap terpilih di ruang kerja berdasarkan sumber emisi, proses, bahan, ventilasi, dan pola pajanan."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-08T17:00:00Z
-updatedDate: "2026-12-08T17:39:00Z"
+pubDate: 2026-12-08T16:50:01Z
+updatedDate: "2026-12-08T17:38:18Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan Kontaminan Kimia Udara Dalam Ruangan"
@@ -56,6 +56,7 @@ blocks:
       - type: p
         text: "Parameter akhir ditetapkan berdasarkan identifikasi sumber, fungsi ruang, tujuan pemeriksaan, dan acuan teknis yang berlaku. Unsur yang dapat diperiksa meliputi:"
       - type: list
+        items:
           - "Karbon monoksida (CO) bila terdapat sumber pembakaran, kendaraan, genset, atau peralatan berbahan bakar."
           - "Karbon dioksida (CO2) sebagai indikator konteks okupansi dan ventilasi, bukan ukuran seluruh kualitas udara."
           - "Formaldehida dan VOC bila terdapat material, pelapis, perekat, furnitur, atau produk yang berpotensi melepaskan emisi."
@@ -70,6 +71,7 @@ blocks:
       - type: p
         text: "Pemeriksaan dimulai dengan telaah denah, fungsi ruang, okupansi, aktivitas, sumber pencemar, riwayat keluhan, dan dokumen sistem ventilasi. Penentuan titik dan waktu sampling harus mempertimbangkan kondisi operasi yang hendak diwakili."
       - type: list
+        items:
           - "Susun inventaris sumber berdasarkan bahan, SDS, proses, produk pembersih, material interior, dan sumber pembakaran."
           - "Tentukan analit yang relevan; hindari mengukur daftar zat tanpa dasar identifikasi sumber."
           - "Pilih sampling area atau personal sesuai tujuan. Gunakan metode dan media pengumpul yang tervalidasi untuk tiap analit."
@@ -84,6 +86,7 @@ blocks:
       - type: p
         text: "Pengendalian mengikuti sumber dan jalur perpindahan kontaminan. Prioritaskan penghilangan atau pengurangan sumber, dilanjutkan rekayasa ventilasi atau filtrasi, pengelolaan operasional, dan perlindungan pekerja sesuai penilaian risiko."
       - type: list
+        items:
           - "Hilangkan atau substitusi produk dan material dengan emisi lebih rendah setelah menilai risiko alternatif."
           - "Pisahkan proses yang menghasilkan emisi dan gunakan local exhaust ventilation pada sumber bila diperlukan."
           - "Pastikan udara buang tidak kembali masuk melalui intake atau bukaan bangunan."

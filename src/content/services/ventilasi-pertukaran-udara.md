@@ -7,8 +7,8 @@ parent: kualitas-udara-dalam-ruangan
 title: "Pemeriksaan Ventilasi dan Pertukaran Udara"
 description: "Evaluasi kecukupan pasokan udara luar, pembuangan udara, distribusi aliran, dan pemeliharaan sistem ventilasi pada ruang kerja."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-08T17:00:00Z
-updatedDate: "2026-12-08T17:37:00Z"
+pubDate: 2026-12-08T16:50:05Z
+updatedDate: "2026-12-08T17:38:21Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan Ventilasi dan Pertukaran Udara"
@@ -56,6 +56,7 @@ blocks:
       - type: p
         text: "Parameter akhir ditetapkan berdasarkan identifikasi sumber, fungsi ruang, tujuan pemeriksaan, dan acuan teknis yang berlaku. Unsur yang dapat diperiksa meliputi:"
       - type: list
+        items:
           - "Jenis ventilasi: alami, mekanis, atau kombinasi; kapasitas dan pola operasi sistem."
           - "Laju pasokan udara luar dan aliran udara buang sesuai desain serta fungsi ruang."
           - "Jumlah penghuni, kepadatan, aktivitas, dan jam penggunaan ruang."
@@ -70,6 +71,7 @@ blocks:
       - type: p
         text: "Pemeriksaan dimulai dengan telaah denah, fungsi ruang, okupansi, aktivitas, sumber pencemar, riwayat keluhan, dan dokumen sistem ventilasi. Penentuan titik dan waktu sampling harus mempertimbangkan kondisi operasi yang hendak diwakili."
       - type: list
+        items:
           - "Telaah denah, fungsi ruang, kapasitas penghuni, data desain HVAC, jadwal operasi, dan catatan pemeliharaan."
           - "Inspeksi lokasi intake, outlet exhaust, diffuser, return grille, filter, saluran, damper, dan potensi hambatan aliran."
           - "Ukur laju atau kecepatan udara menggunakan alat yang sesuai; hitung debit berdasarkan luas penampang bila metode memungkinkan."
@@ -84,6 +86,7 @@ blocks:
       - type: p
         text: "Pengendalian mengikuti sumber dan jalur perpindahan kontaminan. Prioritaskan penghilangan atau pengurangan sumber, dilanjutkan rekayasa ventilasi atau filtrasi, pengelolaan operasional, dan perlindungan pekerja sesuai penilaian risiko."
       - type: list
+        items:
           - "Pastikan intake mengambil udara dari lokasi yang tidak berdekatan dengan sumber emisi, loading dock, parkir, atau outlet buang."
           - "Atur kapasitas udara luar dan exhaust sesuai beban penghuni, aktivitas, dan kebutuhan proses."
           - "Perbaiki keseimbangan suplai-return-exhaust dan distribusi udara agar tidak terjadi area stagnan atau aliran silang yang tidak diinginkan."

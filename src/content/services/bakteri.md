@@ -1,6 +1,6 @@
 ---
 id: 37
-ulid: "01MFXK3F5K9X4Q8N2R6T7V0W4L"
+ulid: "01MFXK3F5K9X4Q8N2R6T7V0W4R"
 type: service
 slug: bakteri
 parent: faktor-biologi

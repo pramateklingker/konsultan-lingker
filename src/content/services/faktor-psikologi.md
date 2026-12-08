@@ -8,7 +8,7 @@ title: "Penilaian Faktor Psikologi dan Risiko Psikososial Kerja"
 description: "Evaluasi faktor psikologi dan psikososial yang berkaitan dengan desain serta pengorganisasian pekerjaan, termasuk beban kerja, ketidakjelasan dan konflik peran, pengembangan karier, serta tanggung jawab terhadap orang lain."
 serviceArea: ["Indonesia"]
 pubDate: 2026-12-07T01:30:04Z
-updatedDate: "2026-12-07T01:37:49Z"
+updatedDate: "2026-12-09T10:59:01Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan faktor psikologi di lingkungan kerja"
@@ -63,6 +63,29 @@ blocks:
         description: "Tanggung jawab terhadap keselamatan, pelayanan, keputusan kritis, pelanggan, pasien, bawahan, atau pihak lain."
       - title: "Pengaturan waktu dan batas kerja"
         description: "Kerja malam, roster, panggilan di luar jam kerja, jadwal tidak terprediksi, dan konflik tuntutan kerja-kehidupan."
+  - component: feature-card-grid
+    id: sublayanan-psikologi
+    title: "Ruang lingkup pemeriksaan faktor psikologi"
+    columns: 2
+    items:
+      - title: "Ketaksaan peran"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-psikologi/ketaksaan-peran/"
+        description: "Evaluasi kejelasan tugas, sasaran, kewenangan, jalur pelaporan, dan ekspektasi pekerjaan."
+      - title: "Konflik peran"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-psikologi/konflik-peran/"
+        description: "Penilaian tuntutan, instruksi, prioritas, dan tanggung jawab yang saling bertentangan."
+      - title: "Beban kerja kuantitatif"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-psikologi/beban-kerja-kuantitatif/"
+        description: "Evaluasi volume tugas, tenggat, kapasitas personel, waktu kerja, dan kesempatan pemulihan."
+      - title: "Beban kerja kualitatif"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-psikologi/beban-kerja-kualitatif/"
+        description: "Penilaian kompleksitas, tuntutan keterampilan, tekanan mutu, dan dukungan untuk menyelesaikan tugas."
+      - title: "Pengembangan karier"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-psikologi/pengembangan-karier/"
+        description: "Evaluasi kesempatan belajar, kejelasan jalur karier, umpan balik, dan transparansi pengembangan."
+      - title: "Tanggung jawab terhadap orang lain"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/faktor-psikologi/tanggung-jawab-terhadap-orang-lain/"
+        description: "Penilaian beban tanggung jawab atas keselamatan, kesejahteraan, pembinaan, dan keputusan yang berdampak pada orang lain."
   - component: section
     id: parameter-penilaian
     heading: "Apa yang dinilai dalam pemeriksaan?"

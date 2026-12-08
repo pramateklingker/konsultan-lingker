@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Penilaian Faktor Pengembangan Karier</title><desc id="desc">Ilustrasi konseptual evaluasi faktor psikologi kerja</desc>
+<rect width="1200" height="630" fill="#ffefd2"/><circle cx="990" cy="110" r="190" fill="#6ab0af" opacity=".22"/>
+<rect x="100" y="110" width="1000" height="410" rx="34" fill="#fffaf0" stroke="#8e1523" stroke-width="5"/>
+<rect x="155" y="165" width="270" height="300" rx="22" fill="#6ab0af" opacity=".24"/>
+<circle cx="290" cy="255" r="58" fill="#8e1523"/><path d="M205 410c12-76 158-76 170 0" fill="#6ab0af" stroke="#8e1523" stroke-width="8"/>
+<path d="M500 210h470M500 280h380M500 350h420" stroke="#8e1523" stroke-width="18" stroke-linecap="round" opacity=".78"/>
+<rect x="500" y="405" width="235" height="42" rx="21" fill="#f5a89a"/><rect x="755" y="405" width="215" height="42" rx="21" fill="#6ab0af"/>
+<path d="M920 150l45-35 45 35v55h-90z" fill="#f5a89a" stroke="#8e1523" stroke-width="6"/>
+</svg>

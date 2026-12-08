@@ -7,8 +7,8 @@ parent: kualitas-udara-dalam-ruangan
 title: "Pemeriksaan Debu dan Partikulat Udara Dalam Ruangan"
 description: "Pemeriksaan debu tersuspensi dan fraksi partikulat terpilih untuk menelusuri sumber, pola penyebaran, serta efektivitas filtrasi dan pengendalian."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-09T17:40:04Z
-updatedDate: "2026-12-09T17:40:04Z"
+pubDate: 2026-12-08T17:00:00Z
+updatedDate: "2026-12-08T17:40:00Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan Debu dan Partikulat Udara Dalam Ruangan"

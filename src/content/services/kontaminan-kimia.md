@@ -158,9 +158,9 @@ blocks:
       - label: "Permenkes Nomor 48 Tahun 2016 — JDIH Kemenkes"
         url: "https://jdih.kemkes.go.id/documents/peraturan-menteri-kesehatan-nomor-48-tahun-2016"
         description: "Standar K3 perkantoran dan persyaratan lingkungan kerja perkantoran."
-      - label: "Permenaker Nomor 5 Tahun 2018 — Pasal 40 dan Lampiran"
-        url: "https://ashrae.org/technical-resources/bookstore/standards-62-1-62-2"
-        description: "Referensi teknis tambahan; penerapan mengikuti kesesuaian ruang lingkup dan standar yang berlaku."
+      - label: "NIOSH — Indoor Environmental Quality"
+        url: "https://www.cdc.gov/niosh/indoor-environmental-quality/"
+        description: "Panduan investigasi kualitas lingkungan dalam ruang, termasuk sumber pencemar, ventilasi, dan kondisi bangunan."
   - component: note
     id: batasan-kontaminan-kimia
     variant: info

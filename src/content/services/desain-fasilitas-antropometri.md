@@ -12,7 +12,7 @@ updatedDate: "2026-12-09T10:10:03Z"
 draft: false
 image: "/images/illustrations/ergonomi-desain-fasilitas.svg"
 imageAlt: "Evaluasi Desain Fasilitas Kerja dan Antropometri"
-socialImage: "/images/social/ergonomi-desain-fasilitas-antropometri.webp"
+socialImage: "/images/social/ergonomi-desain-fasilitas.webp"
 serviceCategory: k3-lingkungan-kerja
 order: 3
 status: active

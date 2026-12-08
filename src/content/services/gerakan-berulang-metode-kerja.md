@@ -12,7 +12,7 @@ updatedDate: "2026-12-09T10:10:02Z"
 draft: false
 image: "/images/illustrations/ergonomi-gerakan-berulang.svg"
 imageAlt: "Penilaian Gerakan Berulang dan Metode Kerja"
-socialImage: "/images/social/ergonomi-gerakan-berulang-metode-kerja.webp"
+socialImage: "/images/social/ergonomi-gerakan-berulang.webp"
 serviceCategory: k3-lingkungan-kerja
 order: 2
 status: active

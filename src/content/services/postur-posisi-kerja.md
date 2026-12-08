@@ -12,7 +12,7 @@ updatedDate: "2026-12-09T10:10:01Z"
 draft: false
 image: "/images/illustrations/ergonomi-postur-posisi.svg"
 imageAlt: "Pemeriksaan Postur dan Posisi Kerja"
-socialImage: "/images/social/ergonomi-postur-posisi-kerja.webp"
+socialImage: "/images/social/ergonomi-postur-posisi.webp"
 serviceCategory: k3-lingkungan-kerja
 order: 1
 status: active

@@ -7,8 +7,8 @@ parent: kualitas-udara-dalam-ruangan
 title: "Pemeriksaan Kontaminan Mikrobiologi Udara Dalam Ruangan"
 description: "Investigasi potensi bioaerosol, bakteri dan jamur di udara, serta kondisi kelembapan dan sistem bangunan yang mendukung pertumbuhan mikroorganisme."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-09T17:40:05Z
-updatedDate: "2026-12-09T17:40:05Z"
+pubDate: 2026-12-08T17:00:00Z
+updatedDate: "2026-12-08T17:41:00Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan Kontaminan Mikrobiologi Udara Dalam Ruangan"

@@ -7,8 +7,8 @@ parent: kualitas-udara-dalam-ruangan
 title: "Pemeriksaan Ventilasi dan Pertukaran Udara"
 description: "Evaluasi kecukupan pasokan udara luar, pembuangan udara, distribusi aliran, dan pemeliharaan sistem ventilasi pada ruang kerja."
 serviceArea: ["Indonesia"]
-pubDate: 2026-12-09T17:40:01Z
-updatedDate: "2026-12-09T17:40:01Z"
+pubDate: 2026-12-08T17:00:00Z
+updatedDate: "2026-12-08T17:37:00Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan Ventilasi dan Pertukaran Udara"

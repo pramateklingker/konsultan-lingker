@@ -8,7 +8,7 @@ title: "Pemeriksaan Kualitas Udara Dalam Ruangan (KUDR)"
 description: "Evaluasi kondisi udara ruang kerja tertutup, termasuk ventilasi, suhu, kelembapan, sirkulasi, serta kontaminan fisik, kimia, dan biologi yang relevan dengan fungsi ruang dan sumber pencemar."
 serviceArea: ["Indonesia"]
 pubDate: 2026-12-07T01:30:05Z
-updatedDate: "2026-12-07T01:37:51Z"
+updatedDate: "2026-12-09T17:30:00Z"
 draft: false
 image: "/images/illustrations/riksa-uji-k3.svg"
 imageAlt: "Pemeriksaan kualitas udara dalam ruangan di lingkungan kerja"
@@ -59,6 +59,26 @@ blocks:
         description: "Bioaerosol, debu organik, jamur, bakteri dari sistem air atau udara, dan kontaminasi akibat pemeliharaan yang buruk."
       - title: "Keluhan dan pola ruang"
         description: "Keluhan yang muncul pada ruang atau waktu tertentu, perbedaan antar-zona, serta hubungan dengan operasi HVAC atau aktivitas."
+  - component: feature-card-grid
+    id: sublayanan-kudr
+    title: "Ruang lingkup pemeriksaan kualitas udara dalam ruangan"
+    columns: 2
+    items:
+      - title: "Ventilasi dan pertukaran udara"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/kualitas-udara-dalam-ruangan/ventilasi-pertukaran-udara/"
+        description: "Evaluasi pasokan udara luar, pembuangan udara, pola distribusi, kepadatan penghuni, intake dan exhaust, serta pemeliharaan sistem ventilasi."
+      - title: "Parameter fisik udara"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/kualitas-udara-dalam-ruangan/parameter-fisik/"
+        description: "Pemeriksaan suhu, kelembapan relatif, pergerakan udara, dan kondisi termal ruang sesuai fungsi serta persyaratan yang berlaku."
+      - title: "Kontaminan kimia udara"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/kualitas-udara-dalam-ruangan/kontaminan-kimia/"
+        description: "Evaluasi gas dan senyawa kimia terpilih berdasarkan sumber pencemar, seperti CO, CO2, formaldehida, VOC, ozon, atau NO2."
+      - title: "Debu dan partikulat"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/kualitas-udara-dalam-ruangan/debu-partikulat/"
+        description: "Pemeriksaan partikulat tersuspensi, termasuk PM10 dan PM2.5 bila relevan, serta penelusuran sumber debu dan efektivitas filtrasi."
+      - title: "Kontaminan mikrobiologi udara"
+        href: "/layanan/riksa-uji-k3-lingkungan-kerja/kualitas-udara-dalam-ruangan/kontaminan-mikrobiologi/"
+        description: "Investigasi bioaerosol, bakteri dan jamur di udara, kelembapan, material terdampak, serta kondisi sistem tata udara."
   - component: section
     id: parameter-penilaian
     heading: "Apa yang dinilai dalam pemeriksaan?"

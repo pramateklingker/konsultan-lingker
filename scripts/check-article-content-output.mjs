@@ -147,8 +147,10 @@ for (const { contentDir, distDir, relatedType, pageType } of contentSources) {
   }
 
   const visibleText = toVisibleText(html);
-  const headings = uniqueMarkers(frontmatter, /^\s+(?:heading|title):\s*(.+?)\s*$/gm);
-  const paragraphs = uniqueMarkers(frontmatter, /^\s+text:\s*(.+?)\s*$/gm);
+  // Terima dua gaya YAML yang valid: block style (`heading: nilai`) dan
+  // flow/JSON style (`"heading": "nilai",`). Keduanya dirender oleh Astro.
+  const headings = uniqueMarkers(frontmatter, /^\s+"?(?:heading|title)"?\s*:\s*(.+?)\s*,?\s*$/gm);
+  const paragraphs = uniqueMarkers(frontmatter, /^\s+"?text"?\s*:\s*(.+?)\s*,?\s*$/gm);
   const markers = headings.length > 0 ? headings : paragraphs;
 
   if (markers.length === 0) {
